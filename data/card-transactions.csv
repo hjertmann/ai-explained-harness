@@ -1,0 +1,1501 @@
+date,merchant,city,amount_eur,card
+2026-01-02,Pret,Copenhagen,112.55,**** 2111
+2026-01-02,Starbucks,Stockholm,78.86,**** 3222
+2026-01-02,Bolt,Copenhagen,127.01,**** 4333
+2026-01-02,Hotel Ibis,Madrid,139.14,**** 5444
+2026-01-02,Taxi 4x35,Amsterdam,125.71,**** 6555
+2026-01-03,Taxi 4x35,Paris,170.10,**** 7666
+2026-01-04,Hotel Ibis,Madrid,97.86,**** 1000
+2026-01-04,Uber,Copenhagen,89.67,**** 2111
+2026-01-04,Bolt,Amsterdam,48.58,**** 3222
+2026-01-04,Uber,Stockholm,61.30,**** 4333
+2026-01-04,Taxi 4x35,London,172.78,**** 5444
+2026-01-04,Café Central,Amsterdam,62.41,**** 6555
+2026-01-04,Circle K,Madrid,32.47,**** 7666
+2026-01-04,Shell,Stockholm,9.66,**** 1000
+2026-01-04,Shell,Berlin,34.74,**** 2111
+2026-01-04,Café Central,Oslo,88.83,**** 3222
+2026-01-05,Café Central,Oslo,154.86,**** 4333
+2026-01-05,Circle K,Copenhagen,3.89,**** 5444
+2026-01-05,Lufthansa,Berlin,92.05,**** 6555
+2026-01-05,Café Central,Stockholm,11.29,**** 7666
+2026-01-05,Lufthansa,Oslo,120.38,**** 1000
+2026-01-05,Bolt,Copenhagen,27.08,**** 2111
+2026-01-05,Hotel Ibis,Stockholm,151.60,**** 3222
+2026-01-05,Pret,Oslo,7.81,**** 4333
+2026-01-05,Lufthansa,London,162.93,**** 5444
+2026-01-05,Bolt,London,111.86,**** 6555
+2026-01-06,DB Bahn,Stockholm,78.35,**** 7666
+2026-01-06,Hotel Ibis,London,65.73,**** 1000
+2026-01-06,Café Central,Amsterdam,145.27,**** 2111
+2026-01-06,Circle K,Amsterdam,124.67,**** 3222
+2026-01-06,Circle K,Copenhagen,173.89,**** 4333
+2026-01-06,Café Central,Stockholm,8.90,**** 5444
+2026-01-06,Taxi 4x35,London,88.63,**** 6555
+2026-01-06,SAS,Oslo,83.44,**** 7666
+2026-01-07,DB Bahn,Oslo,48.97,**** 1000
+2026-01-07,Hotel Ibis,Berlin,65.07,**** 2111
+2026-01-07,DB Bahn,Oslo,8.45,**** 3222
+2026-01-07,Starbucks,London,160.11,**** 4333
+2026-01-07,Uber,Berlin,90.18,**** 5444
+2026-01-07,Café Central,London,116.34,**** 6555
+2026-01-07,SAS,Amsterdam,106.94,**** 7666
+2026-01-07,SAS,London,139.00,**** 1000
+2026-01-07,Starbucks,Madrid,40.47,**** 2111
+2026-01-07,Lufthansa,Stockholm,55.10,**** 3222
+2026-01-08,Pret,Copenhagen,167.50,**** 4333
+2026-01-08,Pret,Copenhagen,22.66,**** 5444
+2026-01-08,Circle K,Berlin,34.81,**** 6555
+2026-01-08,Uber,Paris,6.47,**** 7666
+2026-01-08,Shell,Stockholm,110.11,**** 1000
+2026-01-09,Shell,Stockholm,11.29,**** 2111
+2026-01-09,Circle K,London,113.79,**** 3222
+2026-01-09,Starbucks,Madrid,93.03,**** 4333
+2026-01-09,SAS,Madrid,162.69,**** 5444
+2026-01-09,SAS,Madrid,147.67,**** 6555
+2026-01-09,Shell,Madrid,12.04,**** 7666
+2026-01-09,Circle K,Stockholm,121.55,**** 1000
+2026-01-09,Starbucks,Berlin,128.36,**** 2111
+2026-01-10,DB Bahn,Paris,22.58,**** 3222
+2026-01-10,Uber,Amsterdam,46.93,**** 4333
+2026-01-10,Uber,Paris,61.08,**** 5444
+2026-01-10,Café Central,Paris,73.05,**** 6555
+2026-01-10,Lufthansa,Amsterdam,85.42,**** 7666
+2026-01-10,Hotel Ibis,Stockholm,20.19,**** 1000
+2026-01-10,SAS,Oslo,7.93,**** 2111
+2026-01-10,Uber,Copenhagen,31.68,**** 3222
+2026-01-10,Uber,Madrid,142.16,**** 4333
+2026-01-10,Pret,Berlin,138.55,**** 5444
+2026-01-10,DB Bahn,Madrid,101.36,**** 6555
+2026-01-10,Lufthansa,Paris,139.33,**** 7666
+2026-01-10,Café Central,London,15.36,**** 1000
+2026-01-11,Café Central,London,94.43,**** 2111
+2026-01-11,Uber,Madrid,155.28,**** 3222
+2026-01-11,Uber,Copenhagen,89.38,**** 4333
+2026-01-11,Pret,Madrid,51.60,**** 5444
+2026-01-11,Uber,Paris,52.84,**** 6555
+2026-01-12,Shell,Amsterdam,46.58,**** 7666
+2026-01-13,Starbucks,Paris,100.32,**** 1000
+2026-01-13,DB Bahn,Madrid,46.80,**** 2111
+2026-01-13,Hotel Ibis,London,90.26,**** 3222
+2026-01-13,Hotel Ibis,Amsterdam,49.90,**** 4333
+2026-01-13,Lufthansa,Paris,154.48,**** 5444
+2026-01-13,Circle K,Paris,82.27,**** 6555
+2026-01-13,Uber,Amsterdam,54.45,**** 7666
+2026-01-13,Pret,Stockholm,176.13,**** 1000
+2026-01-13,Uber,Amsterdam,67.35,**** 2111
+2026-01-13,SAS,Oslo,155.20,**** 3222
+2026-01-14,Shell,Stockholm,101.03,**** 4333
+2026-01-14,Pret,Berlin,130.64,**** 5444
+2026-01-14,Café Central,Copenhagen,136.08,**** 6555
+2026-01-14,Bolt,Copenhagen,65.42,**** 7666
+2026-01-14,Café Central,Oslo,137.10,**** 1000
+2026-01-14,Café Central,Amsterdam,20.94,**** 2111
+2026-01-14,Pret,Berlin,78.84,**** 3222
+2026-01-15,Uber,Amsterdam,4.56,**** 4333
+2026-01-15,Hotel Ibis,Copenhagen,44.96,**** 5444
+2026-01-15,Taxi 4x35,Berlin,14.73,**** 6555
+2026-01-15,Shell,Amsterdam,130.71,**** 7666
+2026-01-15,SAS,Amsterdam,112.59,**** 1000
+2026-01-15,Café Central,London,62.72,**** 2111
+2026-01-15,SAS,Madrid,101.44,**** 3222
+2026-01-15,SAS,Paris,148.83,**** 4333
+2026-01-15,Pret,Oslo,154.17,**** 5444
+2026-01-15,SAS,Copenhagen,60.71,**** 6555
+2026-01-15,Shell,Madrid,105.07,**** 7666
+2026-01-15,Shell,Amsterdam,54.43,**** 1000
+2026-01-16,DB Bahn,Berlin,65.66,**** 2111
+2026-01-16,DB Bahn,Paris,99.98,**** 3222
+2026-01-17,Hotel Ibis,Stockholm,149.71,**** 4333
+2026-01-17,Hotel Ibis,London,28.41,**** 5444
+2026-01-17,Lufthansa,Copenhagen,151.13,**** 6555
+2026-01-17,SAS,Copenhagen,124.91,**** 7666
+2026-01-17,Shell,Stockholm,163.05,**** 1000
+2026-01-17,Hotel Ibis,Copenhagen,73.51,**** 2111
+2026-01-17,Pret,Berlin,26.54,**** 3222
+2026-01-17,SAS,Madrid,174.18,**** 4333
+2026-01-17,Circle K,Copenhagen,24.94,**** 5444
+2026-01-17,DB Bahn,London,76.89,**** 6555
+2026-01-17,Circle K,Berlin,165.41,**** 7666
+2026-01-17,Bolt,Paris,156.31,**** 1000
+2026-01-17,Taxi 4x35,London,116.25,**** 2111
+2026-01-17,Pret,Stockholm,14.09,**** 3222
+2026-01-17,Uber,Amsterdam,40.42,**** 4333
+2026-01-17,Hotel Ibis,Oslo,38.20,**** 5444
+2026-01-17,DB Bahn,Paris,159.74,**** 6555
+2026-01-17,Bolt,Stockholm,13.54,**** 7666
+2026-01-17,Hotel Ibis,Madrid,8.93,**** 1000
+2026-01-17,Bolt,Amsterdam,118.87,**** 2111
+2026-01-17,Hotel Ibis,Oslo,143.20,**** 3222
+2026-01-17,Hotel Ibis,Copenhagen,107.54,**** 4333
+2026-01-17,Shell,Stockholm,86.72,**** 5444
+2026-01-17,Lufthansa,London,113.42,**** 6555
+2026-01-17,Circle K,Copenhagen,55.62,**** 7666
+2026-01-17,SAS,Amsterdam,172.66,**** 1000
+2026-01-17,Café Central,Paris,73.33,**** 2111
+2026-01-17,Taxi 4x35,Madrid,130.33,**** 3222
+2026-01-18,Taxi 4x35,Amsterdam,54.92,**** 4333
+2026-01-18,SAS,Stockholm,111.83,**** 5444
+2026-01-18,Taxi 4x35,Berlin,124.38,**** 6555
+2026-01-18,Lufthansa,Amsterdam,43.97,**** 7666
+2026-01-18,DB Bahn,Oslo,25.36,**** 1000
+2026-01-18,Uber,Madrid,69.60,**** 2111
+2026-01-18,Uber,Oslo,145.56,**** 3222
+2026-01-18,Bolt,Amsterdam,141.43,**** 4333
+2026-01-18,Café Central,Paris,50.32,**** 5444
+2026-01-18,Pret,London,85.89,**** 6555
+2026-01-18,Bolt,Amsterdam,34.74,**** 7666
+2026-01-18,Lufthansa,Copenhagen,160.50,**** 1000
+2026-01-18,Circle K,Amsterdam,42.91,**** 2111
+2026-01-18,Pret,Copenhagen,144.99,**** 3222
+2026-01-19,Circle K,London,154.35,**** 4333
+2026-01-20,Lufthansa,Amsterdam,152.75,**** 5444
+2026-01-21,Bolt,Paris,155.43,**** 6555
+2026-01-21,Starbucks,London,41.02,**** 7666
+2026-01-22,Shell,Amsterdam,55.08,**** 1000
+2026-01-22,Circle K,London,72.19,**** 2111
+2026-01-23,Lufthansa,Amsterdam,162.52,**** 3222
+2026-01-23,Circle K,Berlin,131.05,**** 4333
+2026-01-23,Taxi 4x35,Paris,165.64,**** 5444
+2026-01-24,Taxi 4x35,Amsterdam,169.08,**** 6555
+2026-01-24,Café Central,London,24.08,**** 7666
+2026-01-24,Uber,Oslo,107.58,**** 1000
+2026-01-24,Lufthansa,London,109.61,**** 2111
+2026-01-24,Circle K,Amsterdam,60.81,**** 3222
+2026-01-24,Starbucks,Paris,48.45,**** 4333
+2026-01-24,Pret,Copenhagen,82.38,**** 5444
+2026-01-24,SAS,Copenhagen,141.36,**** 6555
+2026-01-24,SAS,Oslo,121.16,**** 7666
+2026-01-24,Lufthansa,Paris,15.68,**** 1000
+2026-01-24,DB Bahn,Copenhagen,69.98,**** 2111
+2026-01-24,Café Central,Stockholm,39.35,**** 3222
+2026-01-24,Taxi 4x35,Paris,177.61,**** 4333
+2026-01-25,Bolt,Stockholm,173.43,**** 5444
+2026-01-25,Lufthansa,Madrid,69.19,**** 6555
+2026-01-25,Taxi 4x35,Amsterdam,148.73,**** 7666
+2026-01-25,SAS,Amsterdam,11.18,**** 1000
+2026-01-26,Shell,Berlin,106.38,**** 2111
+2026-01-27,SAS,Paris,143.63,**** 3222
+2026-01-27,Taxi 4x35,Oslo,113.55,**** 4333
+2026-01-27,Café Central,Amsterdam,148.38,**** 5444
+2026-01-27,Hotel Nordlys,Oslo,412.50,**** 6555
+2026-01-27,Hotel Ibis,Oslo,133.95,**** 7666
+2026-01-27,SAS,Stockholm,143.00,**** 1000
+2026-01-27,Shell,London,139.27,**** 2111
+2026-01-27,Lufthansa,Berlin,131.03,**** 3222
+2026-01-27,Circle K,Amsterdam,6.91,**** 4333
+2026-01-27,Bolt,Madrid,73.43,**** 5444
+2026-01-27,Taxi 4x35,Oslo,85.74,**** 6555
+2026-01-27,Starbucks,Amsterdam,137.54,**** 7666
+2026-01-27,Café Central,Berlin,4.75,**** 1000
+2026-01-27,Shell,London,109.55,**** 2111
+2026-01-27,Hotel Ibis,Stockholm,112.75,**** 3222
+2026-01-27,Shell,Copenhagen,145.44,**** 4333
+2026-01-27,Circle K,Copenhagen,131.16,**** 5444
+2026-01-27,SAS,Amsterdam,13.47,**** 6555
+2026-01-27,Starbucks,London,173.58,**** 7666
+2026-01-27,Café Central,Madrid,29.59,**** 1000
+2026-01-27,Café Central,Paris,175.39,**** 2111
+2026-01-27,Starbucks,Madrid,129.63,**** 3222
+2026-01-27,Shell,Paris,13.50,**** 4333
+2026-01-28,Pret,Berlin,103.28,**** 5444
+2026-01-29,DB Bahn,Berlin,144.24,**** 6555
+2026-01-29,Bolt,Oslo,24.39,**** 7666
+2026-01-29,Café Central,Stockholm,85.34,**** 1000
+2026-01-30,Taxi 4x35,Copenhagen,78.68,**** 2111
+2026-01-30,Bolt,Oslo,49.85,**** 3222
+2026-01-30,Pret,Berlin,75.85,**** 4333
+2026-01-30,Shell,Madrid,68.12,**** 5444
+2026-01-30,Starbucks,London,82.71,**** 6555
+2026-01-30,Lufthansa,Madrid,137.64,**** 7666
+2026-01-30,SAS,Oslo,149.77,**** 1000
+2026-01-30,Café Central,Copenhagen,88.98,**** 2111
+2026-01-30,SAS,London,60.63,**** 3222
+2026-01-30,DB Bahn,Stockholm,16.80,**** 4333
+2026-01-31,Café Central,London,70.61,**** 5444
+2026-01-31,Shell,Paris,60.57,**** 6555
+2026-01-31,Hotel Ibis,Berlin,67.14,**** 7666
+2026-01-31,Uber,Oslo,53.91,**** 1000
+2026-01-31,Café Central,Amsterdam,119.70,**** 2111
+2026-01-31,Café Central,Copenhagen,125.64,**** 3222
+2026-01-31,Starbucks,Berlin,169.41,**** 4333
+2026-01-31,Uber,Oslo,14.60,**** 5444
+2026-01-31,Shell,Madrid,166.41,**** 6555
+2026-01-31,DB Bahn,Paris,84.61,**** 7666
+2026-02-01,Bolt,Stockholm,152.38,**** 1000
+2026-02-02,Bolt,Paris,137.67,**** 2111
+2026-02-02,Shell,Paris,49.42,**** 3222
+2026-02-02,DB Bahn,Paris,32.08,**** 4333
+2026-02-02,Hotel Ibis,London,90.48,**** 5444
+2026-02-02,Taxi 4x35,Oslo,102.68,**** 6555
+2026-02-02,Pret,Madrid,59.77,**** 7666
+2026-02-02,Lufthansa,London,34.17,**** 1000
+2026-02-02,Shell,London,64.96,**** 2111
+2026-02-02,Starbucks,Paris,155.12,**** 3222
+2026-02-02,Shell,Oslo,14.95,**** 4333
+2026-02-02,Starbucks,Amsterdam,38.60,**** 5444
+2026-02-02,Shell,Copenhagen,127.88,**** 6555
+2026-02-03,Uber,Amsterdam,104.13,**** 7666
+2026-02-03,SAS,Oslo,42.64,**** 1000
+2026-02-04,Uber,Copenhagen,44.00,**** 2111
+2026-02-04,Shell,Paris,30.76,**** 3222
+2026-02-04,Lufthansa,Paris,3.35,**** 4333
+2026-02-04,SAS,Madrid,162.59,**** 5444
+2026-02-04,Shell,Berlin,78.43,**** 6555
+2026-02-04,Taxi 4x35,Amsterdam,63.34,**** 7666
+2026-02-04,DB Bahn,Copenhagen,57.22,**** 1000
+2026-02-04,Taxi 4x35,London,19.42,**** 2111
+2026-02-04,Café Central,Stockholm,145.43,**** 3222
+2026-02-04,SAS,Berlin,137.96,**** 4333
+2026-02-04,Circle K,London,12.54,**** 5444
+2026-02-04,Pret,Paris,157.31,**** 6555
+2026-02-05,DB Bahn,Paris,29.59,**** 7666
+2026-02-05,Taxi 4x35,Copenhagen,4.44,**** 1000
+2026-02-05,DB Bahn,Berlin,152.29,**** 2111
+2026-02-05,Starbucks,Paris,67.27,**** 3222
+2026-02-05,Lufthansa,Paris,54.02,**** 4333
+2026-02-05,Pret,Paris,120.05,**** 5444
+2026-02-05,DB Bahn,Copenhagen,7.39,**** 6555
+2026-02-05,Bolt,Madrid,154.68,**** 7666
+2026-02-05,Shell,Oslo,177.46,**** 1000
+2026-02-05,Starbucks,Paris,89.28,**** 2111
+2026-02-05,SAS,Stockholm,104.71,**** 3222
+2026-02-05,Café Central,London,136.19,**** 4333
+2026-02-05,Circle K,Madrid,38.20,**** 5444
+2026-02-05,Café Central,Madrid,22.97,**** 6555
+2026-02-05,Uber,Copenhagen,42.85,**** 7666
+2026-02-05,Uber,Madrid,36.02,**** 1000
+2026-02-05,Lufthansa,Stockholm,92.68,**** 2111
+2026-02-05,Uber,Paris,176.62,**** 3222
+2026-02-05,Café Central,Berlin,119.45,**** 4333
+2026-02-05,SAS,Paris,109.90,**** 5444
+2026-02-05,DB Bahn,London,61.26,**** 6555
+2026-02-05,Lufthansa,Paris,60.78,**** 7666
+2026-02-06,Uber,Amsterdam,32.06,**** 1000
+2026-02-06,Bolt,Paris,146.77,**** 2111
+2026-02-07,Lufthansa,Stockholm,68.28,**** 3222
+2026-02-08,Circle K,Madrid,138.38,**** 4333
+2026-02-08,Starbucks,Oslo,40.98,**** 5444
+2026-02-08,Bolt,London,20.99,**** 6555
+2026-02-08,Hotel Ibis,London,66.39,**** 7666
+2026-02-08,Shell,Paris,83.92,**** 1000
+2026-02-08,Hotel Ibis,Copenhagen,12.40,**** 2111
+2026-02-08,Pret,Oslo,100.61,**** 3222
+2026-02-08,Bolt,Oslo,74.86,**** 4333
+2026-02-08,Circle K,Copenhagen,116.80,**** 5444
+2026-02-08,DB Bahn,Copenhagen,14.75,**** 6555
+2026-02-08,Uber,Paris,157.44,**** 7666
+2026-02-08,Lufthansa,Madrid,121.31,**** 1000
+2026-02-09,Café Central,Oslo,93.04,**** 2111
+2026-02-09,Lufthansa,Berlin,136.02,**** 3222
+2026-02-09,Lufthansa,Berlin,158.89,**** 4333
+2026-02-09,Shell,Paris,79.95,**** 5444
+2026-02-09,Bolt,Stockholm,85.44,**** 6555
+2026-02-09,Café Central,London,48.11,**** 7666
+2026-02-09,Pret,Paris,163.18,**** 1000
+2026-02-09,Uber,Amsterdam,158.59,**** 2111
+2026-02-10,SAS,Paris,163.07,**** 3222
+2026-02-10,Taxi 4x35,Berlin,112.58,**** 4333
+2026-02-10,Circle K,Madrid,112.68,**** 5444
+2026-02-11,DB Bahn,Copenhagen,174.18,**** 6555
+2026-02-11,DB Bahn,Amsterdam,5.12,**** 7666
+2026-02-11,Shell,Copenhagen,79.60,**** 1000
+2026-02-11,Hotel Ibis,Amsterdam,148.00,**** 2111
+2026-02-11,Uber,Madrid,113.95,**** 3222
+2026-02-11,Hotel Ibis,Copenhagen,89.70,**** 4333
+2026-02-11,Hotel Ibis,Oslo,145.13,**** 5444
+2026-02-11,Lufthansa,Berlin,100.92,**** 6555
+2026-02-11,Taxi 4x35,Madrid,96.56,**** 7666
+2026-02-11,Starbucks,Stockholm,57.21,**** 1000
+2026-02-11,SAS,Amsterdam,58.14,**** 2111
+2026-02-11,SAS,London,150.63,**** 3222
+2026-02-11,Hotel Ibis,London,118.26,**** 4333
+2026-02-11,Starbucks,Oslo,70.97,**** 5444
+2026-02-11,Pret,Oslo,5.75,**** 6555
+2026-02-11,Taxi 4x35,Copenhagen,20.39,**** 7666
+2026-02-11,SAS,Paris,64.53,**** 1000
+2026-02-12,Starbucks,Oslo,95.85,**** 2111
+2026-02-12,Lufthansa,Madrid,121.38,**** 3222
+2026-02-13,Starbucks,Berlin,61.43,**** 4333
+2026-02-13,Starbucks,Paris,68.79,**** 5444
+2026-02-13,Bolt,Paris,170.54,**** 6555
+2026-02-13,Lufthansa,Paris,53.79,**** 7666
+2026-02-13,Shell,Amsterdam,58.95,**** 1000
+2026-02-14,SAS,Copenhagen,66.70,**** 2111
+2026-02-14,Bolt,Amsterdam,106.27,**** 3222
+2026-02-14,Uber,Oslo,65.89,**** 4333
+2026-02-14,Café Central,Berlin,48.65,**** 5444
+2026-02-14,Starbucks,Amsterdam,6.28,**** 6555
+2026-02-14,Starbucks,Stockholm,84.20,**** 7666
+2026-02-15,Circle K,Stockholm,161.32,**** 1000
+2026-02-16,DB Bahn,Copenhagen,17.96,**** 2111
+2026-02-16,Bolt,Madrid,88.77,**** 3222
+2026-02-16,Hotel Ibis,Copenhagen,80.26,**** 4333
+2026-02-16,Taxi 4x35,Berlin,154.80,**** 5444
+2026-02-16,Café Central,Oslo,103.47,**** 6555
+2026-02-16,DB Bahn,Copenhagen,77.69,**** 7666
+2026-02-16,Circle K,Paris,47.60,**** 1000
+2026-02-16,DB Bahn,Amsterdam,153.94,**** 2111
+2026-02-16,Café Central,Paris,44.34,**** 3222
+2026-02-16,Bolt,Copenhagen,34.02,**** 4333
+2026-02-16,Café Central,Copenhagen,159.41,**** 5444
+2026-02-16,Café Central,Madrid,141.68,**** 6555
+2026-02-16,Hotel Ibis,Berlin,138.47,**** 7666
+2026-02-16,DB Bahn,Amsterdam,136.46,**** 1000
+2026-02-16,DB Bahn,Paris,35.92,**** 2111
+2026-02-16,Hotel Ibis,Copenhagen,126.29,**** 3222
+2026-02-16,Bolt,Stockholm,134.18,**** 4333
+2026-02-16,Taxi 4x35,Berlin,65.22,**** 5444
+2026-02-16,Lufthansa,Amsterdam,88.24,**** 6555
+2026-02-16,Starbucks,Amsterdam,69.99,**** 7666
+2026-02-17,DB Bahn,Stockholm,178.51,**** 1000
+2026-02-17,Pret,Copenhagen,23.69,**** 2111
+2026-02-17,Hotel Ibis,Stockholm,62.67,**** 3222
+2026-02-17,Lufthansa,Stockholm,121.79,**** 4333
+2026-02-17,Circle K,Copenhagen,105.52,**** 5444
+2026-02-17,Lufthansa,Berlin,71.29,**** 6555
+2026-02-17,Starbucks,Oslo,11.16,**** 7666
+2026-02-17,SAS,Berlin,102.53,**** 1000
+2026-02-17,Café Central,London,161.21,**** 2111
+2026-02-17,Starbucks,Paris,93.01,**** 3222
+2026-02-18,Circle K,Amsterdam,125.37,**** 4333
+2026-02-18,DB Bahn,Madrid,166.16,**** 5444
+2026-02-19,Bolt,Madrid,64.92,**** 6555
+2026-02-19,DB Bahn,Berlin,168.45,**** 7666
+2026-02-19,Lufthansa,Paris,55.46,**** 1000
+2026-02-20,Circle K,Paris,106.71,**** 2111
+2026-02-20,Circle K,Stockholm,31.92,**** 3222
+2026-02-20,Bolt,Amsterdam,50.12,**** 4333
+2026-02-20,Bolt,Madrid,72.67,**** 5444
+2026-02-20,Pret,Berlin,52.84,**** 6555
+2026-02-20,Circle K,London,146.70,**** 7666
+2026-02-20,SAS,Amsterdam,100.68,**** 1000
+2026-02-20,DB Bahn,Oslo,13.36,**** 2111
+2026-02-20,Circle K,Berlin,16.15,**** 3222
+2026-02-20,Hotel Ibis,Oslo,141.60,**** 4333
+2026-02-20,Hotel Ibis,Stockholm,159.44,**** 5444
+2026-02-20,Starbucks,London,70.46,**** 6555
+2026-02-20,Lufthansa,Oslo,73.15,**** 7666
+2026-02-20,SAS,Amsterdam,43.36,**** 1000
+2026-02-21,Uber,Berlin,60.79,**** 2111
+2026-02-22,Uber,Madrid,28.92,**** 3222
+2026-02-23,Starbucks,Copenhagen,123.48,**** 4333
+2026-02-23,Taxi 4x35,London,69.99,**** 5444
+2026-02-23,Hotel Ibis,Stockholm,175.19,**** 6555
+2026-02-23,Uber,Berlin,104.42,**** 7666
+2026-02-23,Taxi 4x35,Oslo,82.16,**** 1000
+2026-02-23,Starbucks,Stockholm,98.06,**** 2111
+2026-02-23,Hotel Ibis,Stockholm,151.50,**** 3222
+2026-02-23,Lufthansa,London,5.32,**** 4333
+2026-02-23,Bolt,Copenhagen,159.34,**** 5444
+2026-02-23,Lufthansa,Paris,17.68,**** 6555
+2026-02-23,Lufthansa,Berlin,154.40,**** 7666
+2026-02-23,Pret,Berlin,30.17,**** 1000
+2026-02-23,Starbucks,Copenhagen,91.52,**** 2111
+2026-02-23,Café Central,Madrid,45.79,**** 3222
+2026-02-23,DB Bahn,Oslo,110.90,**** 4333
+2026-02-23,SAS,Oslo,50.09,**** 5444
+2026-02-23,Shell,Paris,92.45,**** 6555
+2026-02-23,Bolt,Paris,115.60,**** 7666
+2026-02-23,DB Bahn,Amsterdam,24.47,**** 1000
+2026-02-23,Pret,Paris,148.67,**** 2111
+2026-02-23,Circle K,Berlin,59.94,**** 3222
+2026-02-23,SAS,Paris,174.04,**** 4333
+2026-02-23,Hotel Ibis,Berlin,178.98,**** 5444
+2026-02-23,Café Central,Amsterdam,42.06,**** 6555
+2026-02-23,Starbucks,Berlin,87.87,**** 7666
+2026-02-23,Shell,Amsterdam,150.77,**** 1000
+2026-02-23,SAS,London,89.98,**** 2111
+2026-02-23,Shell,Madrid,108.88,**** 3222
+2026-02-23,Starbucks,Oslo,40.93,**** 4333
+2026-02-23,DB Bahn,Copenhagen,139.02,**** 5444
+2026-02-24,Taxi 4x35,Oslo,66.09,**** 6555
+2026-02-24,Bolt,Amsterdam,160.67,**** 7666
+2026-02-24,Café Central,Amsterdam,154.37,**** 1000
+2026-02-24,Taxi 4x35,Copenhagen,31.60,**** 2111
+2026-02-24,Bolt,Madrid,86.55,**** 3222
+2026-02-24,Bolt,Paris,65.44,**** 4333
+2026-02-24,Circle K,Stockholm,129.09,**** 5444
+2026-02-24,DB Bahn,Oslo,168.49,**** 6555
+2026-02-24,Lufthansa,Stockholm,170.84,**** 7666
+2026-02-24,Café Central,Stockholm,101.53,**** 1000
+2026-02-24,Hotel Ibis,Copenhagen,175.25,**** 2111
+2026-02-24,Shell,Madrid,63.76,**** 3222
+2026-02-24,Taxi 4x35,London,151.47,**** 4333
+2026-02-24,DB Bahn,Berlin,30.33,**** 5444
+2026-02-24,DB Bahn,Oslo,11.94,**** 6555
+2026-02-24,Circle K,Stockholm,160.09,**** 7666
+2026-02-25,Lufthansa,Copenhagen,109.54,**** 1000
+2026-02-25,Shell,Madrid,126.56,**** 2111
+2026-02-25,Circle K,Paris,116.69,**** 3222
+2026-02-25,Pret,Oslo,171.18,**** 4333
+2026-02-25,Starbucks,Stockholm,18.37,**** 5444
+2026-02-25,Taxi 4x35,Amsterdam,25.95,**** 6555
+2026-02-25,Uber,Oslo,105.79,**** 7666
+2026-02-25,Taxi 4x35,London,112.67,**** 1000
+2026-02-25,Hotel Ibis,Amsterdam,34.14,**** 2111
+2026-02-26,Starbucks,Copenhagen,175.43,**** 3222
+2026-02-26,Taxi 4x35,Paris,135.13,**** 4333
+2026-02-26,SAS,Copenhagen,82.34,**** 5444
+2026-02-26,Lufthansa,Paris,137.52,**** 6555
+2026-02-26,Uber,Paris,54.47,**** 7666
+2026-02-26,Taxi 4x35,Madrid,13.87,**** 1000
+2026-02-26,Pret,Oslo,56.48,**** 2111
+2026-02-26,Pret,Copenhagen,15.09,**** 3222
+2026-02-26,SAS,Amsterdam,136.51,**** 4333
+2026-02-26,Café Central,London,178.63,**** 5444
+2026-02-26,DB Bahn,Berlin,159.25,**** 6555
+2026-02-26,DB Bahn,London,112.59,**** 7666
+2026-02-26,Pret,Oslo,141.62,**** 1000
+2026-02-26,Lufthansa,Copenhagen,138.23,**** 2111
+2026-02-26,Pret,Amsterdam,155.81,**** 3222
+2026-02-26,Pret,Copenhagen,73.76,**** 4333
+2026-02-26,Shell,Oslo,40.62,**** 5444
+2026-02-26,Starbucks,Madrid,176.08,**** 6555
+2026-02-26,SAS,Paris,58.33,**** 7666
+2026-02-26,Shell,Stockholm,147.89,**** 1000
+2026-02-26,DB Bahn,Madrid,114.65,**** 2111
+2026-02-27,Café Central,Madrid,45.71,**** 3222
+2026-02-27,Café Central,London,138.54,**** 4333
+2026-02-27,Uber,Amsterdam,131.26,**** 5444
+2026-02-27,DB Bahn,Stockholm,140.61,**** 6555
+2026-02-27,Taxi 4x35,London,68.92,**** 7666
+2026-02-27,Uber,Amsterdam,88.36,**** 1000
+2026-02-27,Pret,Oslo,105.96,**** 2111
+2026-02-27,Starbucks,Madrid,121.09,**** 3222
+2026-02-27,Café Central,Amsterdam,68.88,**** 4333
+2026-02-27,Café Central,Berlin,10.32,**** 5444
+2026-02-28,Café Central,Berlin,37.04,**** 6555
+2026-02-28,Bolt,Amsterdam,53.46,**** 7666
+2026-02-28,DB Bahn,Stockholm,43.64,**** 1000
+2026-02-28,Lufthansa,Stockholm,40.71,**** 2111
+2026-02-28,Starbucks,Amsterdam,20.55,**** 3222
+2026-02-28,Shell,Copenhagen,177.72,**** 4333
+2026-02-28,Circle K,London,61.70,**** 5444
+2026-02-28,Bolt,Berlin,64.22,**** 6555
+2026-02-28,Lufthansa,Berlin,136.85,**** 7666
+2026-02-28,Shell,Stockholm,65.86,**** 1000
+2026-02-28,Bolt,Berlin,77.05,**** 2111
+2026-02-28,Taxi 4x35,Paris,69.21,**** 3222
+2026-02-28,SAS,Berlin,40.30,**** 4333
+2026-02-28,Pret,Stockholm,6.13,**** 5444
+2026-02-28,Pret,London,38.16,**** 6555
+2026-02-28,Pret,Oslo,57.12,**** 7666
+2026-03-01,Café Central,Stockholm,31.26,**** 1000
+2026-03-01,Circle K,Stockholm,135.54,**** 2111
+2026-03-01,Pret,Oslo,67.74,**** 3222
+2026-03-01,Uber,Amsterdam,99.89,**** 4333
+2026-03-02,Shell,Stockholm,155.01,**** 5444
+2026-03-03,SAS,Madrid,15.78,**** 6555
+2026-03-03,SAS,Berlin,99.04,**** 7666
+2026-03-03,Uber,Stockholm,12.44,**** 1000
+2026-03-04,Taxi 4x35,Berlin,79.64,**** 2111
+2026-03-04,Lufthansa,Stockholm,101.70,**** 3222
+2026-03-04,SAS,Madrid,167.89,**** 4333
+2026-03-04,SAS,Amsterdam,78.44,**** 5444
+2026-03-04,Uber,Copenhagen,149.64,**** 6555
+2026-03-05,Taxi 4x35,London,175.60,**** 7666
+2026-03-05,Lufthansa,Amsterdam,101.59,**** 1000
+2026-03-05,Bolt,London,141.97,**** 2111
+2026-03-05,Circle K,Oslo,8.78,**** 3222
+2026-03-05,Shell,Stockholm,156.68,**** 4333
+2026-03-05,Uber,Amsterdam,72.42,**** 5444
+2026-03-05,Starbucks,Madrid,139.35,**** 6555
+2026-03-06,Circle K,Stockholm,150.65,**** 7666
+2026-03-06,Bolt,Amsterdam,15.97,**** 1000
+2026-03-06,SAS,Berlin,36.04,**** 2111
+2026-03-06,Lufthansa,Stockholm,175.47,**** 3222
+2026-03-06,Starbucks,Amsterdam,158.93,**** 4333
+2026-03-06,Starbucks,Oslo,19.23,**** 5444
+2026-03-07,DB Bahn,Madrid,161.77,**** 6555
+2026-03-07,DB Bahn,London,168.94,**** 7666
+2026-03-08,Hotel Ibis,Stockholm,170.26,**** 1000
+2026-03-08,Starbucks,Stockholm,98.79,**** 2111
+2026-03-08,DB Bahn,Oslo,33.12,**** 3222
+2026-03-08,Bolt,Copenhagen,61.08,**** 4333
+2026-03-08,Bolt,Amsterdam,111.22,**** 5444
+2026-03-08,Pret,Amsterdam,27.38,**** 6555
+2026-03-08,DB Bahn,Madrid,149.17,**** 7666
+2026-03-08,Café Central,Amsterdam,103.47,**** 1000
+2026-03-09,Bolt,Stockholm,74.57,**** 2111
+2026-03-09,DB Bahn,Stockholm,16.21,**** 3222
+2026-03-09,SAS,Berlin,84.75,**** 4333
+2026-03-09,Uber,Berlin,132.18,**** 5444
+2026-03-09,Pret,Paris,85.16,**** 6555
+2026-03-09,Hotel Ibis,Madrid,177.58,**** 7666
+2026-03-09,Shell,Madrid,146.65,**** 1000
+2026-03-09,Shell,Madrid,100.71,**** 2111
+2026-03-09,DB Bahn,Copenhagen,89.31,**** 3222
+2026-03-09,DB Bahn,Amsterdam,13.73,**** 4333
+2026-03-10,Café Central,Madrid,176.20,**** 5444
+2026-03-10,Hotel Ibis,Amsterdam,76.84,**** 6555
+2026-03-10,Shell,Amsterdam,72.09,**** 7666
+2026-03-10,Uber,Berlin,141.73,**** 1000
+2026-03-10,Hotel Ibis,Oslo,143.86,**** 2111
+2026-03-10,Taxi 4x35,Paris,164.76,**** 3222
+2026-03-10,Bolt,Copenhagen,161.34,**** 4333
+2026-03-10,Bolt,Madrid,165.30,**** 5444
+2026-03-10,Taxi 4x35,Copenhagen,149.50,**** 6555
+2026-03-10,SAS,London,139.79,**** 7666
+2026-03-11,Lufthansa,London,7.84,**** 1000
+2026-03-11,Café Central,London,39.67,**** 2111
+2026-03-11,Uber,Paris,13.16,**** 3222
+2026-03-11,SAS,London,61.29,**** 4333
+2026-03-11,Pret,Oslo,135.29,**** 5444
+2026-03-11,Taxi 4x35,London,9.51,**** 6555
+2026-03-11,Circle K,Oslo,77.72,**** 7666
+2026-03-11,Hotel Ibis,Oslo,140.30,**** 1000
+2026-03-11,Lufthansa,Amsterdam,151.29,**** 2111
+2026-03-11,Taxi 4x35,Berlin,118.42,**** 3222
+2026-03-12,Hotel Ibis,Madrid,140.09,**** 4333
+2026-03-12,Uber,Amsterdam,18.85,**** 5444
+2026-03-12,Starbucks,Copenhagen,157.61,**** 6555
+2026-03-12,Pret,Paris,78.84,**** 7666
+2026-03-13,Lufthansa,Madrid,108.27,**** 1000
+2026-03-14,Starbucks,Oslo,49.39,**** 2111
+2026-03-14,Bolt,Paris,158.64,**** 3222
+2026-03-14,Taxi 4x35,Paris,71.51,**** 4333
+2026-03-15,Shell,Oslo,173.06,**** 5444
+2026-03-15,SAS,Oslo,25.10,**** 6555
+2026-03-15,Taxi 4x35,Copenhagen,85.93,**** 7666
+2026-03-15,Pret,Copenhagen,114.31,**** 1000
+2026-03-15,DB Bahn,Berlin,101.65,**** 2111
+2026-03-15,Hotel Ibis,Madrid,91.50,**** 3222
+2026-03-15,Taxi 4x35,Stockholm,65.29,**** 4333
+2026-03-15,Café Central,Oslo,65.16,**** 5444
+2026-03-15,Pret,Paris,174.62,**** 6555
+2026-03-15,Lufthansa,Stockholm,109.67,**** 7666
+2026-03-15,Circle K,Paris,43.93,**** 1000
+2026-03-15,Café Central,Paris,43.49,**** 2111
+2026-03-15,Café Central,London,168.46,**** 3222
+2026-03-15,Shell,Berlin,135.97,**** 4333
+2026-03-16,Starbucks,Paris,50.01,**** 5444
+2026-03-16,Lufthansa,London,133.83,**** 6555
+2026-03-16,Starbucks,Amsterdam,155.70,**** 7666
+2026-03-16,Lufthansa,Berlin,152.72,**** 1000
+2026-03-16,Starbucks,Madrid,121.44,**** 2111
+2026-03-16,Hotel Ibis,Copenhagen,5.10,**** 3222
+2026-03-16,Uber,Berlin,179.60,**** 4333
+2026-03-17,Circle K,Oslo,108.75,**** 5444
+2026-03-17,Pret,Oslo,168.73,**** 6555
+2026-03-18,Café Central,Oslo,137.52,**** 7666
+2026-03-19,Bolt,Oslo,142.39,**** 1000
+2026-03-19,Pret,Berlin,103.72,**** 2111
+2026-03-20,Lufthansa,Madrid,112.35,**** 3222
+2026-03-20,Circle K,Paris,28.88,**** 4333
+2026-03-21,Pret,Berlin,161.27,**** 5444
+2026-03-22,Uber,Amsterdam,162.58,**** 6555
+2026-03-23,DB Bahn,Copenhagen,90.91,**** 7666
+2026-03-23,DB Bahn,Berlin,9.97,**** 1000
+2026-03-23,Café Central,Stockholm,27.59,**** 2111
+2026-03-23,Café Central,Berlin,91.87,**** 3222
+2026-03-23,Lufthansa,Madrid,46.29,**** 4333
+2026-03-23,DB Bahn,Paris,81.46,**** 5444
+2026-03-23,Café Central,Oslo,164.79,**** 6555
+2026-03-24,Pret,London,123.04,**** 7666
+2026-03-24,Starbucks,Paris,142.41,**** 1000
+2026-03-24,Circle K,Stockholm,67.13,**** 2111
+2026-03-24,Lufthansa,London,9.95,**** 3222
+2026-03-24,Pret,Stockholm,103.89,**** 4333
+2026-03-24,Bolt,Copenhagen,149.05,**** 5444
+2026-03-24,Lufthansa,London,81.36,**** 6555
+2026-03-24,Café Central,Stockholm,52.70,**** 7666
+2026-03-24,SAS,Copenhagen,31.28,**** 1000
+2026-03-25,SAS,Berlin,18.80,**** 2111
+2026-03-25,DB Bahn,Paris,93.74,**** 3222
+2026-03-25,SAS,Berlin,116.12,**** 4333
+2026-03-25,Shell,Berlin,120.07,**** 5444
+2026-03-25,Lufthansa,Oslo,10.57,**** 6555
+2026-03-25,Uber,London,39.49,**** 7666
+2026-03-25,Starbucks,Oslo,137.82,**** 1000
+2026-03-25,Shell,London,171.46,**** 2111
+2026-03-25,Shell,London,15.91,**** 3222
+2026-03-25,Café Central,Stockholm,80.80,**** 4333
+2026-03-26,Starbucks,Stockholm,133.89,**** 5444
+2026-03-26,Hotel Ibis,Amsterdam,37.53,**** 6555
+2026-03-26,DB Bahn,Amsterdam,148.16,**** 7666
+2026-03-26,DB Bahn,Oslo,33.21,**** 1000
+2026-03-26,Uber,Oslo,98.63,**** 2111
+2026-03-26,Hotel Ibis,Copenhagen,160.91,**** 3222
+2026-03-26,Starbucks,Copenhagen,167.28,**** 4333
+2026-03-26,SAS,Madrid,179.58,**** 5444
+2026-03-26,Café Central,Madrid,13.41,**** 6555
+2026-03-26,Uber,Berlin,126.25,**** 7666
+2026-03-26,DB Bahn,Berlin,95.28,**** 1000
+2026-03-26,Lufthansa,Stockholm,19.33,**** 2111
+2026-03-26,DB Bahn,Stockholm,177.26,**** 3222
+2026-03-26,Bolt,Madrid,5.38,**** 4333
+2026-03-26,Pret,Amsterdam,109.16,**** 5444
+2026-03-26,Bolt,London,154.50,**** 6555
+2026-03-26,Pret,Amsterdam,138.52,**** 7666
+2026-03-26,DB Bahn,Madrid,152.40,**** 1000
+2026-03-26,DB Bahn,Amsterdam,36.72,**** 2111
+2026-03-26,Starbucks,Copenhagen,161.94,**** 3222
+2026-03-26,Café Central,Oslo,5.80,**** 4333
+2026-03-26,Shell,Berlin,110.97,**** 5444
+2026-03-26,DB Bahn,Stockholm,116.63,**** 6555
+2026-03-26,Shell,Copenhagen,161.74,**** 7666
+2026-03-27,Bolt,Paris,76.80,**** 1000
+2026-03-27,Café Central,Berlin,9.36,**** 2111
+2026-03-27,Starbucks,Stockholm,95.37,**** 3222
+2026-03-27,Starbucks,Berlin,125.32,**** 4333
+2026-03-27,Lufthansa,Copenhagen,76.13,**** 5444
+2026-03-27,Taxi 4x35,Madrid,26.10,**** 6555
+2026-03-27,Shell,London,84.32,**** 7666
+2026-03-27,SAS,Stockholm,137.31,**** 1000
+2026-03-28,Uber,Amsterdam,10.94,**** 2111
+2026-03-29,Shell,London,169.00,**** 3222
+2026-03-29,DB Bahn,Stockholm,61.55,**** 4333
+2026-03-29,Taxi 4x35,Stockholm,144.44,**** 5444
+2026-03-30,Bolt,Madrid,154.95,**** 6555
+2026-03-31,Bolt,Paris,79.83,**** 7666
+2026-03-31,Pret,London,63.69,**** 1000
+2026-03-31,Lufthansa,Madrid,128.33,**** 2111
+2026-03-31,DB Bahn,Copenhagen,126.35,**** 3222
+2026-03-31,Uber,Copenhagen,137.55,**** 4333
+2026-03-31,Shell,Stockholm,114.70,**** 5444
+2026-03-31,Shell,Madrid,96.31,**** 6555
+2026-03-31,Starbucks,Oslo,143.46,**** 7666
+2026-03-31,Bolt,Berlin,88.96,**** 1000
+2026-04-01,Café Central,Amsterdam,134.95,**** 2111
+2026-04-01,Shell,Paris,29.69,**** 3222
+2026-04-02,Starbucks,Copenhagen,28.94,**** 4333
+2026-04-03,Pret,Madrid,7.19,**** 5444
+2026-04-04,Hotel Ibis,Madrid,74.98,**** 6555
+2026-04-04,Shell,Madrid,113.14,**** 7666
+2026-04-04,Shell,Berlin,102.06,**** 1000
+2026-04-05,Bolt,London,68.96,**** 2111
+2026-04-06,Taxi 4x35,Paris,59.78,**** 3222
+2026-04-06,Pret,Madrid,114.86,**** 4333
+2026-04-06,DB Bahn,Berlin,96.88,**** 5444
+2026-04-06,Circle K,Oslo,26.47,**** 6555
+2026-04-06,Uber,Paris,47.60,**** 7666
+2026-04-07,Shell,London,177.14,**** 1000
+2026-04-07,Shell,Paris,153.50,**** 2111
+2026-04-07,Taxi 4x35,Madrid,57.92,**** 3222
+2026-04-07,Café Central,Paris,93.67,**** 4333
+2026-04-08,Shell,Copenhagen,132.16,**** 5444
+2026-04-08,Shell,Madrid,119.16,**** 6555
+2026-04-08,Pret,Copenhagen,6.53,**** 7666
+2026-04-08,Uber,Copenhagen,92.23,**** 1000
+2026-04-08,Taxi 4x35,Berlin,78.17,**** 2111
+2026-04-08,Starbucks,Berlin,66.79,**** 3222
+2026-04-08,Shell,Amsterdam,156.72,**** 4333
+2026-04-08,Uber,Stockholm,168.09,**** 5444
+2026-04-08,SAS,Stockholm,141.30,**** 6555
+2026-04-08,SAS,Oslo,148.75,**** 7666
+2026-04-08,Uber,Madrid,29.47,**** 1000
+2026-04-08,Pret,London,31.45,**** 2111
+2026-04-08,Shell,Copenhagen,153.64,**** 3222
+2026-04-08,Circle K,Oslo,28.68,**** 4333
+2026-04-08,Hotel Ibis,Berlin,79.35,**** 5444
+2026-04-08,SAS,Berlin,92.33,**** 6555
+2026-04-08,Shell,London,43.07,**** 7666
+2026-04-08,SAS,Copenhagen,103.40,**** 1000
+2026-04-09,Taxi 4x35,Oslo,135.68,**** 2111
+2026-04-09,Shell,Paris,154.29,**** 3222
+2026-04-09,Uber,Stockholm,45.86,**** 4333
+2026-04-09,Circle K,Amsterdam,168.56,**** 5444
+2026-04-09,Hotel Ibis,Oslo,51.05,**** 6555
+2026-04-09,Circle K,Stockholm,100.36,**** 7666
+2026-04-09,Hotel Ibis,Berlin,93.96,**** 1000
+2026-04-10,SAS,Madrid,27.95,**** 2111
+2026-04-10,Pret,Oslo,63.48,**** 3222
+2026-04-10,DB Bahn,Stockholm,51.01,**** 4333
+2026-04-10,Starbucks,Berlin,115.70,**** 5444
+2026-04-10,Taxi 4x35,Berlin,46.65,**** 6555
+2026-04-10,Circle K,Stockholm,153.78,**** 7666
+2026-04-10,Taxi 4x35,London,89.71,**** 1000
+2026-04-10,Starbucks,Copenhagen,88.39,**** 2111
+2026-04-10,SAS,Amsterdam,33.92,**** 3222
+2026-04-10,Lufthansa,Stockholm,164.69,**** 4333
+2026-04-10,SAS,Madrid,19.52,**** 5444
+2026-04-10,Starbucks,Stockholm,161.65,**** 6555
+2026-04-10,Lufthansa,Amsterdam,9.48,**** 7666
+2026-04-10,SAS,Oslo,81.30,**** 1000
+2026-04-10,Circle K,London,37.97,**** 2111
+2026-04-10,Circle K,Berlin,54.57,**** 3222
+2026-04-10,Uber,Berlin,115.75,**** 4333
+2026-04-10,Uber,Stockholm,178.60,**** 5444
+2026-04-10,Starbucks,Paris,30.60,**** 6555
+2026-04-10,Hotel Ibis,Madrid,109.33,**** 7666
+2026-04-10,SAS,London,40.89,**** 1000
+2026-04-10,Taxi 4x35,Oslo,85.42,**** 2111
+2026-04-10,Uber,Stockholm,150.95,**** 3222
+2026-04-10,Lufthansa,Paris,53.13,**** 4333
+2026-04-10,Taxi 4x35,Madrid,43.55,**** 5444
+2026-04-10,Bolt,Copenhagen,120.51,**** 6555
+2026-04-11,Uber,Paris,18.91,**** 7666
+2026-04-11,Circle K,Paris,128.71,**** 1000
+2026-04-11,Starbucks,Paris,59.68,**** 2111
+2026-04-11,Shell,Oslo,51.34,**** 3222
+2026-04-12,Hotel Ibis,Stockholm,155.24,**** 4333
+2026-04-12,Uber,Berlin,96.78,**** 5444
+2026-04-12,Hotel Ibis,Paris,91.22,**** 6555
+2026-04-12,SAS,Stockholm,67.48,**** 7666
+2026-04-12,Uber,Madrid,24.86,**** 1000
+2026-04-12,Circle K,Amsterdam,100.36,**** 2111
+2026-04-12,Lufthansa,Copenhagen,164.83,**** 3222
+2026-04-12,Taxi 4x35,Copenhagen,130.90,**** 4333
+2026-04-12,Hotel Ibis,Oslo,28.00,**** 5444
+2026-04-13,Shell,Copenhagen,127.33,**** 6555
+2026-04-13,SAS,Berlin,72.85,**** 7666
+2026-04-13,Taxi 4x35,Stockholm,97.26,**** 1000
+2026-04-14,Hotel Ibis,Berlin,173.40,**** 2111
+2026-04-14,Lufthansa,Madrid,165.35,**** 3222
+2026-04-14,SAS,Amsterdam,39.61,**** 4333
+2026-04-14,Shell,Amsterdam,178.48,**** 5444
+2026-04-14,Circle K,Paris,124.76,**** 6555
+2026-04-14,Taxi 4x35,Oslo,76.55,**** 7666
+2026-04-14,Taxi 4x35,Amsterdam,19.02,**** 1000
+2026-04-14,SAS,Berlin,105.74,**** 2111
+2026-04-15,Taxi 4x35,Berlin,83.62,**** 3222
+2026-04-16,Taxi 4x35,Berlin,22.78,**** 4333
+2026-04-16,Starbucks,London,66.47,**** 5444
+2026-04-16,Shell,Oslo,15.14,**** 6555
+2026-04-16,Bolt,Stockholm,116.95,**** 7666
+2026-04-16,Café Central,Oslo,110.43,**** 1000
+2026-04-16,SAS,Paris,109.71,**** 2111
+2026-04-17,Hotel Ibis,London,58.71,**** 3222
+2026-04-17,Hotel Ibis,Paris,96.98,**** 4333
+2026-04-17,Brasserie Lumière,Paris,96.40,**** 5444
+2026-04-17,Starbucks,Copenhagen,137.69,**** 6555
+2026-04-17,Circle K,London,34.72,**** 7666
+2026-04-18,DB Bahn,Paris,75.42,**** 1000
+2026-04-18,Lufthansa,Oslo,97.42,**** 2111
+2026-04-19,Uber,Paris,177.12,**** 3222
+2026-04-19,Pret,Amsterdam,133.05,**** 4333
+2026-04-19,Café Central,London,20.55,**** 5444
+2026-04-19,Lufthansa,Oslo,54.00,**** 6555
+2026-04-19,Lufthansa,Paris,106.04,**** 7666
+2026-04-20,Uber,Copenhagen,103.62,**** 1000
+2026-04-21,Pret,Madrid,123.60,**** 2111
+2026-04-22,DB Bahn,Stockholm,136.86,**** 3222
+2026-04-22,Café Central,Berlin,31.78,**** 4333
+2026-04-22,Café Central,Paris,157.47,**** 5444
+2026-04-22,Hotel Ibis,London,69.25,**** 6555
+2026-04-22,SAS,Stockholm,143.45,**** 7666
+2026-04-22,Bolt,Oslo,116.49,**** 1000
+2026-04-22,Hotel Ibis,Paris,6.08,**** 2111
+2026-04-22,Café Central,Stockholm,154.87,**** 3222
+2026-04-23,DB Bahn,London,170.95,**** 4333
+2026-04-23,Lufthansa,Amsterdam,68.28,**** 5444
+2026-04-23,DB Bahn,Copenhagen,47.37,**** 6555
+2026-04-23,Hotel Ibis,Copenhagen,46.43,**** 7666
+2026-04-23,Hotel Ibis,Stockholm,137.53,**** 1000
+2026-04-23,Circle K,Copenhagen,60.31,**** 2111
+2026-04-23,Bolt,Paris,5.40,**** 3222
+2026-04-24,Circle K,Amsterdam,115.48,**** 4333
+2026-04-24,DB Bahn,Amsterdam,83.38,**** 5444
+2026-04-24,Taxi 4x35,Oslo,50.30,**** 6555
+2026-04-24,SAS,Copenhagen,89.76,**** 7666
+2026-04-24,DB Bahn,Oslo,159.17,**** 1000
+2026-04-24,DB Bahn,Copenhagen,37.38,**** 2111
+2026-04-24,Taxi 4x35,Oslo,110.21,**** 3222
+2026-04-24,DB Bahn,Paris,73.19,**** 4333
+2026-04-24,Starbucks,Amsterdam,37.82,**** 5444
+2026-04-24,Circle K,Stockholm,81.07,**** 6555
+2026-04-24,Starbucks,Copenhagen,143.16,**** 7666
+2026-04-24,DB Bahn,Amsterdam,113.90,**** 1000
+2026-04-24,Hotel Ibis,Madrid,63.02,**** 2111
+2026-04-25,Café Central,Copenhagen,64.70,**** 3222
+2026-04-25,Café Central,Amsterdam,94.85,**** 4333
+2026-04-26,Uber,Copenhagen,102.11,**** 5444
+2026-04-26,Hotel Ibis,Amsterdam,57.60,**** 6555
+2026-04-26,Café Central,Stockholm,152.44,**** 7666
+2026-04-26,DB Bahn,London,87.20,**** 1000
+2026-04-26,Hotel Ibis,Stockholm,163.26,**** 2111
+2026-04-26,Starbucks,London,70.29,**** 3222
+2026-04-26,Starbucks,Berlin,17.06,**** 4333
+2026-04-26,Circle K,Stockholm,82.19,**** 5444
+2026-04-26,Hotel Ibis,London,72.48,**** 6555
+2026-04-26,Lufthansa,Berlin,47.38,**** 7666
+2026-04-26,SAS,Stockholm,175.36,**** 1000
+2026-04-26,SAS,Copenhagen,8.15,**** 2111
+2026-04-26,Hotel Ibis,Copenhagen,7.64,**** 3222
+2026-04-26,Café Central,Paris,96.35,**** 4333
+2026-04-26,Hotel Ibis,Madrid,167.07,**** 5444
+2026-04-26,Starbucks,Amsterdam,60.14,**** 6555
+2026-04-26,Shell,Berlin,107.46,**** 7666
+2026-04-27,Shell,Oslo,44.89,**** 1000
+2026-04-27,Taxi 4x35,Amsterdam,112.27,**** 2111
+2026-04-27,Bolt,Madrid,165.40,**** 3222
+2026-04-28,Café Central,Paris,52.68,**** 4333
+2026-04-28,Café Central,Madrid,53.50,**** 5444
+2026-04-28,DB Bahn,Madrid,52.17,**** 6555
+2026-04-28,Pret,London,60.31,**** 7666
+2026-04-28,Uber,Oslo,23.43,**** 1000
+2026-04-29,Pret,Madrid,34.49,**** 2111
+2026-04-29,Hotel Ibis,Copenhagen,27.15,**** 3222
+2026-04-29,Hotel Ibis,Copenhagen,140.87,**** 4333
+2026-04-30,Taxi 4x35,Copenhagen,61.15,**** 5444
+2026-04-30,Uber,Copenhagen,15.12,**** 6555
+2026-04-30,Shell,Amsterdam,105.73,**** 7666
+2026-05-01,Lufthansa,Stockholm,50.43,**** 1000
+2026-05-01,DB Bahn,Berlin,131.91,**** 2111
+2026-05-01,Pret,Madrid,133.05,**** 3222
+2026-05-01,Taxi 4x35,Amsterdam,144.61,**** 4333
+2026-05-01,Starbucks,Stockholm,28.65,**** 5444
+2026-05-01,Shell,Stockholm,170.21,**** 6555
+2026-05-01,Lufthansa,Paris,12.04,**** 7666
+2026-05-01,Bolt,London,22.53,**** 1000
+2026-05-01,Lufthansa,Copenhagen,43.56,**** 2111
+2026-05-01,Bolt,Berlin,176.10,**** 3222
+2026-05-01,Hotel Ibis,Paris,80.30,**** 4333
+2026-05-01,Circle K,Stockholm,165.70,**** 5444
+2026-05-01,Taxi 4x35,Oslo,96.05,**** 6555
+2026-05-01,Pret,Amsterdam,92.28,**** 7666
+2026-05-01,Hotel Ibis,Berlin,53.02,**** 1000
+2026-05-01,Hotel Ibis,Amsterdam,82.04,**** 2111
+2026-05-02,Starbucks,Oslo,3.38,**** 3222
+2026-05-02,Café Central,Madrid,6.95,**** 4333
+2026-05-02,Pret,London,4.18,**** 5444
+2026-05-02,Café Central,Madrid,33.12,**** 6555
+2026-05-02,Hotel Ibis,Paris,96.43,**** 7666
+2026-05-02,Lufthansa,Oslo,125.13,**** 1000
+2026-05-02,Bolt,Amsterdam,96.15,**** 2111
+2026-05-02,Starbucks,Berlin,37.80,**** 3222
+2026-05-02,Taxi 4x35,Oslo,31.50,**** 4333
+2026-05-02,Uber,Paris,11.53,**** 5444
+2026-05-02,Taxi 4x35,Madrid,71.81,**** 6555
+2026-05-02,SAS,Berlin,106.94,**** 7666
+2026-05-02,Lufthansa,Copenhagen,168.03,**** 1000
+2026-05-02,Shell,Stockholm,158.52,**** 2111
+2026-05-02,Uber,London,112.28,**** 3222
+2026-05-02,Pret,Paris,35.06,**** 4333
+2026-05-02,DB Bahn,Berlin,73.97,**** 5444
+2026-05-02,Lufthansa,London,124.61,**** 6555
+2026-05-02,Shell,Oslo,20.19,**** 7666
+2026-05-02,Café Central,Stockholm,163.78,**** 1000
+2026-05-02,Taxi 4x35,London,143.12,**** 2111
+2026-05-02,Circle K,Amsterdam,13.77,**** 3222
+2026-05-02,Taxi 4x35,Berlin,32.74,**** 4333
+2026-05-02,DB Bahn,Madrid,41.89,**** 5444
+2026-05-02,Starbucks,London,168.79,**** 6555
+2026-05-03,SAS,Stockholm,27.23,**** 7666
+2026-05-03,Shell,Oslo,86.07,**** 1000
+2026-05-03,Starbucks,London,121.10,**** 2111
+2026-05-03,Shell,Madrid,46.68,**** 3222
+2026-05-03,Taxi 4x35,Copenhagen,178.26,**** 4333
+2026-05-03,Bolt,Oslo,137.62,**** 5444
+2026-05-03,Circle K,Paris,109.20,**** 6555
+2026-05-03,Bolt,Berlin,62.38,**** 7666
+2026-05-03,Lufthansa,Copenhagen,22.65,**** 1000
+2026-05-03,Lufthansa,Paris,48.36,**** 2111
+2026-05-04,SAS,Berlin,154.50,**** 3222
+2026-05-04,Bolt,Paris,96.41,**** 4333
+2026-05-04,Starbucks,London,167.21,**** 5444
+2026-05-05,Café Central,Berlin,110.89,**** 6555
+2026-05-05,Starbucks,Oslo,114.67,**** 7666
+2026-05-05,Lufthansa,Oslo,71.19,**** 1000
+2026-05-06,Circle K,Copenhagen,105.57,**** 2111
+2026-05-06,Uber,Copenhagen,35.31,**** 3222
+2026-05-06,Circle K,Paris,65.55,**** 4333
+2026-05-06,Starbucks,Paris,54.97,**** 5444
+2026-05-06,Pret,Oslo,18.00,**** 6555
+2026-05-06,Pret,Amsterdam,27.35,**** 7666
+2026-05-06,Shell,London,113.51,**** 1000
+2026-05-06,DB Bahn,Paris,97.85,**** 2111
+2026-05-06,Uber,Berlin,93.58,**** 3222
+2026-05-06,DB Bahn,Berlin,48.66,**** 4333
+2026-05-06,Taxi 4x35,Copenhagen,130.48,**** 5444
+2026-05-06,Bolt,Berlin,150.31,**** 6555
+2026-05-06,Taxi 4x35,Copenhagen,120.46,**** 7666
+2026-05-06,Starbucks,Paris,68.25,**** 1000
+2026-05-06,Shell,Berlin,91.87,**** 2111
+2026-05-06,Taxi 4x35,Copenhagen,98.94,**** 3222
+2026-05-06,Shell,Amsterdam,93.90,**** 4333
+2026-05-06,DB Bahn,Madrid,46.36,**** 5444
+2026-05-06,Circle K,Stockholm,166.79,**** 6555
+2026-05-06,Starbucks,London,136.47,**** 7666
+2026-05-06,Starbucks,Stockholm,149.94,**** 1000
+2026-05-06,SAS,Stockholm,87.64,**** 2111
+2026-05-06,Uber,Stockholm,38.25,**** 3222
+2026-05-07,Shell,Paris,5.08,**** 4333
+2026-05-07,Uber,Berlin,93.46,**** 5444
+2026-05-07,Shell,Berlin,51.18,**** 6555
+2026-05-07,Lufthansa,Stockholm,16.17,**** 7666
+2026-05-07,Pret,Oslo,85.90,**** 1000
+2026-05-07,Hotel Ibis,London,158.75,**** 2111
+2026-05-07,Circle K,Stockholm,55.05,**** 3222
+2026-05-07,Café Central,London,120.52,**** 4333
+2026-05-07,Bolt,Oslo,123.31,**** 5444
+2026-05-07,Starbucks,London,55.33,**** 6555
+2026-05-07,Hotel Ibis,Madrid,160.33,**** 7666
+2026-05-07,Lufthansa,Oslo,56.60,**** 1000
+2026-05-07,Circle K,London,153.83,**** 2111
+2026-05-07,Pret,London,10.94,**** 3222
+2026-05-07,DB Bahn,Copenhagen,165.87,**** 4333
+2026-05-07,SAS,Madrid,146.85,**** 5444
+2026-05-07,Hotel Ibis,Copenhagen,162.98,**** 6555
+2026-05-07,DB Bahn,Madrid,113.81,**** 7666
+2026-05-07,DB Bahn,Stockholm,92.51,**** 1000
+2026-05-07,DB Bahn,Paris,87.01,**** 2111
+2026-05-07,Bolt,Madrid,169.56,**** 3222
+2026-05-07,Hotel Ibis,Paris,157.55,**** 4333
+2026-05-07,SAS,Madrid,55.34,**** 5444
+2026-05-07,DB Bahn,Madrid,61.58,**** 6555
+2026-05-07,Pret,Oslo,133.59,**** 7666
+2026-05-07,SAS,Stockholm,89.99,**** 1000
+2026-05-08,Shell,Oslo,15.46,**** 2111
+2026-05-08,Lufthansa,Stockholm,39.41,**** 3222
+2026-05-08,Uber,Amsterdam,34.31,**** 4333
+2026-05-08,Uber,Paris,175.52,**** 5444
+2026-05-08,Shell,Madrid,3.16,**** 6555
+2026-05-08,Starbucks,Copenhagen,73.29,**** 7666
+2026-05-08,Bolt,Berlin,44.78,**** 1000
+2026-05-08,Starbucks,Paris,87.27,**** 2111
+2026-05-08,Bolt,Berlin,109.41,**** 3222
+2026-05-08,Hotel Ibis,Copenhagen,32.91,**** 4333
+2026-05-08,Pret,Madrid,8.76,**** 5444
+2026-05-08,Lufthansa,Amsterdam,118.99,**** 6555
+2026-05-08,Café Central,Stockholm,136.69,**** 7666
+2026-05-08,Circle K,Amsterdam,33.32,**** 1000
+2026-05-08,SAS,Oslo,23.62,**** 2111
+2026-05-08,Circle K,Copenhagen,84.98,**** 3222
+2026-05-08,SAS,Madrid,122.49,**** 4333
+2026-05-08,Shell,London,106.34,**** 5444
+2026-05-08,Shell,Madrid,179.88,**** 6555
+2026-05-08,Bolt,Oslo,167.86,**** 7666
+2026-05-08,DB Bahn,Copenhagen,75.97,**** 1000
+2026-05-08,DB Bahn,Paris,137.64,**** 2111
+2026-05-08,Taxi 4x35,Oslo,76.32,**** 3222
+2026-05-08,Taxi 4x35,Amsterdam,84.70,**** 4333
+2026-05-08,Café Central,Berlin,12.69,**** 5444
+2026-05-09,Hotel Ibis,Amsterdam,128.89,**** 6555
+2026-05-09,Lufthansa,Stockholm,20.50,**** 7666
+2026-05-09,SAS,Oslo,59.57,**** 1000
+2026-05-09,Café Central,Amsterdam,98.87,**** 2111
+2026-05-09,Pret,London,119.44,**** 3222
+2026-05-09,DB Bahn,Stockholm,21.11,**** 4333
+2026-05-09,Starbucks,Oslo,148.22,**** 5444
+2026-05-09,DB Bahn,Stockholm,9.63,**** 6555
+2026-05-09,Taxi 4x35,Amsterdam,156.45,**** 7666
+2026-05-09,Circle K,Copenhagen,122.80,**** 1000
+2026-05-09,Lufthansa,Amsterdam,157.62,**** 2111
+2026-05-09,Circle K,Amsterdam,127.56,**** 3222
+2026-05-09,Café Central,Berlin,64.25,**** 4333
+2026-05-09,Café Central,Paris,172.20,**** 5444
+2026-05-09,DB Bahn,London,153.02,**** 6555
+2026-05-09,DB Bahn,Madrid,16.70,**** 7666
+2026-05-09,Hotel Ibis,London,124.65,**** 1000
+2026-05-09,SAS,Oslo,129.66,**** 2111
+2026-05-09,Starbucks,Berlin,167.99,**** 3222
+2026-05-10,Starbucks,Copenhagen,48.43,**** 4333
+2026-05-10,Shell,Copenhagen,80.67,**** 5444
+2026-05-10,Circle K,Copenhagen,67.43,**** 6555
+2026-05-10,Circle K,Oslo,133.95,**** 7666
+2026-05-10,Pret,Oslo,168.16,**** 1000
+2026-05-10,DB Bahn,Oslo,41.84,**** 2111
+2026-05-10,Pret,Paris,108.97,**** 3222
+2026-05-10,SAS,Berlin,70.22,**** 4333
+2026-05-11,Starbucks,Madrid,74.69,**** 5444
+2026-05-11,Circle K,Madrid,150.18,**** 6555
+2026-05-11,Shell,Amsterdam,49.64,**** 7666
+2026-05-11,Bolt,London,98.00,**** 1000
+2026-05-11,Circle K,Copenhagen,68.32,**** 2111
+2026-05-11,SAS,London,26.55,**** 3222
+2026-05-11,Uber,Madrid,52.00,**** 4333
+2026-05-11,Uber,London,169.50,**** 5444
+2026-05-11,SAS,Madrid,117.37,**** 6555
+2026-05-11,Hotel Ibis,London,32.95,**** 7666
+2026-05-11,Taxi 4x35,Berlin,80.57,**** 1000
+2026-05-11,Uber,Amsterdam,13.50,**** 2111
+2026-05-11,Taxi 4x35,Amsterdam,24.95,**** 3222
+2026-05-11,SAS,London,76.09,**** 4333
+2026-05-11,Lufthansa,Paris,106.02,**** 5444
+2026-05-11,SAS,Madrid,39.10,**** 6555
+2026-05-11,Café Central,Madrid,50.75,**** 7666
+2026-05-11,Starbucks,Paris,62.65,**** 1000
+2026-05-11,Hotel Ibis,Madrid,139.31,**** 2111
+2026-05-11,Taxi 4x35,Paris,71.43,**** 3222
+2026-05-11,Pret,Amsterdam,158.49,**** 4333
+2026-05-11,Circle K,Stockholm,145.59,**** 5444
+2026-05-11,Uber,Oslo,64.58,**** 6555
+2026-05-11,Uber,London,137.72,**** 7666
+2026-05-11,Uber,Berlin,153.21,**** 1000
+2026-05-11,Lufthansa,Madrid,52.06,**** 2111
+2026-05-11,Circle K,London,99.09,**** 3222
+2026-05-12,Hotel Ibis,London,123.29,**** 4333
+2026-05-12,Bolt,Berlin,108.94,**** 5444
+2026-05-12,Hotel Ibis,Madrid,85.30,**** 6555
+2026-05-12,Bolt,Madrid,111.82,**** 7666
+2026-05-12,Circle K,Berlin,83.10,**** 1000
+2026-05-12,Hotel Ibis,Oslo,53.31,**** 2111
+2026-05-13,Uber,Paris,18.90,**** 3222
+2026-05-13,Starbucks,Berlin,164.06,**** 4333
+2026-05-13,Taxi 4x35,Amsterdam,39.86,**** 5444
+2026-05-13,Taxi 4x35,Copenhagen,27.77,**** 6555
+2026-05-13,Shell,Paris,74.54,**** 7666
+2026-05-13,Pret,Amsterdam,92.73,**** 1000
+2026-05-13,DB Bahn,Madrid,112.65,**** 2111
+2026-05-14,Circle K,Stockholm,129.39,**** 3222
+2026-05-14,Taxi 4x35,Oslo,55.76,**** 4333
+2026-05-14,Circle K,Madrid,51.08,**** 5444
+2026-05-14,Café Central,Oslo,99.88,**** 6555
+2026-05-14,SAS,Amsterdam,162.24,**** 7666
+2026-05-14,Lufthansa,Copenhagen,14.01,**** 1000
+2026-05-14,DB Bahn,Oslo,170.76,**** 2111
+2026-05-14,Café Central,Berlin,177.66,**** 3222
+2026-05-14,SAS,Oslo,158.05,**** 4333
+2026-05-14,SAS,Oslo,104.09,**** 5444
+2026-05-14,SAS,Paris,60.44,**** 6555
+2026-05-14,Taxi 4x35,Amsterdam,117.19,**** 7666
+2026-05-14,Hotel Ibis,Paris,60.41,**** 1000
+2026-05-14,Starbucks,Paris,120.69,**** 2111
+2026-05-14,SAS,London,176.80,**** 3222
+2026-05-14,Hotel Ibis,Paris,121.25,**** 4333
+2026-05-14,Pret,Amsterdam,12.97,**** 5444
+2026-05-14,Circle K,Oslo,34.47,**** 6555
+2026-05-14,Pret,Madrid,140.65,**** 7666
+2026-05-14,Circle K,Stockholm,70.96,**** 1000
+2026-05-14,Bolt,Copenhagen,43.32,**** 2111
+2026-05-14,Lufthansa,Copenhagen,155.10,**** 3222
+2026-05-14,Uber,Stockholm,18.49,**** 4333
+2026-05-14,Circle K,Copenhagen,81.82,**** 5444
+2026-05-14,DB Bahn,Stockholm,126.30,**** 6555
+2026-05-14,Uber,Copenhagen,176.15,**** 7666
+2026-05-14,Starbucks,Stockholm,138.91,**** 1000
+2026-05-14,DB Bahn,Oslo,161.58,**** 2111
+2026-05-14,Uber,Amsterdam,106.15,**** 3222
+2026-05-15,SAS,Amsterdam,114.19,**** 4333
+2026-05-15,Shell,Stockholm,90.85,**** 5444
+2026-05-15,Uber,Madrid,68.41,**** 6555
+2026-05-15,Uber,Stockholm,121.57,**** 7666
+2026-05-15,Circle K,Amsterdam,143.59,**** 1000
+2026-05-15,Uber,Stockholm,25.04,**** 2111
+2026-05-15,SAS,Paris,24.43,**** 3222
+2026-05-15,SAS,Madrid,35.43,**** 4333
+2026-05-15,Shell,Oslo,176.14,**** 5444
+2026-05-16,Uber,Copenhagen,74.93,**** 6555
+2026-05-17,Café Central,Amsterdam,76.86,**** 7666
+2026-05-17,Bolt,Paris,30.33,**** 1000
+2026-05-18,Bolt,Madrid,175.55,**** 2111
+2026-05-18,Lufthansa,Stockholm,105.54,**** 3222
+2026-05-18,Pret,Stockholm,57.60,**** 4333
+2026-05-19,Pret,Madrid,121.28,**** 5444
+2026-05-19,Taxi 4x35,London,167.13,**** 6555
+2026-05-20,Bolt,Amsterdam,17.79,**** 7666
+2026-05-20,Starbucks,Berlin,12.49,**** 1000
+2026-05-20,Circle K,London,152.34,**** 2111
+2026-05-21,Uber,Oslo,92.53,**** 3222
+2026-05-21,DB Bahn,Amsterdam,45.37,**** 4333
+2026-05-21,Circle K,Oslo,29.03,**** 5444
+2026-05-21,Hotel Ibis,London,6.75,**** 6555
+2026-05-21,Starbucks,Oslo,149.99,**** 7666
+2026-05-21,DB Bahn,Paris,37.31,**** 1000
+2026-05-22,Bolt,Paris,160.01,**** 2111
+2026-05-22,Circle K,Copenhagen,86.65,**** 3222
+2026-05-22,Uber,Amsterdam,69.23,**** 4333
+2026-05-22,Uber,Amsterdam,156.99,**** 5444
+2026-05-22,Shell,Amsterdam,54.02,**** 6555
+2026-05-22,Shell,Berlin,105.76,**** 7666
+2026-05-22,Shell,London,164.01,**** 1000
+2026-05-22,Pret,Oslo,33.12,**** 2111
+2026-05-23,SAS,Madrid,141.74,**** 3222
+2026-05-23,Hotel Ibis,Copenhagen,172.42,**** 4333
+2026-05-23,Starbucks,Berlin,74.43,**** 5444
+2026-05-23,DB Bahn,Copenhagen,3.20,**** 6555
+2026-05-24,Pret,Stockholm,64.86,**** 7666
+2026-05-24,SAS,Copenhagen,21.61,**** 1000
+2026-05-24,Hotel Ibis,Copenhagen,148.24,**** 2111
+2026-05-24,Bolt,Berlin,134.89,**** 3222
+2026-05-24,Bolt,Paris,129.14,**** 4333
+2026-05-24,Uber,London,41.97,**** 5444
+2026-05-25,Bolt,Oslo,101.01,**** 6555
+2026-05-25,SAS,Oslo,26.83,**** 7666
+2026-05-25,Starbucks,Amsterdam,86.72,**** 1000
+2026-05-25,Circle K,Oslo,161.00,**** 2111
+2026-05-25,Bolt,Berlin,115.42,**** 3222
+2026-05-25,Lufthansa,London,166.77,**** 4333
+2026-05-25,SAS,Berlin,98.82,**** 5444
+2026-05-25,Lufthansa,Paris,123.66,**** 6555
+2026-05-25,Bolt,Oslo,131.23,**** 7666
+2026-05-25,Uber,Paris,16.76,**** 1000
+2026-05-25,Uber,Berlin,93.78,**** 2111
+2026-05-25,Pret,Oslo,168.58,**** 3222
+2026-05-25,Circle K,Madrid,131.69,**** 4333
+2026-05-25,Shell,Amsterdam,91.43,**** 5444
+2026-05-25,Shell,Berlin,8.26,**** 6555
+2026-05-25,Shell,Madrid,93.97,**** 7666
+2026-05-25,Circle K,Stockholm,35.36,**** 1000
+2026-05-25,Bolt,Copenhagen,35.29,**** 2111
+2026-05-25,DB Bahn,Amsterdam,99.18,**** 3222
+2026-05-26,Pret,Paris,25.28,**** 4333
+2026-05-26,Uber,Madrid,147.48,**** 5444
+2026-05-26,Uber,Paris,139.94,**** 6555
+2026-05-26,Uber,Amsterdam,115.08,**** 7666
+2026-05-26,DB Bahn,Paris,89.52,**** 1000
+2026-05-26,Lufthansa,Copenhagen,159.12,**** 2111
+2026-05-26,DB Bahn,Madrid,48.42,**** 3222
+2026-05-26,Pret,Amsterdam,128.22,**** 4333
+2026-05-27,Hotel Ibis,Paris,16.73,**** 5444
+2026-05-27,SAS,Amsterdam,164.63,**** 6555
+2026-05-28,Starbucks,London,11.56,**** 7666
+2026-05-28,Circle K,London,27.31,**** 1000
+2026-05-29,DB Bahn,Copenhagen,100.02,**** 2111
+2026-05-29,DB Bahn,Berlin,77.58,**** 3222
+2026-05-30,DB Bahn,Stockholm,75.02,**** 4333
+2026-05-30,Hotel Ibis,Paris,4.18,**** 5444
+2026-05-31,Shell,Copenhagen,56.86,**** 6555
+2026-06-01,DB Bahn,Copenhagen,14.66,**** 7666
+2026-06-01,Starbucks,Berlin,137.15,**** 1000
+2026-06-01,Hotel Ibis,Oslo,127.64,**** 2111
+2026-06-01,DB Bahn,Copenhagen,146.26,**** 3222
+2026-06-01,Bolt,Madrid,52.96,**** 4333
+2026-06-02,Lufthansa,Oslo,91.69,**** 5444
+2026-06-02,Pret,London,131.59,**** 6555
+2026-06-02,Shell,Berlin,171.13,**** 7666
+2026-06-02,Lufthansa,Paris,69.13,**** 1000
+2026-06-03,Pret,Oslo,14.05,**** 2111
+2026-06-03,Café Central,London,65.66,**** 3222
+2026-06-03,Hotel Ibis,Stockholm,133.07,**** 4333
+2026-06-03,Starbucks,Madrid,168.13,**** 5444
+2026-06-03,Uber,Berlin,138.32,**** 6555
+2026-06-03,Shell,Amsterdam,163.82,**** 7666
+2026-06-03,Uber,Oslo,56.74,**** 1000
+2026-06-03,Pret,Amsterdam,101.61,**** 2111
+2026-06-04,Lufthansa,Berlin,157.01,**** 3222
+2026-06-04,Bolt,Madrid,33.56,**** 4333
+2026-06-04,Pret,Berlin,85.24,**** 5444
+2026-06-04,Hotel Ibis,Copenhagen,72.14,**** 6555
+2026-06-04,Hotel Ibis,Berlin,142.06,**** 7666
+2026-06-04,Circle K,Amsterdam,11.03,**** 1000
+2026-06-04,Circle K,Copenhagen,150.66,**** 2111
+2026-06-04,DB Bahn,Paris,131.34,**** 3222
+2026-06-04,SAS,Madrid,137.70,**** 4333
+2026-06-04,Starbucks,Paris,96.01,**** 5444
+2026-06-04,Uber,Berlin,81.51,**** 6555
+2026-06-04,Shell,Stockholm,164.71,**** 7666
+2026-06-04,Shell,Berlin,106.63,**** 1000
+2026-06-04,Pret,London,113.23,**** 2111
+2026-06-04,SAS,Copenhagen,75.08,**** 3222
+2026-06-04,Pret,London,16.03,**** 4333
+2026-06-04,Lufthansa,Copenhagen,108.66,**** 5444
+2026-06-04,Shell,Oslo,122.08,**** 6555
+2026-06-04,Uber,Stockholm,22.40,**** 7666
+2026-06-04,SAS,Paris,86.34,**** 1000
+2026-06-05,Circle K,Oslo,82.69,**** 2111
+2026-06-05,Uber,London,109.57,**** 3222
+2026-06-05,Circle K,Paris,177.75,**** 4333
+2026-06-05,DB Bahn,London,97.11,**** 5444
+2026-06-05,Circle K,Stockholm,137.54,**** 6555
+2026-06-05,Circle K,Amsterdam,4.53,**** 7666
+2026-06-05,DB Bahn,Copenhagen,16.02,**** 1000
+2026-06-05,Lufthansa,Oslo,47.60,**** 2111
+2026-06-05,Circle K,Madrid,160.21,**** 3222
+2026-06-05,Circle K,Paris,159.28,**** 4333
+2026-06-05,Lufthansa,Madrid,76.76,**** 5444
+2026-06-05,Lufthansa,Copenhagen,77.35,**** 6555
+2026-06-05,Starbucks,Berlin,20.80,**** 7666
+2026-06-05,Uber,Oslo,165.11,**** 1000
+2026-06-05,Pret,Stockholm,113.65,**** 2111
+2026-06-05,Starbucks,Oslo,98.65,**** 3222
+2026-06-05,Starbucks,Madrid,179.78,**** 4333
+2026-06-05,Circle K,Copenhagen,108.22,**** 5444
+2026-06-05,Circle K,Berlin,8.11,**** 6555
+2026-06-05,SAS,Stockholm,161.72,**** 7666
+2026-06-05,Circle K,London,11.64,**** 1000
+2026-06-05,Starbucks,Berlin,118.72,**** 2111
+2026-06-05,SAS,Amsterdam,123.88,**** 3222
+2026-06-05,SAS,Stockholm,113.52,**** 4333
+2026-06-05,Bolt,Oslo,114.29,**** 5444
+2026-06-05,Shell,Paris,116.86,**** 6555
+2026-06-05,Café Central,Stockholm,98.41,**** 7666
+2026-06-06,Bolt,Paris,27.44,**** 1000
+2026-06-06,Hotel Ibis,Berlin,64.29,**** 2111
+2026-06-06,Shell,Oslo,178.98,**** 3222
+2026-06-06,DB Bahn,Oslo,24.31,**** 4333
+2026-06-06,Pret,Amsterdam,163.16,**** 5444
+2026-06-06,Lufthansa,London,90.64,**** 6555
+2026-06-07,Taxi 4x35,London,55.00,**** 7666
+2026-06-07,SAS,Stockholm,28.24,**** 1000
+2026-06-07,Pret,Madrid,91.18,**** 2111
+2026-06-07,Café Central,Copenhagen,100.69,**** 3222
+2026-06-07,Café Central,Amsterdam,138.24,**** 4333
+2026-06-07,Taxi 4x35,Berlin,53.11,**** 5444
+2026-06-07,SAS,Copenhagen,76.06,**** 6555
+2026-06-07,Circle K,Paris,38.69,**** 7666
+2026-06-07,DB Bahn,Stockholm,4.11,**** 1000
+2026-06-07,Starbucks,Berlin,29.28,**** 2111
+2026-06-07,SAS,London,83.97,**** 3222
+2026-06-08,Shell,Paris,109.79,**** 4333
+2026-06-08,Circle K,Madrid,35.03,**** 5444
+2026-06-08,Starbucks,Amsterdam,132.17,**** 6555
+2026-06-08,Uber,Amsterdam,27.45,**** 7666
+2026-06-08,Bolt,Stockholm,140.09,**** 1000
+2026-06-08,Starbucks,Madrid,87.01,**** 2111
+2026-06-08,Uber,Berlin,178.82,**** 3222
+2026-06-08,Circle K,Madrid,102.94,**** 4333
+2026-06-08,Circle K,Oslo,177.32,**** 5444
+2026-06-08,Bolt,Copenhagen,31.94,**** 6555
+2026-06-08,Shell,Oslo,9.28,**** 7666
+2026-06-08,Uber,Berlin,176.26,**** 1000
+2026-06-08,Uber,Oslo,133.13,**** 2111
+2026-06-08,Bolt,Madrid,100.72,**** 3222
+2026-06-08,Circle K,Madrid,164.94,**** 4333
+2026-06-08,Café Central,Paris,12.93,**** 5444
+2026-06-08,Starbucks,Berlin,147.47,**** 6555
+2026-06-09,Bolt,Copenhagen,10.62,**** 7666
+2026-06-09,Pret,Stockholm,154.75,**** 1000
+2026-06-09,SAS,Copenhagen,10.48,**** 2111
+2026-06-09,Pret,Amsterdam,149.81,**** 3222
+2026-06-10,Circle K,London,115.46,**** 4333
+2026-06-11,Bolt,London,21.32,**** 5444
+2026-06-11,Café Central,Oslo,70.48,**** 6555
+2026-06-11,DB Bahn,Oslo,71.90,**** 7666
+2026-06-11,DB Bahn,Oslo,145.16,**** 1000
+2026-06-11,Bolt,Madrid,119.76,**** 2111
+2026-06-11,Shell,Stockholm,87.78,**** 3222
+2026-06-11,Lufthansa,Stockholm,140.67,**** 4333
+2026-06-11,SAS,Oslo,28.15,**** 5444
+2026-06-11,Shell,Madrid,163.44,**** 6555
+2026-06-11,Hotel Ibis,Amsterdam,104.06,**** 7666
+2026-06-11,Uber,Paris,91.32,**** 1000
+2026-06-11,Bolt,Paris,160.18,**** 2111
+2026-06-11,Shell,Madrid,131.77,**** 3222
+2026-06-11,Bolt,Paris,115.55,**** 4333
+2026-06-11,Pret,Stockholm,84.69,**** 5444
+2026-06-11,Pret,Amsterdam,159.29,**** 6555
+2026-06-11,Café Central,London,45.16,**** 7666
+2026-06-11,Shell,Oslo,20.38,**** 1000
+2026-06-11,Lufthansa,London,99.70,**** 2111
+2026-06-11,Café Central,Amsterdam,38.95,**** 3222
+2026-06-11,Starbucks,Stockholm,7.04,**** 4333
+2026-06-11,SAS,Berlin,41.48,**** 5444
+2026-06-11,Bolt,Amsterdam,38.78,**** 6555
+2026-06-11,Taxi 4x35,Amsterdam,15.22,**** 7666
+2026-06-11,Shell,Copenhagen,30.57,**** 1000
+2026-06-11,Lufthansa,Stockholm,44.10,**** 2111
+2026-06-11,Hotel Ibis,Copenhagen,172.57,**** 3222
+2026-06-11,Circle K,Amsterdam,173.90,**** 4333
+2026-06-11,SAS,Amsterdam,82.34,**** 5444
+2026-06-11,Café Central,Berlin,59.93,**** 6555
+2026-06-11,Hotel Ibis,Copenhagen,32.39,**** 7666
+2026-06-11,DB Bahn,Copenhagen,94.21,**** 1000
+2026-06-12,Café Central,Copenhagen,89.43,**** 2111
+2026-06-12,Hotel Ibis,Stockholm,179.60,**** 3222
+2026-06-12,Hotel Ibis,Madrid,38.19,**** 4333
+2026-06-12,Starbucks,Copenhagen,75.12,**** 5444
+2026-06-12,Pret,Copenhagen,132.23,**** 6555
+2026-06-13,SAS,Berlin,60.85,**** 7666
+2026-06-13,Shell,Stockholm,36.79,**** 1000
+2026-06-13,Café Central,Madrid,173.41,**** 2111
+2026-06-13,Hotel Ibis,Oslo,51.16,**** 3222
+2026-06-13,Hotel Ibis,London,62.38,**** 4333
+2026-06-13,Lufthansa,Copenhagen,3.99,**** 5444
+2026-06-13,Café Central,Copenhagen,119.78,**** 6555
+2026-06-13,Café Central,Madrid,58.01,**** 7666
+2026-06-13,Starbucks,London,141.96,**** 1000
+2026-06-13,Pret,Paris,92.86,**** 2111
+2026-06-14,Lufthansa,Berlin,58.76,**** 3222
+2026-06-15,Taxi 4x35,London,137.14,**** 4333
+2026-06-15,Taxi 4x35,Madrid,117.90,**** 5444
+2026-06-15,Shell,Berlin,44.44,**** 6555
+2026-06-15,SAS,Oslo,138.48,**** 7666
+2026-06-15,DB Bahn,Oslo,82.59,**** 1000
+2026-06-15,Lufthansa,Oslo,54.31,**** 2111
+2026-06-15,Uber,Amsterdam,37.44,**** 3222
+2026-06-15,Uber,Berlin,67.58,**** 4333
+2026-06-15,Pret,Madrid,147.03,**** 5444
+2026-06-15,SAS,Berlin,85.50,**** 6555
+2026-06-15,Pret,Oslo,66.43,**** 7666
+2026-06-15,Pret,Paris,57.48,**** 1000
+2026-06-15,Café Central,Amsterdam,64.68,**** 2111
+2026-06-15,Bolt,Amsterdam,53.81,**** 3222
+2026-06-15,Taxi 4x35,Madrid,61.96,**** 4333
+2026-06-16,Shell,Berlin,38.65,**** 5444
+2026-06-17,Pret,Paris,152.52,**** 6555
+2026-06-17,Starbucks,Berlin,109.05,**** 7666
+2026-06-17,Shell,Madrid,53.70,**** 1000
+2026-06-17,Starbucks,Berlin,164.29,**** 2111
+2026-06-17,Uber,Copenhagen,118.85,**** 3222
+2026-06-17,Café Central,Amsterdam,55.81,**** 4333
+2026-06-17,Shell,Madrid,178.25,**** 5444
+2026-06-18,Bolt,Amsterdam,156.57,**** 6555
+2026-06-18,Starbucks,Copenhagen,124.19,**** 7666
+2026-06-18,DB Bahn,Berlin,70.07,**** 1000
+2026-06-18,Pret,Madrid,14.05,**** 2111
+2026-06-18,DB Bahn,Copenhagen,137.43,**** 3222
+2026-06-18,Lufthansa,Madrid,133.58,**** 4333
+2026-06-18,Lufthansa,Amsterdam,173.15,**** 5444
+2026-06-18,Uber,Stockholm,10.34,**** 6555
+2026-06-18,Hotel Ibis,London,159.74,**** 7666
+2026-06-18,Hotel Ibis,Madrid,122.61,**** 1000
+2026-06-18,Bolt,Copenhagen,124.30,**** 2111
+2026-06-18,Pret,Copenhagen,52.75,**** 3222
+2026-06-18,Shell,Paris,25.22,**** 4333
+2026-06-18,Hotel Ibis,Stockholm,155.15,**** 5444
+2026-06-18,Circle K,Stockholm,118.53,**** 6555
+2026-06-18,Shell,Berlin,103.63,**** 7666
+2026-06-18,Hotel Ibis,Paris,120.16,**** 1000
+2026-06-18,Pret,Copenhagen,19.89,**** 2111
+2026-06-18,Pret,London,112.52,**** 3222
+2026-06-18,Taxi 4x35,Amsterdam,103.42,**** 4333
+2026-06-18,Pret,Stockholm,179.29,**** 5444
+2026-06-18,Pret,Copenhagen,60.67,**** 6555
+2026-06-19,Bolt,Stockholm,170.42,**** 7666
+2026-06-19,DB Bahn,Oslo,24.99,**** 1000
+2026-06-20,Pret,Stockholm,100.61,**** 2111
+2026-06-20,Starbucks,Stockholm,139.97,**** 3222
+2026-06-20,Circle K,Copenhagen,139.62,**** 4333
+2026-06-20,Starbucks,Stockholm,71.64,**** 5444
+2026-06-20,Café Central,Paris,110.42,**** 6555
+2026-06-20,SAS,London,97.89,**** 7666
+2026-06-20,Circle K,London,149.33,**** 1000
+2026-06-20,Café Central,Copenhagen,64.45,**** 2111
+2026-06-20,Starbucks,Stockholm,49.67,**** 3222
+2026-06-20,Shell,London,14.05,**** 4333
+2026-06-20,Bolt,Amsterdam,169.60,**** 5444
+2026-06-20,SAS,Paris,99.93,**** 6555
+2026-06-20,Bolt,Berlin,28.18,**** 7666
+2026-06-20,Pret,Amsterdam,64.71,**** 1000
+2026-06-20,Pret,Oslo,50.27,**** 2111
+2026-06-20,Lufthansa,Madrid,6.52,**** 3222
+2026-06-20,DB Bahn,Berlin,47.41,**** 4333
+2026-06-21,Starbucks,Oslo,173.43,**** 5444
+2026-06-22,Circle K,Berlin,43.59,**** 6555
+2026-06-23,Uber,Madrid,83.00,**** 7666
+2026-06-23,Bolt,Berlin,135.08,**** 1000
+2026-06-24,Bolt,Stockholm,4.70,**** 2111
+2026-06-24,DB Bahn,Copenhagen,154.99,**** 3222
+2026-06-24,Circle K,Oslo,97.35,**** 4333
+2026-06-24,Starbucks,Copenhagen,163.64,**** 5444
+2026-06-24,Shell,Oslo,61.06,**** 6555
+2026-06-24,Starbucks,Berlin,13.94,**** 7666
+2026-06-24,Pret,Berlin,85.25,**** 1000
+2026-06-24,Circle K,Berlin,160.64,**** 2111
+2026-06-24,DB Bahn,Berlin,37.42,**** 3222
+2026-06-24,Shell,Paris,176.00,**** 4333
+2026-06-25,Lufthansa,London,165.42,**** 5444
+2026-06-25,Starbucks,Paris,51.75,**** 6555
+2026-06-25,Taxi 4x35,Oslo,170.08,**** 7666
+2026-06-25,Taxi 4x35,Stockholm,96.99,**** 1000
+2026-06-25,Circle K,Berlin,89.23,**** 2111
+2026-06-25,Bolt,Oslo,16.84,**** 3222
+2026-06-25,DB Bahn,Paris,127.05,**** 4333
+2026-06-25,Shell,London,156.20,**** 5444
+2026-06-25,Shell,Paris,23.88,**** 6555
+2026-06-25,Lufthansa,Paris,55.26,**** 7666
+2026-06-25,Hotel Ibis,Oslo,41.08,**** 1000
+2026-06-26,Taxi 4x35,London,147.27,**** 2111
+2026-06-26,Starbucks,Berlin,151.23,**** 3222
+2026-06-26,Starbucks,London,163.21,**** 4333
+2026-06-26,Circle K,Berlin,142.46,**** 5444
+2026-06-27,Hotel Ibis,Amsterdam,68.49,**** 6555
+2026-06-27,SAS,Stockholm,140.91,**** 7666
+2026-06-28,Shell,Oslo,117.13,**** 1000
+2026-06-28,Starbucks,Oslo,53.68,**** 2111
+2026-06-28,Taxi 4x35,Stockholm,79.02,**** 3222
+2026-06-28,Pret,London,179.02,**** 4333
+2026-06-28,Hostal Sol,Madrid,134.00,**** 5444
+2026-06-29,Starbucks,Oslo,71.20,**** 6555
+2026-06-29,Pret,Oslo,98.27,**** 7666
+2026-06-29,Hotel Ibis,Amsterdam,120.47,**** 1000
+2026-06-29,Lufthansa,Madrid,13.89,**** 2111
+2026-06-29,Pret,Copenhagen,155.16,**** 3222
+2026-06-29,Pret,Berlin,146.32,**** 4333
+2026-06-29,DB Bahn,Oslo,76.67,**** 5444
+2026-06-29,Starbucks,Berlin,112.49,**** 6555
+2026-06-29,SAS,Berlin,107.19,**** 7666
+2026-06-29,Pret,Paris,166.56,**** 1000
+2026-06-29,SAS,Berlin,167.95,**** 2111
+2026-06-29,Pret,Stockholm,179.50,**** 3222
+2026-06-29,Uber,Berlin,54.83,**** 4333
+2026-06-29,SAS,Berlin,11.98,**** 5444
+2026-06-29,Bolt,London,17.17,**** 6555
+2026-06-30,SAS,Madrid,172.93,**** 7666
+2026-06-30,Taxi 4x35,Stockholm,168.97,**** 1000
+2026-06-30,Bolt,Oslo,48.37,**** 2111
+2026-06-30,SAS,Amsterdam,54.95,**** 3222
+2026-06-30,Shell,Paris,103.17,**** 4333
+2026-06-30,Circle K,Amsterdam,76.18,**** 5444
+2026-07-01,Bolt,Berlin,161.18,**** 6555
+2026-07-02,Hotel Ibis,Oslo,85.76,**** 7666
+2026-07-02,Bolt,Berlin,85.74,**** 1000
+2026-07-02,Starbucks,Stockholm,154.30,**** 2111
+2026-07-03,Lufthansa,Berlin,20.99,**** 3222
+2026-07-04,SAS,Paris,135.37,**** 4333
+2026-07-04,Café Central,Berlin,81.91,**** 5444
+2026-07-04,SAS,Amsterdam,138.21,**** 6555
+2026-07-05,Café Central,Stockholm,85.01,**** 7666
+2026-07-05,Uber,Stockholm,108.00,**** 1000
+2026-07-06,Starbucks,Stockholm,132.34,**** 2111
+2026-07-07,DB Bahn,Stockholm,65.09,**** 3222
+2026-07-07,Circle K,London,92.00,**** 4333
+2026-07-07,SAS,Oslo,29.81,**** 5444
+2026-07-07,Hotel Ibis,Paris,169.73,**** 6555
+2026-07-07,Pret,London,97.60,**** 7666
+2026-07-07,DB Bahn,Madrid,178.28,**** 1000
+2026-07-08,Taxi 4x35,Stockholm,94.05,**** 2111
+2026-07-09,Shell,Stockholm,77.29,**** 3222
+2026-07-09,DB Bahn,London,148.70,**** 4333
+2026-07-09,Hotel Ibis,Paris,140.47,**** 5444
+2026-07-09,Shell,Madrid,166.97,**** 6555
+2026-07-09,Café Central,Stockholm,117.39,**** 7666
+2026-07-09,DB Bahn,Paris,50.85,**** 1000
+2026-07-10,Uber,London,118.70,**** 2111
+2026-07-10,Pret,Oslo,163.03,**** 3222
+2026-07-10,Shell,Amsterdam,145.48,**** 4333
+2026-07-10,Lufthansa,Madrid,45.50,**** 5444
+2026-07-10,Taxi 4x35,Oslo,151.22,**** 6555
+2026-07-10,Lufthansa,Oslo,163.87,**** 7666
+2026-07-10,Starbucks,Paris,71.81,**** 1000
+2026-07-10,Starbucks,Stockholm,23.30,**** 2111
+2026-07-10,Bolt,Stockholm,163.00,**** 3222
+2026-07-10,Lufthansa,Berlin,53.19,**** 4333
+2026-07-10,Taxi 4x35,Paris,102.68,**** 5444
+2026-07-10,Pret,Paris,47.38,**** 6555
+2026-07-10,Taxi 4x35,Amsterdam,66.09,**** 7666
+2026-07-10,Taxi 4x35,Copenhagen,53.65,**** 1000
+2026-07-10,Hotel Ibis,Oslo,45.22,**** 2111
+2026-07-10,Bolt,Berlin,73.05,**** 3222
+2026-07-10,Uber,Berlin,38.60,**** 4333
+2026-07-10,SAS,Berlin,111.47,**** 5444
+2026-07-10,Circle K,London,11.70,**** 6555
+2026-07-10,Bolt,London,116.55,**** 7666
+2026-07-10,Lufthansa,Copenhagen,10.02,**** 1000
+2026-07-10,Taxi 4x35,Stockholm,170.49,**** 2111
+2026-07-10,Shell,Amsterdam,49.56,**** 3222
+2026-07-10,Lufthansa,Paris,24.87,**** 4333
+2026-07-11,DB Bahn,Oslo,153.07,**** 5444
+2026-07-11,Starbucks,Madrid,164.63,**** 6555
+2026-07-11,Café Central,Paris,179.71,**** 7666
+2026-07-11,Lufthansa,Copenhagen,34.32,**** 1000
+2026-07-11,DB Bahn,Madrid,167.88,**** 2111
+2026-07-11,Uber,Amsterdam,142.63,**** 3222
+2026-07-12,Uber,Oslo,126.33,**** 4333
+2026-07-12,DB Bahn,Paris,24.75,**** 5444
+2026-07-12,Café Central,Madrid,164.75,**** 6555
+2026-07-12,Uber,Amsterdam,126.21,**** 7666
+2026-07-12,Taxi 4x35,London,117.37,**** 1000
+2026-07-12,Uber,London,45.63,**** 2111
+2026-07-12,Café Central,Copenhagen,65.21,**** 3222
+2026-07-12,Uber,London,21.38,**** 4333
+2026-07-12,Starbucks,Paris,123.45,**** 5444
+2026-07-12,Hotel Ibis,London,155.36,**** 6555
+2026-07-12,Uber,Paris,126.72,**** 7666
+2026-07-12,Lufthansa,Berlin,130.32,**** 1000
+2026-07-12,Café Central,London,90.41,**** 2111
+2026-07-12,Hotel Ibis,Oslo,156.41,**** 3222
+2026-07-12,Café Central,Oslo,35.08,**** 4333
+2026-07-12,Bolt,Amsterdam,153.73,**** 5444
+2026-07-12,Starbucks,Copenhagen,5.51,**** 6555
+2026-07-12,Taxi 4x35,Stockholm,52.91,**** 7666
+2026-07-13,Lufthansa,Paris,124.72,**** 1000
+2026-07-13,Taxi 4x35,Oslo,170.88,**** 2111
+2026-07-13,Circle K,Paris,4.91,**** 3222
+2026-07-13,Pret,London,117.76,**** 4333
+2026-07-14,Café Central,Paris,44.56,**** 5444
+2026-07-14,Shell,London,39.91,**** 6555
+2026-07-14,Taxi 4x35,London,68.16,**** 7666
+2026-07-14,Café Central,Stockholm,99.49,**** 1000
+2026-07-14,Pret,London,7.34,**** 2111
+2026-07-14,Lufthansa,Madrid,59.10,**** 3222
+2026-07-14,Uber,Paris,79.46,**** 4333
+2026-07-15,Starbucks,Paris,116.96,**** 5444
+2026-07-15,DB Bahn,London,72.14,**** 6555
+2026-07-15,SAS,Stockholm,54.24,**** 7666
+2026-07-15,Uber,London,167.64,**** 1000
+2026-07-15,Starbucks,Oslo,103.27,**** 2111
+2026-07-15,SAS,Copenhagen,71.43,**** 3222

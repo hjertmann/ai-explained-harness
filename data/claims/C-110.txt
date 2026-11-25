@@ -1,0 +1,15 @@
+Claim C-110
+Employee: Pablo Ruiz
+Trip: Stockholm, 2026-10-07 to 2026-10-10
+Submitted: 2026-10-29
+Cost centre: CC-4063
+
+Items:
+- 2026-10-07 | hotel | Hotel, 3 nights | 513.00 EUR | receipt: yes
+- 2026-10-07 | meal | Dinner | 72.00 EUR | receipt: yes
+- 2026-10-08 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-10-09 | meal | Dinner | 52.00 EUR | receipt: yes
+- 2026-10-07 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-10-10 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 732.00 EUR

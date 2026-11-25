@@ -1,0 +1,14 @@
+Claim C-109
+Employee: Noor Haddad
+Trip: Copenhagen, 2026-10-03 to 2026-10-05
+Submitted: 2026-10-23
+Cost centre: CC-4056
+
+Items:
+- 2026-10-03 | hotel | Hotel, 2 nights | 384.00 EUR | receipt: yes
+- 2026-10-03 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-10-04 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-10-03 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-10-05 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 517.00 EUR

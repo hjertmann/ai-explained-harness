@@ -1,0 +1,15 @@
+Claim C-102
+Employee: Tom Berg
+Trip: Stockholm, 2026-09-05 to 2026-09-08
+Submitted: 2026-09-19
+Cost centre: CC-4007
+
+Items:
+- 2026-09-05 | hotel | Hotel, 3 nights | 705.00 EUR | receipt: yes
+- 2026-09-05 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-06 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-09-07 | meal | Dinner | 52.00 EUR | receipt: yes
+- 2026-09-05 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-09-08 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 890.00 EUR

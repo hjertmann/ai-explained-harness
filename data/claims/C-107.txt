@@ -1,0 +1,14 @@
+Claim C-107
+Employee: Emma Dubois
+Trip: Paris, 2026-09-25 to 2026-09-27
+Submitted: 2026-10-13
+Cost centre: CC-4042
+
+Items:
+- 2026-09-25 | hotel | Hotel, 2 nights | 428.00 EUR | receipt: yes
+- 2026-09-25 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-26 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-09-25 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-09-27 | train | Train to airport | 29.00 EUR | receipt: no
+
+Total: 571.00 EUR

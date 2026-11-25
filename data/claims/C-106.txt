@@ -1,0 +1,15 @@
+Claim C-106
+Employee: Jonas Nilsson
+Trip: London, 2026-09-21 to 2026-09-24
+Submitted: 2026-10-09
+Cost centre: CC-4035
+
+Items:
+- 2026-09-21 | hotel | Hotel, 3 nights | 705.00 EUR | receipt: yes
+- 2026-09-21 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-22 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-09-23 | meal | Dinner | 52.00 EUR | receipt: yes
+- 2026-09-21 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-09-24 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 890.00 EUR

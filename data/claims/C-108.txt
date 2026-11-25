@@ -1,0 +1,15 @@
+Claim C-108
+Employee: Oliver Smith
+Trip: Madrid, 2026-09-29 to 2026-10-02
+Submitted: 2026-12-16
+Cost centre: CC-4049
+
+Items:
+- 2026-09-29 | hotel | Hotel, 3 nights | 429.00 EUR | receipt: yes
+- 2026-09-29 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-30 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-10-01 | meal | Dinner | 52.00 EUR | receipt: yes
+- 2026-09-29 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-10-02 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 614.00 EUR

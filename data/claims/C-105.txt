@@ -1,0 +1,14 @@
+Claim C-105
+Employee: Sofia Costa
+Trip: Amsterdam, 2026-09-17 to 2026-09-19
+Submitted: 2026-10-03
+Cost centre: CC-4028
+
+Items:
+- 2026-09-17 | hotel | Hotel, 2 nights | 412.00 EUR | receipt: yes
+- 2026-09-17 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-18 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-09-17 at 15:20 | taxi | taxi to client office | 31.00 EUR | receipt: yes
+- 2026-09-19 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 545.00 EUR

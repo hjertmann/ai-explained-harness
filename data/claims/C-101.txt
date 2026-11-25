@@ -1,0 +1,14 @@
+Claim C-101
+Employee: Maria Jensen
+Trip: Copenhagen, 2026-09-01 to 2026-09-03
+Submitted: 2026-09-13
+Cost centre: CC-4000
+
+Items:
+- 2026-09-01 | hotel | Hotel, 2 nights | 400.00 EUR | receipt: yes
+- 2026-09-01 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-02 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-09-01 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-09-03 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 533.00 EUR

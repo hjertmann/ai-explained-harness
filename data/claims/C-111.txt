@@ -1,0 +1,14 @@
+Claim C-111
+Employee: Ida Holm
+Trip: Oslo, 2026-10-11 to 2026-10-13
+Submitted: 2026-11-02
+Cost centre: CC-4070
+
+Items:
+- 2026-10-11 | hotel | Hotel, 2 nights | 360.00 EUR | receipt: yes
+- 2026-10-11 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-10-12 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-10-11 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-10-13 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 493.00 EUR

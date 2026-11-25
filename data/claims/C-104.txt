@@ -1,0 +1,16 @@
+Claim C-104
+Employee: Lukas Meyer
+Trip: Berlin, 2026-09-13 to 2026-09-16
+Submitted: 2026-09-29
+Cost centre: CC-4021
+
+Items:
+- 2026-09-13 | hotel | Hotel, 3 nights | 471.00 EUR | receipt: yes
+- 2026-09-13 | meal | Dinner | 38.00 EUR | receipt: yes
+- 2026-09-14 | meal | Dinner | 45.00 EUR | receipt: yes
+- 2026-09-15 | meal | Dinner | 52.00 EUR | receipt: yes
+- 2026-09-13 | meal | Wine with client dinner | 18.00 EUR | receipt: yes
+- 2026-09-13 at 23:10 | taxi | taxi to hotel | 31.00 EUR | receipt: yes
+- 2026-09-16 | train | Train to airport | 19.00 EUR | receipt: yes
+
+Total: 674.00 EUR
