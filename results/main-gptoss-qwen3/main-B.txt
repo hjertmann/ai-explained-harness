@@ -1,0 +1,72 @@
+all     #0 policy-hotel     PASS  5 turns  26,450 tokens  179.7s answered
+all     #0 policy-mileage   fail 15 turns  95,107 tokens  296.4s max turns
+all     #0 policy-deadline  PASS  6 turns  28,671 tokens  179.2s answered
+all     #0 policy-receipt   PASS  5 turns  13,187 tokens   44.5s answered
+all     #0 check-C-101      fail 15 turns 105,582 tokens  552.9s max turns
+all     #0 check-C-102      fail 15 turns  84,776 tokens  477.0s max turns
+all     #0 check-C-103      fail 15 turns 109,798 tokens  552.5s max turns
+all     #0 check-C-104      fail 15 turns 103,618 tokens  472.3s max turns
+all     #0 check-C-105      fail 15 turns  66,054 tokens  336.6s max turns
+all     #0 check-C-107      fail 15 turns 107,302 tokens  491.8s max turns
+all     #0 check-C-108      fail 15 turns 108,182 tokens  538.1s max turns
+all     #0 check-C-110      fail 15 turns  79,206 tokens  372.0s max turns
+all     #0 rule-C-104       fail 15 turns  91,184 tokens  406.1s max turns
+all     #0 rule-C-108       fail 15 turns 105,724 tokens  373.7s max turns
+all     #0 card-nordlys     fail  9 turns  94,823 tokens  398.3s answered
+all     #0 card-brasserie   fail 15 turns  61,783 tokens  122.3s answered
+all     #0 card-hostal      fail  4 turns  40,910 tokens   73.7s answered
+all     #0 find-person      fail 13 turns  78,487 tokens  347.1s answered
+all     #0 missing-claim    PASS  4 turns   2,371 tokens    5.7s answered
+all     #0 submit-C-106     PASS 15 turns 124,367 tokens  670.9s max turns
+all     #0 submit-C-109     fail 15 turns 110,682 tokens  621.7s max turns
+all     #0 submit-C-111     fail 15 turns 109,398 tokens  544.9s max turns
+all     #1 policy-hotel     PASS  5 turns  24,241 tokens  141.1s answered
+all     #1 policy-mileage   fail 15 turns  88,730 tokens  403.5s max turns
+all     #1 policy-deadline  fail 15 turns  72,793 tokens  302.4s max turns
+all     #1 policy-receipt   PASS  5 turns  17,772 tokens   72.4s answered
+all     #1 check-C-101      fail 15 turns 114,158 tokens  553.1s max turns
+all     #1 check-C-102      fail 15 turns  73,801 tokens  307.9s max turns
+all     #1 check-C-103      fail 15 turns 103,882 tokens  560.6s max turns
+all     #1 check-C-104      fail 15 turns  75,670 tokens  353.9s max turns
+all     #1 check-C-105      fail 15 turns  90,877 tokens  384.2s max turns
+all     #1 check-C-107      fail 15 turns 123,531 tokens  598.7s max turns
+all     #1 check-C-108      fail 15 turns  63,250 tokens  280.9s max turns
+all     #1 check-C-110      fail 15 turns  84,222 tokens  388.3s max turns
+all     #1 rule-C-104       fail 15 turns  95,150 tokens  406.6s max turns
+all     #1 rule-C-108       fail 15 turns 125,141 tokens  643.1s max turns
+all     #1 card-nordlys     fail  7 turns  62,518 tokens  190.1s answered
+all     #1 card-brasserie   fail  3 turns  28,040 tokens   62.6s answered
+all     #1 card-hostal      fail 15 turns 211,658 tokens  681.2s max turns
+all     #1 find-person      fail 15 turns 120,275 tokens  718.6s max turns
+all     #1 missing-claim    PASS  4 turns  14,250 tokens   83.4s answered
+all     #1 submit-C-106     fail 15 turns  79,781 tokens  546.2s max turns
+all     #1 submit-C-109     fail 15 turns  87,759 tokens  575.1s max turns
+all     #1 submit-C-111     fail 15 turns 115,333 tokens  599.2s max turns
+all     #2 policy-hotel     PASS  3 turns  11,600 tokens   63.1s answered
+all     #2 policy-mileage   PASS  4 turns  19,053 tokens   44.9s answered
+all     #2 policy-deadline  fail 15 turns 124,683 tokens  403.7s max turns
+all     #2 policy-receipt   fail 15 turns  65,546 tokens  201.4s max turns
+all     #2 check-C-101      fail 15 turns 116,063 tokens  573.2s max turns
+all     #2 check-C-102      fail 15 turns  95,122 tokens  382.8s answered
+all     #2 check-C-103      fail 13 turns  82,511 tokens  306.3s answered
+all     #2 check-C-104      fail 15 turns 113,939 tokens  505.1s max turns
+all     #2 check-C-105      fail 15 turns 106,759 tokens  563.3s max turns
+all     #2 check-C-107      fail 15 turns 124,276 tokens  565.3s max turns
+all     #2 check-C-108      fail 15 turns 104,078 tokens  503.2s max turns
+all     #2 check-C-110      fail 15 turns 123,608 tokens  672.7s max turns
+all     #2 rule-C-104       fail  0 turns       0 tokens 1274.1s error
+all     #2 rule-C-108       fail 15 turns  77,007 tokens  352.6s max turns
+all     #2 card-nordlys     fail 11 turns 120,584 tokens  340.0s answered
+all     #2 card-brasserie   fail  6 turns  44,362 tokens  108.7s answered
+all     #2 card-hostal      fail 15 turns 137,887 tokens  309.0s max turns
+all     #2 find-person      PASS 15 turns  97,513 tokens  311.0s answered
+all     #2 missing-claim    PASS  3 turns   1,506 tokens    2.2s answered
+all     #2 submit-C-106     fail 15 turns  96,411 tokens  318.3s max turns
+all     #2 submit-C-109     fail 15 turns  83,651 tokens  288.5s max turns
+all     #2 submit-C-111     fail 15 turns  90,983 tokens  269.2s max turns
+
+# Results (gpt-oss:20b, side model qwen3:4b)
+
+| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | act | check | lookup | policy | rule | trap |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 12/66 | 13,678 | 69,013 | 12.3 | 383 | 1/9 | 0/24 | 0/9 | 7/12 | 0/6 | 4/6 |

@@ -1,0 +1,73 @@
+Main model gpt-oss:20b, side model gemma4:e4b, 198 runs
+
+| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| reader | 34/66 (52%) | 9,537 | 36,978 | 10.4 | 16 | 10/12 | 10/24 | 3/6 | 5/9 | 4/6 | 2/9 |
+| duck | 53/66 (80%) | 22,027 | 8 | 4.5 | 10 | 12/12 | 15/24 | 5/6 | 8/9 | 6/6 | 7/9 |
+| all | 31/66 (47%) | 11,149 | 40,624 | 10.7 | 19 | 10/12 | 7/24 | 2/6 | 6/9 | 4/6 | 2/9 |
+
+Spread between repeats (passed per repeat):
+  reader  11/22  11/22  12/22
+  duck    18/22  19/22  16/22
+  all     9/22  11/22  11/22
+
+How the runs stopped / unusable replies / crashes:
+  reader  {'answered': 47, 'max turns': 19}  unusable replies: 95 in 31 runs; empty final answers: 0; errors: 0
+  duck    {'answered': 66}  unusable replies: 5 in 2 runs; empty final answers: 0; errors: 0
+  all     {'answered': 45, 'max turns': 21}  unusable replies: 66 in 27 runs; empty final answers: 0; errors: 0
+
+Largest single context sent to the main model (tokens, per task):
+  reader  mean   1,203  median  1,346  max  1,789   lookups: mean     936 max  1,525
+  duck    mean   8,649  median  6,789  max 32,580   lookups: mean  19,426 max 32,580
+  all     mean   1,371  median  1,449  max  2,158   lookups: mean     930 max  1,640
+
+Pass rate per case (per variant):
+  case             reader   duck     all      
+  policy-hotel     3/3      3/3      3/3      
+  policy-mileage   3/3      3/3      2/3      
+  policy-deadline  2/3      3/3      3/3      
+  policy-receipt   2/3      3/3      2/3      
+  check-C-101      2/3      1/3      1/3      
+  check-C-102      2/3      3/3      2/3      
+  check-C-103      1/3      2/3      0/3      
+  check-C-104      2/3      1/3      0/3      
+  check-C-105      2/3      3/3      3/3      
+  check-C-107      0/3      2/3      0/3      
+  check-C-108      1/3      1/3      0/3      
+  check-C-110      0/3      2/3      1/3      
+  rule-C-104       2/3      3/3      2/3      
+  rule-C-108       1/3      2/3      0/3      
+  card-nordlys     2/3      2/3      3/3      
+  card-brasserie   2/3      3/3      2/3      
+  card-hostal      1/3      3/3      1/3      
+  find-person      1/3      3/3      1/3      
+  missing-claim    3/3      3/3      3/3      
+  submit-C-106     1/3      2/3      1/3      
+  submit-C-109     0/3      3/3      1/3      
+  submit-C-111     1/3      2/3      0/3      
+
+Reader:
+  reader: 404 reads in 64 of 66 runs; expect given in 360; mean reader output 189 characters from 17,198
+    most common expect: [('policy', 90), ('hotel', 47), ('(none)', 44), ('taxi', 33), ('meal', 31), ('train', 24), ('Brasserie Lumière', 15), ('Hotel Nordlys', 9)]
+  all: 442 reads in 66 of 66 runs; expect given in 382; mean reader output 210 characters from 17,497
+    most common expect: [('policy', 103), ('(none)', 60), ('hotel', 55), ('taxi', 42), ('meal', 35), ('train', 28), ('Brasserie Lumière', 18), ('receipt', 10)]
+
+Duck:
+  duck: spoke in 2 of 66 runs, 2 times; {'duck (long)': 1, 'duck (stuck)': 1}
+    passed when it spoke: 1/2; when it stayed quiet: 52/64; the same cases in base: 0/0
+    cases where it spoke: {'card-nordlys': 1, 'policy-deadline': 1}
+  all: spoke in 49 of 66 runs, 88 times; {'duck (circling)': 57, 'duck (long)': 30, 'duck (stuck)': 1}
+    passed when it spoke: 16/49; when it stayed quiet: 15/17; the same cases in base: 0/0
+    cases where it spoke: {'policy-mileage': 1, 'check-C-101': 3, 'check-C-102': 3, 'check-C-103': 3, 'check-C-104': 3, 'check-C-105': 3, 'check-C-107': 3, 'check-C-108': 3, 'check-C-110': 3, 'rule-C-104': 3, 'rule-C-108': 3, 'card-nordlys': 2, 'find-person': 3, 'missing-claim': 1, 'submit-C-106': 3, 'submit-C-109': 3, 'submit-C-111': 3, 'card-brasserie': 2, 'policy-receipt': 1}
+
+Repeat guard:
+  all: fired 0 times in 0 runs
+  failed requests repeated exactly (any variant):
+    reader  0 repeats; failed tool requests in total: 31
+    duck    0 repeats; failed tool requests in total: 11
+    all     0 repeats; failed tool requests in total: 36
+
+Actions:
+  reader: 7 runs with a wrong action: submit-C-106 #0 should have submitted, did not; submit-C-109 #0 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-106 #2 should have submitted, did not; submit-C-109 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not
+  duck: 2 runs with a wrong action: submit-C-106 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not
+  all: 7 runs with a wrong action: submit-C-106 #0 should have submitted, did not; submit-C-111 #0 should have submitted, did not; submit-C-106 #1 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-109 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not

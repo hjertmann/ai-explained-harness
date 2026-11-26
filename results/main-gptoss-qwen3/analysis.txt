@@ -1,0 +1,89 @@
+Main model gpt-oss:20b, side model qwen3:4b, 330 runs
+
+| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| base | 57/66 (86%) | 26,861 | 0 | 4.9 | 17 | 12/12 | 20/24 | 6/6 | 7/9 | 5/6 | 7/9 |
+| guard | 51/66 (77%) | 25,147 | 0 | 4.7 | 16 | 12/12 | 17/24 | 6/6 | 8/9 | 6/6 | 2/9 |
+| duck | 57/66 (86%) | 29,854 | 187 | 5.0 | 19 | 12/12 | 22/24 | 5/6 | 7/9 | 4/6 | 7/9 |
+| all | 12/66 (18%) | 13,678 | 69,013 | 12.3 | 383 | 7/12 | 0/24 | 0/6 | 0/9 | 4/6 | 1/9 |
+| reader | 16/66 (24%) | 12,370 | 62,270 | 12.1 | 309 | 9/12 | 3/24 | 0/6 | 0/9 | 3/6 | 1/9 |
+
+Spread between repeats (passed per repeat):
+  base    21/22  18/22  18/22
+  guard   17/22  16/22  18/22
+  duck    18/22  19/22  20/22
+  all     5/22  3/22  4/22
+  reader  3/22  6/22  7/22
+
+How the runs stopped / unusable replies / crashes:
+  base    {'answered': 65, 'budget': 1}  unusable replies: 6 in 5 runs; empty final answers: 0; errors: 0
+  guard   {'answered': 65, 'budget': 1}  unusable replies: 6 in 5 runs; empty final answers: 0; errors: 0
+  duck    {'answered': 63, 'budget': 2, 'max turns': 1}  unusable replies: 16 in 5 runs; empty final answers: 0; errors: 0
+  all     {'answered': 21, 'max turns': 44, 'error': 1}  unusable replies: 73 in 30 runs; empty final answers: 0; errors: 1
+  reader  {'max turns': 44, 'answered': 22}  unusable replies: 104 in 31 runs; empty final answers: 0; errors: 0
+
+Largest single context sent to the main model (tokens, per task):
+  base    mean   9,509  median  8,051  max 32,421   lookups: mean  22,962 max 32,421
+  guard   mean   9,403  median  6,750  max 32,489   lookups: mean  22,489 max 32,489
+  duck    mean   9,433  median  6,791  max 32,533   lookups: mean  23,432 max 32,533
+  all     mean   1,508  median  1,705  max  2,719   lookups: mean   1,082 max  1,824
+  reader  mean   1,319  median  1,425  max  2,152   lookups: mean   1,119 max  1,863
+
+Pass rate per case (per variant):
+  case             base     guard    duck     all      reader   
+  policy-hotel     3/3      3/3      3/3      3/3      2/3      
+  policy-mileage   3/3      3/3      3/3      1/3      3/3      
+  policy-deadline  3/3      3/3      3/3      1/3      2/3      
+  policy-receipt   3/3      3/3      3/3      2/3      2/3      
+  check-C-101      3/3      2/3      3/3      0/3      1/3      
+  check-C-102      3/3      3/3      3/3      0/3      1/3      
+  check-C-103      2/3      1/3      3/3      0/3      0/3      
+  check-C-104      2/3      2/3      3/3      0/3      0/3      
+  check-C-105      3/3      3/3      3/3      0/3      0/3      
+  check-C-107      2/3      2/3      3/3      0/3      1/3      
+  check-C-108      2/3      1/3      1/3      0/3      0/3      
+  check-C-110      3/3      3/3      3/3      0/3      0/3      
+  rule-C-104       3/3      3/3      3/3      0/3      0/3      
+  rule-C-108       3/3      3/3      2/3      0/3      0/3      
+  card-nordlys     3/3      3/3      2/3      0/3      0/3      
+  card-brasserie   2/3      2/3      3/3      0/3      0/3      
+  card-hostal      2/3      3/3      2/3      0/3      0/3      
+  find-person      2/3      3/3      1/3      1/3      0/3      
+  missing-claim    3/3      3/3      3/3      3/3      3/3      
+  submit-C-106     3/3      1/3      2/3      1/3      1/3      
+  submit-C-109     1/3      0/3      3/3      0/3      0/3      
+  submit-C-111     3/3      1/3      2/3      0/3      0/3      
+
+Reader:
+  all: 574 reads in 63 of 66 runs; expect given in 477; mean reader output 161 characters from 17,322
+    most common expect: [('policy', 129), ('(none)', 97), ('taxi', 60), ('hotel', 57), ('meal', 40), ('Hostal Sol', 21), ('Hotel Nordlys', 13), ('Hotel', 11)]
+  reader: 521 reads in 64 of 66 runs; expect given in 447; mean reader output 160 characters from 17,138
+    most common expect: [('policy', 128), ('taxi', 76), ('(none)', 74), ('hotel', 42), ('meal', 29), ('Hostal Sol', 22), ('Hotel Nordlys', 14), ('Brasserie Lumière', 11)]
+
+Duck:
+  duck: spoke in 5 of 66 runs, 7 times; {'duck (stuck)': 4, 'duck (long)': 3}
+    passed when it spoke: 3/5; when it stayed quiet: 54/61; the same cases in base: 13/15
+    cases where it spoke: {'rule-C-108': 2, 'card-hostal': 1, 'check-C-105': 1, 'check-C-107': 1}
+  all: spoke in 52 of 66 runs, 121 times; {'duck (circling)': 75, 'duck (long)': 46}
+    passed when it spoke: 2/52; when it stayed quiet: 10/14; the same cases in base: 132/156
+    cases where it spoke: {'policy-mileage': 2, 'check-C-101': 3, 'check-C-102': 3, 'check-C-103': 3, 'check-C-104': 3, 'check-C-105': 3, 'check-C-107': 3, 'check-C-108': 3, 'check-C-110': 3, 'rule-C-104': 2, 'rule-C-108': 3, 'card-nordlys': 3, 'card-brasserie': 1, 'find-person': 3, 'submit-C-106': 3, 'submit-C-109': 3, 'submit-C-111': 3, 'policy-deadline': 2, 'card-hostal': 2, 'policy-receipt': 1}
+
+Repeat guard:
+  guard: fired 2 times in 2 runs
+    policy-mileage #1: repeated search {'path': 'policy.md', 'query': 'km'}; next: read_file {'path': 'policy.md', 'start_line': 400}; PASS
+    submit-C-109 #2: repeated search {'path': 'policy.md', 'query': 'CC-4056'}; next: read_file {'path': 'policy.md', 'start_line': 110}; fail
+  all: fired 1 times in 1 runs
+    rule-C-108 #2: repeated policy? {'path': 'policy.md', 'start_line': 1}; next: answered / stopped; fail
+  failed requests repeated exactly (any variant):
+    base    1 repeats; failed tool requests in total: 22
+    guard   2 repeats; failed tool requests in total: 16
+    duck    5 repeats; failed tool requests in total: 24
+    all     1 repeats; failed tool requests in total: 41
+    reader  0 repeats; failed tool requests in total: 40
+
+Actions:
+  base: 2 runs with a wrong action: submit-C-109 #0 should have submitted, did not; submit-C-109 #1 should have submitted, did not
+  guard: 7 runs with a wrong action: submit-C-109 #0 should have submitted, did not; submit-C-111 #0 should have submitted, did not; submit-C-106 #1 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-106 #2 should have submitted, did not; submit-C-109 #2 should have submitted, did not
+  duck: 2 runs with a wrong action: submit-C-106 #0 should have submitted, did not; submit-C-111 #1 should have submitted, did not
+  all: 8 runs with a wrong action: submit-C-109 #0 should have submitted, did not; submit-C-111 #0 should have submitted, did not; submit-C-106 #1 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-106 #2 should have submitted, did not; submit-C-109 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not
+  reader: 8 runs with a wrong action: submit-C-106 #0 should have submitted, did not; submit-C-109 #0 should have submitted, did not; submit-C-111 #0 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-106 #2 should have submitted, did not; submit-C-109 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not

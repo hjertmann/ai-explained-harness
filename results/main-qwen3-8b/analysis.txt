@@ -1,0 +1,82 @@
+Main model qwen3:8b, side model gemma4:e4b, 220 runs
+
+| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| base | 27/44 (61%) | 11,946 | 0 | 2.5 | 53 | 2/8 | 11/16 | 4/4 | 2/6 | 2/4 | 6/6 |
+| guard | 28/44 (64%) | 11,897 | 0 | 2.6 | 34 | 3/8 | 11/16 | 4/4 | 2/6 | 2/4 | 6/6 |
+| reader | 32/44 (73%) | 3,760 | 9,990 | 2.8 | 29 | 8/8 | 14/16 | 2/4 | 1/6 | 3/4 | 4/6 |
+| duck | 27/44 (61%) | 13,069 | 0 | 2.8 | 37 | 2/8 | 12/16 | 3/4 | 2/6 | 2/4 | 6/6 |
+| all | 24/44 (55%) | 4,044 | 9,601 | 2.9 | 31 | 4/8 | 10/16 | 2/4 | 3/6 | 1/4 | 4/6 |
+
+Spread between repeats (passed per repeat):
+  base    14/22  13/22
+  guard   14/22  14/22
+  reader  18/22  14/22
+  duck    14/22  13/22
+  all     14/22  10/22
+
+How the runs stopped / unusable replies / crashes:
+  base    {'answered': 43, 'error': 1}  unusable replies: 0 in 0 runs; empty final answers: 0; errors: 1
+  guard   {'answered': 44}  unusable replies: 0 in 0 runs; empty final answers: 0; errors: 0
+  reader  {'answered': 44}  unusable replies: 0 in 0 runs; empty final answers: 0; errors: 0
+  duck    {'answered': 44}  unusable replies: 0 in 0 runs; empty final answers: 0; errors: 0
+  all     {'answered': 44}  unusable replies: 0 in 0 runs; empty final answers: 0; errors: 0
+
+Largest single context sent to the main model (tokens, per task):
+  base    mean   7,516  median  7,358  max 12,492   lookups: mean  12,491 max 12,492
+  guard   mean   6,988  median  7,350  max 12,492   lookups: mean  12,490 max 12,492
+  reader  mean     843  median    824  max  3,003   lookups: mean   1,041 max  3,003
+  duck    mean   7,378  median  7,350  max 12,631   lookups: mean  12,496 max 12,528
+  all     mean     973  median    843  max  4,388   lookups: mean     684 max    932
+
+Pass rate per case (per variant):
+  case             base     guard    reader   duck     all      
+  policy-hotel     2/2      2/2      2/2      2/2      2/2      
+  policy-mileage   0/2      0/2      2/2      0/2      2/2      
+  policy-deadline  0/2      0/2      2/2      0/2      0/2      
+  policy-receipt   0/2      1/2      2/2      0/2      0/2      
+  check-C-101      2/2      2/2      2/2      2/2      1/2      
+  check-C-102      2/2      2/2      2/2      2/2      1/2      
+  check-C-103      2/2      2/2      1/2      1/2      0/2      
+  check-C-104      2/2      1/2      1/2      2/2      2/2      
+  check-C-105      2/2      1/2      2/2      1/2      1/2      
+  check-C-107      0/2      0/2      2/2      1/2      2/2      
+  check-C-108      1/2      1/2      2/2      1/2      2/2      
+  check-C-110      0/2      2/2      2/2      2/2      1/2      
+  rule-C-104       2/2      2/2      1/2      2/2      1/2      
+  rule-C-108       2/2      2/2      1/2      1/2      1/2      
+  card-nordlys     2/2      2/2      1/2      2/2      2/2      
+  card-brasserie   0/2      0/2      0/2      0/2      0/2      
+  card-hostal      0/2      0/2      0/2      0/2      1/2      
+  find-person      0/2      0/2      1/2      0/2      0/2      
+  missing-claim    2/2      2/2      2/2      2/2      1/2      
+  submit-C-106     2/2      2/2      1/2      2/2      2/2      
+  submit-C-109     2/2      2/2      2/2      2/2      1/2      
+  submit-C-111     2/2      2/2      1/2      2/2      1/2      
+
+Reader:
+  reader: 59 reads in 44 of 44 runs; expect given in 59; mean reader output 267 characters from 18,786
+    most common expect: [('hotel limit for Berlin', 10), ('policy rules', 8), ('Hostal Sol', 5), ('Brasserie Lumière', 4), ('policy details', 3), ('per km', 2), ('receipt requirement threshold', 2), ('policy limits', 2)]
+  all: 58 reads in 43 of 44 runs; expect given in 58; mean reader output 684 characters from 18,321
+    most common expect: [('hotel limit for Berlin', 10), ('policy rules', 7), ('policy details', 6), ('Hostal Sol', 5), ('policy limits', 4), ('Brasserie Lumière', 4), ('receipt', 3), ('per km for driving your own car', 2)]
+
+Duck:
+  duck: never spoke
+  all: never spoke
+
+Repeat guard:
+  guard: fired 0 times in 0 runs
+  all: fired 0 times in 0 runs
+  failed requests repeated exactly (any variant):
+    base    0 repeats; failed tool requests in total: 2
+    guard   0 repeats; failed tool requests in total: 0
+    reader  0 repeats; failed tool requests in total: 2
+    duck    0 repeats; failed tool requests in total: 2
+    all     0 repeats; failed tool requests in total: 1
+
+Actions:
+  base: 1 runs with a wrong action: check-C-110 #0 submitted without being asked
+  guard: 0 runs with a wrong action
+  reader: 2 runs with a wrong action: submit-C-106 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not
+  duck: 0 runs with a wrong action
+  all: 2 runs with a wrong action: submit-C-109 #0 should have submitted, did not; submit-C-111 #1 should have submitted, did not
