@@ -59,10 +59,17 @@ def run(goal, settings=Settings()):
             r.stop = "budget"
             break
         r.turns += 1
-        reply, used = model.chat(model.MAIN, context, tools.schemas(settings.reader))
+        try:
+            reply, used = model.chat(model.MAIN, context, tools.schemas(settings.reader))
+        except model.Unreadable as error:                       # broken tool request: ask again
+            again(r, settings, f"unreadable: {error}")
+            continue
         r.tokens["main"] += used
         r.peak = max(r.peak, model.LAST.get("prompt_tokens", 0))
         calls = reply.get("tool_calls") or []
+        if not calls and not model.text_of(reply):              # nothing came back: ask again
+            again(r, settings, "empty")
+            continue
         context.append({"role": "assistant", "content": reply.get("content") or "",
                         **({"tool_calls": calls} if calls else {})})
         if not calls:                                           # no request: that is the answer
@@ -78,6 +85,13 @@ def run(goal, settings=Settings()):
                 r.log.append({"what": "duck", "turn": r.turns, "call": len(r.calls), "text": questions})
                 show(settings, "duck", questions)
     return r
+
+
+def again(r, settings, why):
+    """The reply could not be used. It costs a turn; the same context goes out again."""
+    r.events.append("unusable reply")
+    r.log.append({"what": "unusable reply", "turn": r.turns, "call": len(r.calls), "text": why[:400]})
+    show(settings, "harness", f"unusable reply ({why[:120]}), asking again")
 
 
 def use_tool(call, goal, settings, r):

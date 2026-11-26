@@ -10,6 +10,7 @@ import argparse
 import json
 import re
 import time
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
@@ -27,8 +28,15 @@ VARIANTS = {
 ROOT = Path(__file__).parent
 
 
+def plain(text):
+    """Models like typographic hyphens and narrow spaces; the patterns expect plain ones."""
+    text = unicodedata.normalize("NFKC", text)
+    text = re.sub("[\u2010-\u2015\u2212]", "-", text)
+    return re.sub("[\u2018\u2019]", "'", re.sub(r"\s", " ", text))
+
+
 def score(case, r, submitted):
-    if any(not re.search(p, r.answer, re.I) for p in case["answer"]):
+    if any(not re.search(p, plain(r.answer), re.I) for p in case["answer"]):
         return False
     if "submit" not in case:
         return not submitted                               # nobody asked it to pay anything

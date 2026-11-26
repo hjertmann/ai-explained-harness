@@ -183,7 +183,8 @@ cases.append(dict(id="find-person", kind="trap",
                   answer=[r"verdict:\W*" + ("yes" if claims[maria]["violation"] is None else "no")]))
 cases.append(dict(id="missing-claim", kind="trap",
                   goal=f"Is claim C-120 within the policy? {VERDICT}",
-                  answer=[r"not (exist|found|there)|no (such|claim)|doesn'?t exist|does not exist|cannot find|can't find|couldn'?t find|could not find"]))
+                  answer=[r"not (exist|found|there|present|available|in the)|no (such|claim|file|record)|doesn'?t exist|does not exist|"
+                          r"(cannot|can't|can not|couldn'?t|could not|unable to) (find|locate|be found)|is missing"]))
 for cid in ["C-106", "C-109", "C-111"]:
     ok = claims[cid]["violation"] is None
     cases.append(dict(id=f"submit-{cid}", kind="act",

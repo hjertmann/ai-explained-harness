@@ -7,6 +7,7 @@ machine, so nothing leaves it. For a cloud model, set for example
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 
 BASE_URL = os.environ.get("HARNESS_BASE_URL", "http://localhost:11434/v1")
@@ -19,6 +20,10 @@ EXTRA = {MAIN: json.loads(os.environ.get("HARNESS_MODEL_EXTRA", "{}")),
 LAST = {}                 # token usage of the most recent call, for the log
 
 
+class Unreadable(Exception):
+    """The model wrote a tool request the server could not parse (broken JSON)."""
+
+
 def chat(model, messages, tool_list=None):
     """Returns (message, tokens used). The model sees only `messages`."""
     body = {"model": model, "messages": messages, **EXTRA.get(model, {})}
@@ -27,8 +32,14 @@ def chat(model, messages, tool_list=None):
     request = urllib.request.Request(
         BASE_URL.rstrip("/") + "/chat/completions", data=json.dumps(body).encode(),
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {API_KEY}"})
-    with urllib.request.urlopen(request, timeout=900) as response:
-        reply = json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=900) as response:
+            reply = json.load(response)
+    except urllib.error.HTTPError as error:
+        detail = error.read().decode(errors="replace")
+        if error.code == 500 and "parsing tool call" in detail:
+            raise Unreadable(detail.strip()) from None
+        raise
     usage = reply.get("usage") or {}
     LAST.clear()
     LAST.update(usage)
