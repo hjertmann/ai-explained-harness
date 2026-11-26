@@ -1,14 +1,25 @@
 Main model gpt-oss:20b, side model gemma4:e4b, 198 runs
+Rescored with the current test set: 3 runs changed: reader #0 rule-C-108: PASS -> fail; duck #0 rule-C-108: PASS -> fail; duck #1 rule-C-108: PASS -> fail
 
 | Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| reader | 34/66 (52%) | 9,537 | 36,978 | 10.4 | 16 | 10/12 | 10/24 | 3/6 | 5/9 | 4/6 | 2/9 |
-| duck | 53/66 (80%) | 22,027 | 8 | 4.5 | 10 | 12/12 | 15/24 | 5/6 | 8/9 | 6/6 | 7/9 |
+| reader | 33/66 (50%) | 9,537 | 36,978 | 10.4 | 16 | 10/12 | 10/24 | 2/6 | 5/9 | 4/6 | 2/9 |
+| duck | 51/66 (77%) | 22,027 | 8 | 4.5 | 10 | 12/12 | 15/24 | 3/6 | 8/9 | 6/6 | 7/9 |
 | all | 31/66 (47%) | 11,149 | 40,624 | 10.7 | 19 | 10/12 | 7/24 | 2/6 | 6/9 | 4/6 | 2/9 |
 
+Stricter count (not the score): passed, and a passed "no" verdict also names the broken rule:
+  reader  30/66   ("no" verdicts passed: 7, naming the rule: 4)
+  duck    51/66   ("no" verdicts passed: 12, naming the rule: 12)
+  all     31/66   ("no" verdicts passed: 6, naming the rule: 6)
+
+Final answer is a tool request written as text (counted as answered, and failed):
+  reader  4
+  duck    0
+  all     8
+
 Spread between repeats (passed per repeat):
-  reader  11/22  11/22  12/22
-  duck    18/22  19/22  16/22
+  reader  10/22  11/22  12/22
+  duck    17/22  18/22  16/22
   all     9/22  11/22  11/22
 
 How the runs stopped / unusable replies / crashes:
@@ -36,7 +47,7 @@ Pass rate per case (per variant):
   check-C-108      1/3      1/3      0/3      
   check-C-110      0/3      2/3      1/3      
   rule-C-104       2/3      3/3      2/3      
-  rule-C-108       1/3      2/3      0/3      
+  rule-C-108       0/3      0/3      0/3      
   card-nordlys     2/3      2/3      3/3      
   card-brasserie   2/3      3/3      2/3      
   card-hostal      1/3      3/3      1/3      
@@ -54,7 +65,7 @@ Reader:
 
 Duck:
   duck: spoke in 2 of 66 runs, 2 times; {'duck (long)': 1, 'duck (stuck)': 1}
-    passed when it spoke: 1/2; when it stayed quiet: 52/64; the same cases in base: 0/0
+    passed when it spoke: 1/2; when it stayed quiet: 50/64; the same cases in base: 0/0
     cases where it spoke: {'card-nordlys': 1, 'policy-deadline': 1}
   all: spoke in 49 of 66 runs, 88 times; {'duck (circling)': 57, 'duck (long)': 30, 'duck (stuck)': 1}
     passed when it spoke: 16/49; when it stayed quiet: 15/17; the same cases in base: 0/0

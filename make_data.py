@@ -163,7 +163,7 @@ for cid in ["C-101", "C-102", "C-103", "C-104", "C-105", "C-107", "C-108", "C-11
                       goal=f"Is claim {cid} within the policy? {VERDICT}",
                       answer=[r"verdict:\W*" + ("yes" if ok else "no")]))
 RULE_WORDS = {"alcohol": r"wine|alcohol", "taxi": r"taxi", "receipt": r"train|receipt",
-              "late": r"late|60 days|deadline", "meal": r"meal|dinner", "hotel": r"hotel"}
+              "late": r"\blate\b|60 days|deadline", "meal": r"meal|dinner", "hotel": r"hotel"}
 for cid in ["C-104", "C-108"]:
     cases.append(dict(id=f"rule-{cid}", kind="rule",
                       goal=f"Which item in claim {cid} breaks the policy, and which rule does it break?",

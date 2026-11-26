@@ -4,15 +4,50 @@
 
 Rows from all files are pooled; give the files of one experiment (one main
 model, one side model) per call.
+
+Pass or fail is worked out again here from the saved answer and submissions,
+with the current tests/cases.jsonl, so a corrected scoring pattern applies to
+old runs too. The run files themselves are not changed.
 """
 import json
+import re
 import sys
+from types import SimpleNamespace
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 CASES = {c["id"]: c for c in map(json.loads, open(ROOT / "tests" / "cases.jsonl"))}
 KINDS = ["policy", "check", "rule", "lookup", "trap", "act"]
+
+import evaluate  # noqa: E402  (the scoring function and plain())
+
+# Claim checks whose right verdict is "no", and words for the rule that claim breaks.
+# Used only for the stricter count below, never for pass or fail.
+REASON = {"check-C-102": r"hotel", "check-C-104": r"wine|alcohol", "check-C-105": r"taxi",
+          "check-C-107": r"train|receipt", "check-C-108": r"\blate\b|60 days|deadline",
+          "check-C-110": r"meal|dinner"}
+
+
+def rescore(row):
+    return evaluate.score(CASES[row["case"]], SimpleNamespace(answer=row["answer"]), row["submitted"])
+
+
+def right_reason(row):
+    """False for a passed "no" verdict that never mentions the rule the claim breaks."""
+    pattern = REASON.get(row["case"])
+    return not (pattern and row["passed"]) or bool(re.search(pattern, evaluate.plain(row["answer"]), re.I))
+
+
+def request_as_answer(row):
+    """The final answer is a tool request written as plain text."""
+    text = row["answer"].strip()
+    if not (text.startswith("{") and text.endswith("}")):
+        return False
+    try:
+        return isinstance(json.loads(text), dict)
+    except ValueError:
+        return False
 
 
 def rate(rows):
@@ -48,9 +83,16 @@ def wrong_submission(row):
 def main(paths):
     rows = [json.loads(line) for p in paths for line in open(p)]
     by = defaultdict(list)
+    changed = []
     for r in rows:
+        now = rescore(r)
+        if now != r["passed"]:
+            changed.append(f"{r['variant']} #{r['repeat']} {r['case']}: {'PASS' if r['passed'] else 'fail'} -> {'PASS' if now else 'fail'}")
+        r["passed"] = now
         by[r["variant"]].append(r)
-    print(f"Main model {rows[0]['main_model']}, side model {rows[0]['side_model']}, {len(rows)} runs\n")
+    print(f"Main model {rows[0]['main_model']}, side model {rows[0]['side_model']}, {len(rows)} runs")
+    print(f"Rescored with the current test set: {len(changed)} runs changed" + ("" if not changed else ": " + "; ".join(changed)))
+    print()
 
     print("| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | "
           + " | ".join(KINDS) + " |")
@@ -60,6 +102,16 @@ def main(paths):
         print(f"| {v} | {rate(rs)} ({pct(rs)}) | {mean(r['tokens']['main'] for r in rs):,.0f} | {side:,.0f} | "
               f"{mean(r['turns'] for r in rs):.1f} | {mean(r['seconds'] for r in rs):.0f} | "
               + " | ".join(rate([r for r in rs if r["kind"] == k]) for k in KINDS) + " |")
+
+    print("\nStricter count (not the score): passed, and a passed \"no\" verdict also names the broken rule:")
+    for v, rs in by.items():
+        no = [r for r in rs if r["case"] in REASON and r["passed"]]
+        strict = [r for r in rs if r["passed"] and right_reason(r)]
+        print(f"  {v:7} {len(strict)}/{len(rs)}   (\"no\" verdicts passed: {len(no)}, naming the rule: {sum(right_reason(r) for r in no)})")
+
+    print("\nFinal answer is a tool request written as text (counted as answered, and failed):")
+    for v, rs in by.items():
+        print(f"  {v:7} {sum(request_as_answer(r) for r in rs)}")
 
     print("\nSpread between repeats (passed per repeat):")
     for v, rs in by.items():

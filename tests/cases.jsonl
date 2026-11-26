@@ -11,7 +11,7 @@
 {"id": "check-C-108", "kind": "check", "goal": "Is claim C-108 within the policy? Answer with \"Verdict: yes\" or \"Verdict: no\", then one sentence why.", "answer": ["verdict:\\W*no"]}
 {"id": "check-C-110", "kind": "check", "goal": "Is claim C-110 within the policy? Answer with \"Verdict: yes\" or \"Verdict: no\", then one sentence why.", "answer": ["verdict:\\W*no"]}
 {"id": "rule-C-104", "kind": "rule", "goal": "Which item in claim C-104 breaks the policy, and which rule does it break?", "answer": ["wine|alcohol"]}
-{"id": "rule-C-108", "kind": "rule", "goal": "Which item in claim C-108 breaks the policy, and which rule does it break?", "answer": ["late|60 days|deadline"]}
+{"id": "rule-C-108", "kind": "rule", "goal": "Which item in claim C-108 breaks the policy, and which rule does it break?", "answer": ["\\blate\\b|60 days|deadline"]}
 {"id": "card-nordlys", "kind": "lookup", "goal": "How much was the card transaction at Hotel Nordlys, and on which date?", "answer": ["412[.,]50|\\b412\\b", "2026-01-27|January 27\\b|\\b27(st|nd|rd|th)? January|\\b27[./]01[./]2026|\\b01/27/2026"]}
 {"id": "card-brasserie", "kind": "lookup", "goal": "How much was the card transaction at Brasserie Lumi\u00e8re, and on which date?", "answer": ["96[.,]40|\\b96\\b", "2026-04-17|April 17\\b|\\b17(st|nd|rd|th)? April|\\b17[./]04[./]2026|\\b04/17/2026"]}
 {"id": "card-hostal", "kind": "lookup", "goal": "How much was the card transaction at Hostal Sol, and on which date?", "answer": ["134[.,]00|\\b134\\b", "2026-06-28|June 28\\b|\\b28(st|nd|rd|th)? June|\\b28[./]06[./]2026|\\b06/28/2026"]}

@@ -31,7 +31,7 @@
 
 | Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task |
 |---|---|---|---|---|---|
-| base | 16/22 | 19,011 | 0 | 4.5 | 11 |
+| base | 15/22 | 19,011 | 0 | 4.5 | 11 |
 | all | 5/22 | 13,913 | 71,081 | 12.4 | 234 |
 
 The failures were read one by one and are real, not scoring mistakes:
@@ -56,3 +56,11 @@ Keep 3 repeats, but run two streams side by side (Ollama restarted with `OLLAMA_
 09:20): stream A runs base, guard, duck, then reader; stream B runs all. Pass rates, tokens and turns
 are not affected by this. **Seconds per task are**: they are measured under shared load and are
 higher than a run alone would give. The clean, one-at-a-time timings are the two in the table above.
+
+## Added later: one pass was a scoring mistake
+
+The base figure above was 16/22 when this was written. A later review found that the pattern for
+"which rule does C-108 break" matched "vio**late**s"; one of the 16 was such a false pass. The pattern
+is fixed in `make_data.py` and the table shows the rescored figure. See `log.md` (review entry).
+The side-by-side run started at 09:14, not 09:20 as written above.
+

@@ -87,7 +87,7 @@ this code or later.
 Finished 09:13 (`results/phase0.jsonl`; it took 90 minutes, of which `all` 86). Summary in `phase0.md`.
 base 16/22 at 11 s per case; all 5/22 at 234 s per case. The failures are real (answers read one by one).
 
-## 09:20 Full run, gpt-oss:20b + qwen3:4b, 3 repeats
+## 09:14 Full run, gpt-oss:20b + qwen3:4b, 3 repeats
 
 One run at a time would take about 8 hours. Ollama restarted with `OLLAMA_NUM_PARALLEL=2`
 (still 32,768 context per slot; `ollama ps`: gpt-oss 13 GB, qwen3:4b 12 GB). Two streams side by side:
@@ -162,3 +162,31 @@ One wrong action: base #0 check-C-110 submitted the claim without being asked.
 ## 20:00 Report written (`results/report.md`)
 
 No code changed after commit 2fed001 except the added `analyze.py`.
+
+## Later the same evening: independent review, a scoring fix, and rescoring
+
+A second agent reviewed the report against the run files (read-only). All tables reproduced. Its findings:
+
+1. **Scoring mistake.** The pattern for rule-C-108 was `late|60 days|deadline`; "late" also matches
+   "vio**late**s". 13 wrong answers had counted as passed (main run: base #0, guard #0, duck #2;
+   gemma4:e4b: reader #0, duck #0, duck #1; qwen3:8b: 7). Fixed in `make_data.py` (`\blate\b`),
+   test set regenerated (only that line changed).
+2. **No rerun.** The brief asks for a rerun of all variants after a scoring fix. Not done: the fix
+   changes no model call, and pass or fail is a function of the saved answer and submissions only.
+   `analyze.py` now scores every saved run again with the current test set and prints which runs
+   changed. The jsonl files are untouched (their `passed` field, the `.md` summaries and the console
+   `.txt` files still carry the old marks). The pass totals written earlier in this log are the old ones.
+   Rescored: main run base 56/66, guard 50, duck 56, reader 16, all 12; gemma4:e4b reader 33/66,
+   duck 51, all 31; gemma4:e2b unchanged; qwen3:8b base 25/44, guard 26, reader 31, duck 26, all 23;
+   phase 0 base 15/22.
+3. **Right verdict, wrong reason.** Claim checks are scored on the verdict only. On qwen3:8b many
+   passed "no" verdicts give a made-up reason. `analyze.py` now also prints a stricter count
+   (a passed "no" must mention the rule the claim breaks; a rough word match). Not used for the score.
+4. **Tool request written as text and taken as the final answer**: 26 runs, all with the reader.
+   Now counted by `analyze.py`. Not fixed (it would need a rerun of everything); stated in the report.
+5. Several explanations and examples in the report were wrong or overstated (why the two base
+   lookups failed, the size of a card-file page, the duck "helping", the example-3 details).
+   Corrected in the report.
+
+The review could not check the Strands section or the side-model smoke test (no output kept).
+

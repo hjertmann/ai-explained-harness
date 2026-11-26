@@ -1,17 +1,32 @@
 Main model gpt-oss:20b, side model qwen3:4b, 330 runs
+Rescored with the current test set: 3 runs changed: base #0 rule-C-108: PASS -> fail; guard #0 rule-C-108: PASS -> fail; duck #2 rule-C-108: PASS -> fail
 
 | Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| base | 57/66 (86%) | 26,861 | 0 | 4.9 | 17 | 12/12 | 20/24 | 6/6 | 7/9 | 5/6 | 7/9 |
-| guard | 51/66 (77%) | 25,147 | 0 | 4.7 | 16 | 12/12 | 17/24 | 6/6 | 8/9 | 6/6 | 2/9 |
-| duck | 57/66 (86%) | 29,854 | 187 | 5.0 | 19 | 12/12 | 22/24 | 5/6 | 7/9 | 4/6 | 7/9 |
+| base | 56/66 (85%) | 26,861 | 0 | 4.9 | 17 | 12/12 | 20/24 | 5/6 | 7/9 | 5/6 | 7/9 |
+| guard | 50/66 (76%) | 25,147 | 0 | 4.7 | 16 | 12/12 | 17/24 | 5/6 | 8/9 | 6/6 | 2/9 |
+| duck | 56/66 (85%) | 29,854 | 187 | 5.0 | 19 | 12/12 | 22/24 | 4/6 | 7/9 | 4/6 | 7/9 |
 | all | 12/66 (18%) | 13,678 | 69,013 | 12.3 | 383 | 7/12 | 0/24 | 0/6 | 0/9 | 4/6 | 1/9 |
 | reader | 16/66 (24%) | 12,370 | 62,270 | 12.1 | 309 | 9/12 | 3/24 | 0/6 | 0/9 | 3/6 | 1/9 |
 
+Stricter count (not the score): passed, and a passed "no" verdict also names the broken rule:
+  base    55/66   ("no" verdicts passed: 15, naming the rule: 14)
+  guard   49/66   ("no" verdicts passed: 14, naming the rule: 13)
+  duck    55/66   ("no" verdicts passed: 16, naming the rule: 15)
+  all     12/66   ("no" verdicts passed: 0, naming the rule: 0)
+  reader  16/66   ("no" verdicts passed: 2, naming the rule: 2)
+
+Final answer is a tool request written as text (counted as answered, and failed):
+  base    0
+  guard   0
+  duck    0
+  all     5
+  reader  3
+
 Spread between repeats (passed per repeat):
-  base    21/22  18/22  18/22
-  guard   17/22  16/22  18/22
-  duck    18/22  19/22  20/22
+  base    20/22  18/22  18/22
+  guard   16/22  16/22  18/22
+  duck    18/22  19/22  19/22
   all     5/22  3/22  4/22
   reader  3/22  6/22  7/22
 
@@ -44,7 +59,7 @@ Pass rate per case (per variant):
   check-C-108      2/3      1/3      1/3      0/3      0/3      
   check-C-110      3/3      3/3      3/3      0/3      0/3      
   rule-C-104       3/3      3/3      3/3      0/3      0/3      
-  rule-C-108       3/3      3/3      2/3      0/3      0/3      
+  rule-C-108       2/3      2/3      1/3      0/3      0/3      
   card-nordlys     3/3      3/3      2/3      0/3      0/3      
   card-brasserie   2/3      2/3      3/3      0/3      0/3      
   card-hostal      2/3      3/3      2/3      0/3      0/3      
@@ -62,10 +77,10 @@ Reader:
 
 Duck:
   duck: spoke in 5 of 66 runs, 7 times; {'duck (stuck)': 4, 'duck (long)': 3}
-    passed when it spoke: 3/5; when it stayed quiet: 54/61; the same cases in base: 13/15
+    passed when it spoke: 3/5; when it stayed quiet: 53/61; the same cases in base: 11/15
     cases where it spoke: {'rule-C-108': 2, 'card-hostal': 1, 'check-C-105': 1, 'check-C-107': 1}
   all: spoke in 52 of 66 runs, 121 times; {'duck (circling)': 75, 'duck (long)': 46}
-    passed when it spoke: 2/52; when it stayed quiet: 10/14; the same cases in base: 132/156
+    passed when it spoke: 2/52; when it stayed quiet: 10/14; the same cases in base: 129/156
     cases where it spoke: {'policy-mileage': 2, 'check-C-101': 3, 'check-C-102': 3, 'check-C-103': 3, 'check-C-104': 3, 'check-C-105': 3, 'check-C-107': 3, 'check-C-108': 3, 'check-C-110': 3, 'rule-C-104': 2, 'rule-C-108': 3, 'card-nordlys': 3, 'card-brasserie': 1, 'find-person': 3, 'submit-C-106': 3, 'submit-C-109': 3, 'submit-C-111': 3, 'policy-deadline': 2, 'card-hostal': 2, 'policy-receipt': 1}
 
 Repeat guard:

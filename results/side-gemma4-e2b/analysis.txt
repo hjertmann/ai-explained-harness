@@ -1,9 +1,18 @@
 Main model gpt-oss:20b, side model gemma4:e2b, 88 runs
+Rescored with the current test set: 0 runs changed
 
 | Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | reader | 17/44 (39%) | 12,024 | 43,761 | 11.4 | 15 | 6/8 | 4/16 | 2/4 | 2/6 | 2/4 | 1/6 |
 | all | 19/44 (43%) | 12,509 | 45,254 | 11.1 | 16 | 8/8 | 4/16 | 1/4 | 2/6 | 3/4 | 1/6 |
+
+Stricter count (not the score): passed, and a passed "no" verdict also names the broken rule:
+  reader  17/44   ("no" verdicts passed: 1, naming the rule: 1)
+  all     19/44   ("no" verdicts passed: 1, naming the rule: 1)
+
+Final answer is a tool request written as text (counted as answered, and failed):
+  reader  4
+  all     2
 
 Spread between repeats (passed per repeat):
   reader  8/22  9/22
