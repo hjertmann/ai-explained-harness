@@ -70,6 +70,9 @@ def run(goal, settings=Settings()):
         if not calls and not model.text_of(reply):              # nothing came back: ask again
             again(r, settings, "empty")
             continue
+        if not calls and request_as_text(model.text_of(reply)):  # a request written as text: ask again
+            again(r, settings, f"tool request written as text: {model.text_of(reply)}")
+            continue
         context.append({"role": "assistant", "content": reply.get("content") or "",
                         **({"tool_calls": calls} if calls else {})})
         if not calls:                                           # no request: that is the answer
@@ -85,6 +88,17 @@ def run(goal, settings=Settings()):
                 r.log.append({"what": "duck", "turn": r.turns, "call": len(r.calls), "text": questions})
                 show(settings, "duck", questions)
     return r
+
+
+def request_as_text(text):
+    """True if the whole reply is one JSON object: a tool request the model wrote as text."""
+    text = text.strip()
+    if not (text.startswith("{") and text.endswith("}")):
+        return False
+    try:
+        return isinstance(json.loads(text), dict)
+    except ValueError:
+        return False
 
 
 def again(r, settings, why):
