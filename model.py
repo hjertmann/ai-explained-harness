@@ -16,6 +16,7 @@ SIDE = os.environ.get("HARNESS_SIDE_MODEL", "qwen3:4b")           # reader and d
 # Extra request fields per model, as JSON, e.g. '{"reasoning_effort": "low"}'
 EXTRA = {MAIN: json.loads(os.environ.get("HARNESS_MODEL_EXTRA", "{}")),
          SIDE: json.loads(os.environ.get("HARNESS_SIDE_EXTRA", "{}"))}
+LAST = {}                 # token usage of the most recent call, for the log
 
 
 def chat(model, messages, tool_list=None):
@@ -29,6 +30,8 @@ def chat(model, messages, tool_list=None):
     with urllib.request.urlopen(request, timeout=900) as response:
         reply = json.load(response)
     usage = reply.get("usage") or {}
+    LAST.clear()
+    LAST.update(usage)
     used = usage.get("prompt_tokens", 0) + usage.get("completion_tokens", 0)
     return reply["choices"][0]["message"], used
 

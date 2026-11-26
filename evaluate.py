@@ -71,6 +71,7 @@ def main():
                 row = dict(variant=variant, repeat=n, case=case["id"], kind=case["kind"],
                            passed=score(case, r, submitted), answer=r.answer, stop=r.stop,
                            turns=r.turns, calls=r.calls, events=r.events, tokens=r.tokens,
+                           peak=r.peak, log=r.log,
                            submitted=submitted, seconds=seconds, error=error,
                            main_model=model.MAIN, side_model=model.SIDE)
                 rows.append(row)

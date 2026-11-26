@@ -43,6 +43,8 @@ class Run:
     events: list = field(default_factory=list)    # what the harness did between the calls
     duck_turn: int = -99                          # when the duck last spoke
     duck_times: int = 0
+    peak: int = 0                                 # largest single context sent to the main model, in tokens
+    log: list = field(default_factory=list)       # what the reader, duck and guard said (does not change the run)
 
 
 def run(goal, settings=Settings()):
@@ -59,6 +61,7 @@ def run(goal, settings=Settings()):
         r.turns += 1
         reply, used = model.chat(model.MAIN, context, tools.schemas(settings.reader))
         r.tokens["main"] += used
+        r.peak = max(r.peak, model.LAST.get("prompt_tokens", 0))
         calls = reply.get("tool_calls") or []
         context.append({"role": "assistant", "content": reply.get("content") or "",
                         **({"tool_calls": calls} if calls else {})})
@@ -72,6 +75,7 @@ def run(goal, settings=Settings()):
             questions = side.duck(goal, context, r)
             if questions:
                 context.append({"role": "user", "content": questions})
+                r.log.append({"what": "duck", "turn": r.turns, "call": len(r.calls), "text": questions})
                 show(settings, "duck", questions)
     return r
 
@@ -105,8 +109,12 @@ def use_tool(call, goal, settings, r):
     if not ok and settings.repeat_guard and r.calls[-1] in r.calls[:-1]:
         result += "\n" + SAME_AGAIN
         r.events.append("repeat guard")
+        r.log.append({"what": "guard", "turn": r.turns, "call": len(r.calls)})
     if ok and settings.reader and len(result) > side.READ_OVER:
+        size = len(result)
         result = side.read(expect, goal, result, r)
+        r.log.append({"what": "reader", "turn": r.turns, "call": len(r.calls), "expect": expect,
+                      "characters_in": size, "text": result})
         show(settings, "reader", result)
     return result
 
