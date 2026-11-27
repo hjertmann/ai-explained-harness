@@ -1,3 +1,4 @@
 __pycache__/
 outbox/
 .venv/
+.DS_Store
