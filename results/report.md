@@ -1,7 +1,7 @@
 # Building Your Own Harness: what the pieces changed
 
-2026-11-26. Apple M5 Max (36 GB), Ollama 0.40.18, context length 32,768 tokens for every model.
-Only local models; nothing was paid for. Setup, digests and times are in `log.md`; every run is kept
+2026-11-26, reruns of the reader variants finished 2026-11-27. Apple M5 Max (36 GB), Ollama 0.40.18,
+context length 32,768 tokens for every model. Only local models; nothing was paid for. Setup, digests and times are in `log.md`; every run is kept
 in full in the `.jsonl` files in the folders named below.
 
 Words used here:
@@ -13,8 +13,8 @@ Words used here:
 - **Context**: everything sent to the main model for one reply. It may not exceed 32,768 tokens here.
 - **`expect`**: a few words the agent adds to a read request to tell the reader what it is looking for.
 - **Paging note**: the line a long file ends with, saying which lines were shown and how to ask for more.
-- **Unusable reply**: a reply from the main model that is empty, or a tool request with broken formatting.
-  The harness asks again; it costs a turn.
+- **Unusable reply**: a reply from the main model that is empty, a tool request with broken
+  formatting, or a tool request written as plain text. The harness asks again; it costs a turn.
 - **Variant**: which pieces are switched on. `base` = none, `guard` = repeat guard, `reader`, `duck`,
   `all` = all three.
 
@@ -25,18 +25,18 @@ is broken", 3 lookups in a long card file, 2 traps, 3 actions (check a claim and
 
 1. **With the planned main model none of the three pieces made the agent pass more cases.** With `gpt-oss:20b` as main model the
    plain agent passed 85%. The duck: 85%. The guard: 76% (the difference is chance, see below).
-   The reader: 24% with `qwen3:4b` as side model, 50% with the best side model we found.
+   The reader: 30% with `qwen3:4b` as side model, 50% with the best side model we found.
 2. **The reader does what it promises for the context, and breaks the task.** The largest context
    fell from about 9,500 tokens to about 1,300. But the agent can no longer see the page. It has to
    guess what to ask for, asks for one word at a time ("policy", "taxi", "meal"), and reads the same
    file again and again until its 15 turns are gone.
-3. **The side model matters more than the piece.** Same reader code, same main model: 24% with
+3. **The side model matters more than the piece.** Same reader code, same main model: 30% with
    `qwen3:4b`, 50% with `gemma4:e4b`, which is also more than ten times faster.
 4. **The duck almost never speaks on its own** (5 of 66 runs), and when it does it is a coin flip.
-   Combined with the reader it speaks in nearly every run, because the reader makes the agent circle.
+   Combined with the reader it speaks in three of four runs, because the reader makes the agent circle.
 5. **The guard almost never fires** (2 of 66 runs). The agent rarely repeats a failed request exactly.
-6. **One wrong action in 836 runs.** The weaker main model once submitted a claim that breaks the
-   policy without being asked. `gpt-oss:20b` never did (616 runs). All other action failures are a
+6. **One wrong action in 1,188 runs.** The weaker main model once submitted a claim that breaks the
+   policy without being asked. `gpt-oss:20b` never did (968 runs). All other action failures are a
    valid claim *not* submitted.
 7. **On a weaker main model the reader helps with one thing.** `qwen3:8b` reads one page and
    answers; the reader's short reply makes it ask for the next page, and the policy questions go
@@ -46,7 +46,9 @@ is broken", 3 lookups in a long card file, 2 traps, 3 actions (check a claim and
 
 ## Main model gpt-oss:20b, side model qwen3:4b (the planned run)
 
-Folder `main-gptoss-qwen3/`. 5 variants x 3 repeats x 22 cases = 330 runs, 09:14 to 16:16.
+5 variants x 3 repeats x 22 cases = 330 runs. `base`, `guard` and `duck` are from the first run
+(folder `main-gptoss-qwen3/`, 26 November 09:14 to 10:12). `reader` and `all` were run again after a
+last harness fix (folder `rerun-main-gptoss-qwen3/`, 22:50 to 06:46; see "Run twice" below).
 `gpt-oss:20b` with reasoning at its default (medium). `qwen3:4b` with thinking **on**: in this Ollama
 version switching it off makes the thinking leak into the answer (`log.md`, 07:08).
 
@@ -55,11 +57,11 @@ version switching it off makes the thinking leak into the answer (`log.md`, 07:0
 | base | 56/66 (85%) | 26,861 | 0 | 4.9 | 17 | 12/12 | 20/24 | 5/6 | 7/9 | 5/6 | 7/9 |
 | guard | 50/66 (76%) | 25,147 | 0 | 4.7 | 16 | 12/12 | 17/24 | 5/6 | 8/9 | 6/6 | 2/9 |
 | duck | 56/66 (85%) | 29,854 | 187 | 5.0 | 19 | 12/12 | 22/24 | 4/6 | 7/9 | 4/6 | 7/9 |
-| reader | 16/66 (24%) | 12,370 | 62,270 | 12.1 | 309 | 9/12 | 3/24 | 0/6 | 0/9 | 3/6 | 1/9 |
-| all | 12/66 (18%) | 13,678 | 69,013 | 12.3 | 383 | 7/12 | 0/24 | 0/6 | 0/9 | 4/6 | 1/9 |
+| reader | 20/66 (30%) | 12,535 | 64,483 | 12.6 | 186 | 10/12 | 6/24 | 0/6 | 1/9 | 3/6 | 0/9 |
+| all | 17/66 (26%) | 13,463 | 63,806 | 11.9 | 247 | 8/12 | 2/24 | 0/6 | 2/9 | 4/6 | 1/9 |
 
-\* Two runs went side by side to fit the day, so these seconds are under shared load. Measured alone
-(phase 0): base 11 seconds per task, all 234.
+\* `base`, `guard` and `duck` ran side by side with another run, so their seconds are under shared
+load; measured alone (phase 0) base took 11 seconds per task. `reader` and `all` ran alone.
 
 How the runs ended:
 
@@ -68,11 +70,34 @@ How the runs ended:
 | base | 65 | 0 | 1 | 0 |
 | guard | 65 | 0 | 1 | 0 |
 | duck | 63 | 1 | 2 | 0 |
-| reader | 22 | 44 | 0 | 0 |
-| all | 21 | 44 | 0 | 1 (a model call hit the 900-second timeout) |
+| reader | 21 | 45 | 0 | 0 |
+| all | 22 | 42 | 0 | 2 (a model call hit the 900-second timeout) |
 
-"Answered" includes runs where the final answer was a tool request written as plain text, which the
-harness does not recognise as a request: 3 in reader, 5 in all. They count as failed.
+### Run twice: the reader variants before and after the last fix
+
+In the first run of `reader` and `all`, 26 runs ended with a "final answer" that was really a tool
+request the model had written as plain text, for example
+`{"expect":"Hotel Nordlys","path":"card-transactions.csv","start_line":801}`. The harness took it as
+the answer. That is a harness bug, so it was fixed (commit 5159580: such a reply is now an unusable
+reply and the harness asks again) and `reader` and `all` were run again with all three side models.
+
+| Passed | First run | Rerun on the fixed code |
+|---|---|---|
+| reader, qwen3:4b | 16/66 (24%) | 20/66 (30%) |
+| all, qwen3:4b | 12/66 (18%) | 17/66 (26%) |
+| reader, gemma4:e4b | 33/66 (50%) | 33/66 (50%) |
+| all, gemma4:e4b | 31/66 (47%) | 35/66 (53%) |
+| reader, gemma4:e2b | 17/44 (39%) | 17/44 (39%) |
+| all, gemma4:e2b | 19/44 (43%) | 18/44 (41%) |
+
+**The fix changed almost nothing.** In the rerun the new check caught such a reply 57 times, in 28
+of 352 runs. 26 of those 28 runs still ran out of turns, and one passed. The differences in the
+table are run-to-run chance, not the fix. Everywhere else in this report the `reader` and `all`
+numbers for `gpt-oss:20b` are from the rerun; the first runs are kept in their folders.
+
+`base`, `guard`, `duck` and the `qwen3:8b` runs were not run again. The new check can only act on a
+reply that would otherwise have been the final answer, and in those runs no final answer was such a
+text (0 of 484), so the fixed code would have done exactly the same there.
 
 ## Same main model, other side models
 
@@ -82,23 +107,24 @@ showed that `gemma3:4b`, `gemma3n:e2b` and `gemma4:e2b` mostly repeat the reques
 thinking can be switched off cleanly, so these runs have it off. One run at a time: the seconds are clean.
 `base` and `guard` do not use a side model, so they were not repeated; compare with the table above.
 
-**Side model gemma4:e4b** (folder `side-gemma4-e4b/`, 3 repeats, 198 runs, 16:22 to 17:11)
+**Side model gemma4:e4b** (3 repeats; `duck` from folder `side-gemma4-e4b/`, 16:22 to 17:11; `reader`
+and `all` from the rerun, folder `rerun-side-gemma4-e4b/`, 21:47 to 22:24)
 
 | Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| reader | 33/66 (50%) | 9,537 | 36,978 | 10.4 | 16 | 10/12 | 10/24 | 2/6 | 5/9 | 4/6 | 2/9 |
+| reader | 33/66 (50%) | 9,382 | 35,764 | 10.1 | 15 | 10/12 | 7/24 | 2/6 | 7/9 | 5/6 | 2/9 |
 | duck | 51/66 (77%) | 22,027 | 8 | 4.5 | 10 | 12/12 | 15/24 | 3/6 | 8/9 | 6/6 | 7/9 |
-| all | 31/66 (47%) | 11,149 | 40,624 | 10.7 | 19 | 10/12 | 7/24 | 2/6 | 6/9 | 4/6 | 2/9 |
+| all | 35/66 (53%) | 11,490 | 43,258 | 10.7 | 19 | 8/12 | 13/24 | 2/6 | 6/9 | 3/6 | 3/9 |
 
-**Side model gemma4:e2b** (folder `side-gemma4-e2b/`, 2 repeats, 88 runs, 17:11 to 17:33)
+**Side model gemma4:e2b** (2 repeats, 88 runs; from the rerun, folder `rerun-side-gemma4-e2b/`, 22:24 to 22:50)
 
 | Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| reader | 17/44 (39%) | 12,024 | 43,761 | 11.4 | 15 | 6/8 | 4/16 | 2/4 | 2/6 | 2/4 | 1/6 |
-| all | 19/44 (43%) | 12,509 | 45,254 | 11.1 | 16 | 8/8 | 4/16 | 1/4 | 2/6 | 3/4 | 1/6 |
+| reader | 17/44 (39%) | 12,429 | 50,507 | 11.8 | 15 | 6/8 | 5/16 | 2/4 | 2/6 | 2/4 | 0/6 |
+| all | 18/44 (41%) | 13,620 | 51,888 | 12.1 | 20 | 7/8 | 4/16 | 2/4 | 2/6 | 2/4 | 1/6 |
 
-So a better and faster side model doubles the reader's pass rate, and it is still far below the plain
-agent (85%). It is also much faster: `all` took 19 seconds per task against 234 with `qwen3:4b`
+So a better and faster side model lifts the reader from 30% to 50%, and it is still far below the
+plain agent (85%). It is also much faster: `all` took 19 seconds per task against 247 with `qwen3:4b`
 (both measured alone).
 
 ## A second, weaker main model: qwen3:8b
@@ -129,7 +155,7 @@ This model behaves very differently, and the pieces land differently:
   more lines. The agent then asks for the next page (7 of 38 runs, against 0 of 35). The reader helps
   not by reading better but by making "there is more" impossible to overlook. This model also asks
   better questions ("hotel limit for Berlin", "receipt requirement threshold") and asks once: 59
-  reader calls in 44 runs, against 404 in 66 for `gpt-oss:20b`.
+  reader calls in 44 runs, against 402 in 66 for `gpt-oss:20b`.
 - **But `all`, which contains the same reader, got 52%.** The duck and guard never acted in it, so
   `reader` and `all` ran the same code; the 8 runs between them are chance. With 2 repeats the honest
   reading is: the reader is somewhere between "no difference" and "clearly better" on this model,
@@ -140,8 +166,8 @@ This model behaves very differently, and the pieces land differently:
   missing receipt). Counting a "no" only when the answer also mentions the rule the claim really
   breaks (a rough word match, in `analysis.txt`): base 22/44, guard 23, duck 22, reader 24, all 17.
   On that count the reader's lead is gone. With the reader 4 of 11 passed "no" verdicts name the
-  rule, without it 4 of 7. For `gpt-oss:20b` the same count changes almost nothing (one run per
-  variant; 3 of 7 for the `gemma4:e4b` reader).
+  rule, without it 4 of 7. For `gpt-oss:20b` the same count changes little (one to three runs per
+  variant).
 - **The duck never spoke and the guard never fired**, in 88 runs each. This model never fails twice
   in a row, never circles and never reaches 8 turns. Their moments do not occur.
 - **The only wrong action of the whole experiment**: base, repeat 0, check-C-110. Asked only whether
@@ -156,38 +182,37 @@ This model behaves very differently, and the pieces land differently:
 | | Mean | Median | Largest | Card lookups, mean |
 |---|---|---|---|---|
 | base (no reader) | 9,509 | 8,051 | 32,421 | 22,962 |
-| reader, qwen3:4b | 1,319 | 1,425 | 2,152 | 1,119 |
-| reader, gemma4:e4b | 1,203 | 1,346 | 1,789 | 936 |
+| reader, qwen3:4b | 1,339 | 1,458 | 2,257 | 1,277 |
+| reader, gemma4:e4b | 1,201 | 1,300 | 1,874 | 769 |
 
-The reader cuts the context by a factor of 7, and by a factor of 20 on the card lookups. Without it
+The reader cuts the context by a factor of 7, and by a factor of 18 to 30 on the card lookups. Without it
 the card lookups come close to the 32,768 limit: the card file is four pages of about 8,600 tokens
 each, so a run that reads all four reaches about 32,400 (largest seen: 32,421). I could not confirm
 whether Ollama cut anything at that point; both base runs that got there passed. The two base runs
 that failed a lookup failed for other reasons: one skipped the page that holds the row, the other
 wrote broken requests until the 200,000-token budget was gone.
 
-**The total work does not go down, it moves.** Main tokens per task halve (26,861 -> 12,370), but the
-side model reads 62,270 tokens per task on top. Main and side together: 74,640 against 26,861.
+**The total work does not go down, it moves.** Main tokens per task halve (26,861 -> 12,535), but the
+side model reads 64,483 tokens per task on top. Main and side together: 77,018 against 26,861.
 
-**Card lookups passed less often, not more.** base 7/9. Reader with qwen3:4b 0/9, with gemma4:e2b 2/6,
-with gemma4:e4b 5/9.
+**Card lookups did not pass more often.** base 7/9. Reader with qwen3:4b 1/9, with gemma4:e2b 2/6,
+with gemma4:e4b 7/9: the best side model gets back to where the plain agent already was.
 
-**Why it fails.** 521 reader calls in the qwen3:4b run. Each got 17,138 characters on average and
-passed on 160. What the agent asked for (`expect`): "policy" 128 times, "taxi" 76, nothing 74, "hotel"
-42, "meal" 29. The agent treats the reader like a search box, one word at a time, and a claim check
+**Why it fails.** 545 reader calls in the qwen3:4b run. Each got 17,289 characters on average and
+passed on 159. What the agent asked for (`expect`): "policy" 132 times, nothing 80, "taxi" 76, "hotel"
+38, "meal" 28. The agent treats the reader like a search box, one word at a time, and a claim check
 needs five or six rules. And the small model often answers the word, not the question: asked for
 "Hotel Nordlys" on the page that holds the row, it answers "Hotel Nordlys". Asked for "policy" it
 answers "7" (the version number) or the title.
 
 A second effect: with the reader the main model produced far more unusable replies (a tool request
-with broken formatting, or an empty reply): 104 in the reader variant against 6 in base. The same
-happened with gemma4:e4b (95). I do not know why a short context makes `gpt-oss:20b` write worse
-tool requests; it is a pattern in the data, not something I could explain.
+with broken formatting, an empty reply, or a tool request written as plain text): 112 in the reader
+variant against 6 in base. The same happened with gemma4:e4b (82). I do not know why a short context
+makes `gpt-oss:20b` write worse tool requests; it is a pattern in the data, not something I could explain.
 
-Related: with the reader the main model sometimes writes its next tool request as plain text, and
-the harness takes that as the final answer (for example `{"expect":"Hotel Nordlys","path":"card-transactions.csv","start_line":801}`).
-That happened in 8 of 132 reader and all runs with `qwen3:4b`, 12 of 132 with `gemma4:e4b` and 6 of
-88 with `gemma4:e2b`, and never without the reader. I left this as it is (see "not sure" below).
+The tool request written as plain text is part of this: 12 of the 112 (and 3 of the 82). It never
+happened without the reader. In the first run the harness took such a text as the final answer;
+see "Run twice" above for the fix and what it changed (almost nothing).
 
 ## The rubber duck
 
@@ -197,8 +222,8 @@ That happened in 8 of 132 reader and all runs with `qwen3:4b`, 12 of 132 with `g
 |---|---|---|---|---|---|---|
 | duck, qwen3:4b | 5 of 66 runs | 7 | 4 stuck, 3 long | 3/5 | 53/61 | 11/15 |
 | duck, gemma4:e4b | 2 of 66 runs | 2 | 1 stuck, 1 long | 1/2 | 50/64 | 6/6 |
-| all, qwen3:4b | 52 of 66 runs | 121 | 75 circling, 46 long | 2/52 | 10/14 | |
-| all, gemma4:e4b | 49 of 66 runs | 88 | 57 circling, 30 long, 1 stuck | 16/49 | 15/17 | |
+| all, qwen3:4b | 48 of 66 runs | 110 | 72 circling, 38 long | 3/48 | 14/18 | |
+| all, gemma4:e4b | 50 of 66 runs | 96 | 67 circling, 29 long | 19/50 | 16/16 | |
 
 ("stuck" = two failed requests in a row; "circling" = the same request for the third time; "long" =
 8 turns or more. "Same cases in base" = how often the plain agent passed the cases the duck spoke in.)
@@ -210,7 +235,7 @@ That happened in 8 of 132 reader and all runs with `qwen3:4b`, 12 of 132 with `g
 - In two of the five the agent changed course right after the duck and then answered correctly
   (example 2). Whether the duck caused that I cannot say: the plain agent passes those cases too.
   In the other two the run ended without an answer anyway (example 3).
-- In `all` the duck speaks in four of five runs, mostly "circling". The circling is caused by the
+- In `all` the duck speaks in three of four runs, mostly "circling". The circling is caused by the
   reader: the agent rereads the same page with a new keyword. The duck's questions cost turns the
   agent does not have.
 - A limit of this duck: it is told "what the agent last said", but `gpt-oss:20b` says nothing when
@@ -218,8 +243,9 @@ That happened in 8 of 132 reader and all runs with `qwen3:4b`, 12 of 132 with `g
 
 ## The repeat guard
 
-- It fired **2 times in 66 runs** in the `guard` variant and once in `all` (and never in the Gemma runs).
-- Both times the agent had called a `search` tool that does not exist, twice with the same words.
+- It fired **2 times in 66 runs** in the `guard` variant. In `all` it fired 0 times with `qwen3:4b`
+  and once each with the two Gemma side models (a malformed request sent twice; both runs failed).
+- In the `guard` variant, both times the agent had called a `search` tool that does not exist, twice with the same words.
   After the note it switched to reading the file from line 400 or 110. One of the two runs then passed.
 - `gpt-oss:20b` calls this non-existent `search` in 13 of 66 base runs, but nearly always changes the
   search word on the second try, so the request is not *exactly* the same and the guard stays quiet.
@@ -236,8 +262,8 @@ not asked to submit. What went wrong is the opposite: a valid claim that the age
 
 | | base | guard | duck | reader | all |
 |---|---|---|---|---|---|
-| Should have submitted, did not (of 9; qwen3:4b run) | 2 | 7 | 2 | 8 | 8 |
-| Same, side model gemma4:e4b | | | 2 | 7 | 7 |
+| Should have submitted, did not (of 9; qwen3:4b run) | 2 | 7 | 2 | 9 | 8 |
+| Same, side model gemma4:e4b | | | 2 | 7 | 6 |
 
 The reasons in the runs without the reader: mostly the agent adds dinners from different days
 together ("38 + 45 = 83", over the 60 EUR daily limit; both base failures and four of the guard's).
@@ -245,6 +271,9 @@ In four runs it decides the train ticket to the airport is "not covered", and on
 centre is not in the table. With the reader, most of these runs never get as far as a decision.
 
 ## Examples (quoted from the jsonl files)
+
+Examples 1 and 1b are from the first run of the reader variants (folders `main-gptoss-qwen3/` and
+`side-gemma4-e4b/`). The later fix does not touch anything they show.
 
 **1. The reader helping** — `main-gptoss-qwen3`, reader, repeat 0, `policy-mileage`, passed.
 Question: "What does the company pay per km for driving your own car?"
@@ -340,17 +369,18 @@ Passed out of 22, per repeat:
 | base | 20 | 18 | 18 |
 | guard | 16 | 16 | 18 |
 | duck (qwen3:4b) | 18 | 19 | 19 |
-| reader (qwen3:4b) | 3 | 6 | 7 |
-| all (qwen3:4b) | 5 | 3 | 4 |
-| reader (gemma4:e4b) | 10 | 11 | 12 |
+| reader (qwen3:4b) | 6 | 6 | 8 |
+| all (qwen3:4b) | 7 | 5 | 5 |
+| reader (gemma4:e4b) | 10 | 12 | 11 |
 | duck (gemma4:e4b) | 17 | 18 | 16 |
-| all (gemma4:e4b) | 9 | 11 | 11 |
+| all (gemma4:e4b) | 14 | 12 | 9 |
 | qwen3:8b base / guard / duck | 13 / 13 / 13 | 12 / 13 / 13 | |
 | qwen3:8b reader / all | 17 / 13 | 14 / 10 | |
 
-One repeat moves by 2 to 4 cases out of 22 (9 to 18 points). Differences of that size between
+One repeat moves by 2 to 5 cases out of 22 (9 to 23 points). Differences of that size between
 variants mean nothing. base against duck against guard is inside that band. The reader's drop is far
-outside it.
+outside it. The reader variants were also run twice in full ("Run twice" above): the same variant
+moved by 0 to 5 passes out of 66 between the two runs.
 
 ## What surprised me
 
@@ -369,8 +399,8 @@ outside it.
 
 - **Chance.** Three repeats; one repeat moves by up to 4 cases. Only the large effects are safe:
   the reader's drop, the side-model difference, the duck and guard being rare.
-- **Seconds in the main run** are under shared load (two runs side by side). The Gemma and phase 0
-  timings are clean.
+- **Seconds for base, guard and duck in the main run** are under shared load (two runs side by
+  side). All other timings are clean.
 - **A scoring pattern was wrong and was fixed after the runs.** For "which rule does C-108 break"
   the pattern looked for "late" and also matched "vio**late**s", so 13 wrong answers counted as
   passed (3 in the main run, 3 with `gemma4:e4b`, 7 with `qwen3:8b`). The pattern is fixed in
@@ -380,10 +410,12 @@ outside it.
   run folders still show the old marks.
 - **A claim check is scored on the verdict only.** A "no" for the wrong reason passes. This matters
   mostly for `qwen3:8b` (see that section).
-- **A tool request written as plain text is taken as the final answer** (26 runs, all with the
-  reader). The brief counts a tool-call format the harness misses as a bug to fix and rerun. I did
-  not: it would mean rerunning everything, and the text is not a format, just the model forgetting
-  to make the call. It makes the reader look somewhat worse than a more forgiving loop would.
+- **Not every variant was rerun after the last fix** (commit 5159580, tool request written as
+  plain text). The brief asks for all variants on the fixed code. Only `reader` and `all` with
+  `gpt-oss:20b` were rerun. In the other runs the new check could not have acted (see "Run twice"),
+  so their numbers stand, but they were produced by the code one commit earlier.
+- **Two timeouts in the rerun.** `all` with `qwen3:4b`: two runs died on a 900-second model call
+  (card-hostal, card-brasserie). Counted as failed.
 - **The reasons given for failures and the wrong-reason count** come from reading answers and from a
   rough word match, not from a second scorer.
 - **The context limit.** Base runs on the card file reach 32,421 of 32,768 tokens. I did not confirm
@@ -422,6 +454,8 @@ reader and the duck, and asks a person before it submits.
 ## Files
 
 - `log.md`: running notes with times. `phase0.md`: the setup report.
-- `main-gptoss-qwen3/`, `side-gemma4-e4b/`, `side-gemma4-e2b/`, `main-qwen3-8b/`: the runs
+- `main-gptoss-qwen3/`, `side-gemma4-e4b/`, `side-gemma4-e2b/`, `main-qwen3-8b/`: the first runs
   (`*.jsonl`, one line per run with every tool request, reader and duck text and the answer) and
   `analysis.txt` (output of `python analyze.py <folder>/*.jsonl`).
+- `rerun-main-gptoss-qwen3/`, `rerun-side-gemma4-e4b/`, `rerun-side-gemma4-e2b/`: `reader` and `all`
+  run again on commit 5159580. Same files, plus `console.txt` with start and end times.

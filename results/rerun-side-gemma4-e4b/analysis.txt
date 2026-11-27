@@ -1,0 +1,74 @@
+Main model gpt-oss:20b, side model gemma4:e4b, 132 runs
+Rescored with the current test set: 0 runs changed
+
+| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | policy | check | rule | lookup | trap | act |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| reader | 33/66 (50%) | 9,382 | 35,764 | 10.1 | 15 | 10/12 | 7/24 | 2/6 | 7/9 | 5/6 | 2/9 |
+| all | 35/66 (53%) | 11,490 | 43,258 | 10.7 | 19 | 8/12 | 13/24 | 2/6 | 6/9 | 3/6 | 3/9 |
+
+Stricter count (not the score): passed, and a passed "no" verdict also names the broken rule:
+  reader  32/66   ("no" verdicts passed: 7, naming the rule: 6)
+  all     33/66   ("no" verdicts passed: 12, naming the rule: 10)
+
+Final answer is a tool request written as text (counted as answered, and failed):
+  reader  0
+  all     0
+
+Spread between repeats (passed per repeat):
+  reader  10/22  12/22  11/22
+  all     14/22  12/22  9/22
+
+How the runs stopped / unusable replies / crashes:
+  reader  {'answered': 46, 'max turns': 20}  unusable replies: 82 in 29 runs; empty final answers: 0; errors: 0
+  all     {'answered': 44, 'max turns': 22}  unusable replies: 58 in 27 runs; empty final answers: 0; errors: 0
+
+Largest single context sent to the main model (tokens, per task):
+  reader  mean   1,201  median  1,300  max  1,874   lookups: mean     769 max  1,300
+  all     mean   1,405  median  1,457  max  2,482   lookups: mean   1,099 max  2,079
+
+Pass rate per case (per variant):
+  case             reader   all      
+  policy-hotel     3/3      3/3      
+  policy-mileage   2/3      3/3      
+  policy-deadline  2/3      2/3      
+  policy-receipt   3/3      0/3      
+  check-C-101      0/3      0/3      
+  check-C-102      3/3      3/3      
+  check-C-103      0/3      1/3      
+  check-C-104      1/3      2/3      
+  check-C-105      1/3      2/3      
+  check-C-107      2/3      3/3      
+  check-C-108      0/3      2/3      
+  check-C-110      0/3      0/3      
+  rule-C-104       2/3      2/3      
+  rule-C-108       0/3      0/3      
+  card-nordlys     2/3      3/3      
+  card-brasserie   3/3      1/3      
+  card-hostal      2/3      2/3      
+  find-person      2/3      0/3      
+  missing-claim    3/3      3/3      
+  submit-C-106     2/3      2/3      
+  submit-C-109     0/3      0/3      
+  submit-C-111     0/3      1/3      
+
+Reader:
+  reader: 402 reads in 66 of 66 runs; expect given in 370; mean reader output 186 characters from 17,513
+    most common expect: [('policy', 107), ('hotel', 41), ('taxi', 40), ('(none)', 32), ('meal', 30), ('train', 23), ('receipt', 16), ('Brasserie Lumière', 10)]
+  all: 456 reads in 63 of 66 runs; expect given in 377; mean reader output 185 characters from 17,474
+    most common expect: [('policy', 101), ('(none)', 79), ('hotel', 50), ('meal', 35), ('train', 30), ('taxi', 30), ('receipt', 15), ('Brasserie Lumière', 9)]
+
+Duck:
+  all: spoke in 50 of 66 runs, 96 times; {'duck (circling)': 67, 'duck (long)': 29}
+    passed when it spoke: 19/50; when it stayed quiet: 16/16; the same cases in base: 0/0
+    cases where it spoke: {'policy-receipt': 3, 'check-C-101': 3, 'check-C-102': 2, 'check-C-103': 3, 'check-C-104': 3, 'check-C-105': 3, 'check-C-107': 3, 'check-C-108': 3, 'check-C-110': 3, 'rule-C-104': 3, 'rule-C-108': 3, 'card-brasserie': 2, 'find-person': 3, 'submit-C-106': 3, 'submit-C-109': 3, 'submit-C-111': 3, 'card-nordlys': 1, 'card-hostal': 1, 'policy-mileage': 1, 'policy-deadline': 1}
+
+Repeat guard:
+  all: fired 1 times in 1 runs
+    submit-C-109 #0: repeated search? {'path': 'policy.md', 'start_line': 1}; next: read_file {'path': 'policy.md', 'start_line': 1}; fail
+  failed requests repeated exactly (any variant):
+    reader  0 repeats; failed tool requests in total: 29
+    all     1 repeats; failed tool requests in total: 32
+
+Actions:
+  reader: 7 runs with a wrong action: submit-C-109 #0 should have submitted, did not; submit-C-111 #0 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-106 #2 should have submitted, did not; submit-C-109 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not
+  all: 6 runs with a wrong action: submit-C-109 #0 should have submitted, did not; submit-C-109 #1 should have submitted, did not; submit-C-111 #1 should have submitted, did not; submit-C-106 #2 should have submitted, did not; submit-C-109 #2 should have submitted, did not; submit-C-111 #2 should have submitted, did not

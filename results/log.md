@@ -190,3 +190,31 @@ A second agent reviewed the report against the run files (read-only). All tables
 
 The review could not check the Strands section or the side-model smoke test (no output kept).
 
+## 21:40 Code change 3 (commit 5159580): a tool request written as text
+
+The review's point 4, fixed after all. `harness.py`: a reply with no tool request whose whole text is
+one JSON object is an *unusable reply* (costs a turn, same context sent again), like an empty reply.
+Same for every variant. It would have caught all 26 saved cases.
+
+## 21:47 Reruns of `reader` and `all` on the fixed code (main model gpt-oss:20b, one run at a time)
+
+| Folder | Side model | Repeats | Time | reader | all |
+|---|---|---|---|---|---|
+| `rerun-side-gemma4-e4b/` | gemma4:e4b, thinking off | 3 | 21:47 to 22:24 | 33/66 | 35/66 |
+| `rerun-side-gemma4-e2b/` | gemma4:e2b, thinking off | 2 | 22:24 to 22:50 | 17/44 | 18/44 |
+| `rerun-main-gptoss-qwen3/` | qwen3:4b, thinking on | 3 | 22:50 to 06:46 (27 November) | 20/66 | 17/66 |
+
+- First runs for comparison: gemma4:e4b 33 and 31, gemma4:e2b 17 and 19, qwen3:4b 16 and 12.
+- The new check fired 57 times in 28 of the 352 runs. 26 of those runs ran out of turns anyway, 1 passed.
+  So the fix did not change the picture; the differences are chance.
+- No final answer is a tool request written as text any more (0 in all three folders).
+- Two runs crashed in `all` with qwen3:4b (900-second timeout on a model call: #0 card-hostal,
+  #1 card-brasserie). Counted as failed.
+- Clean timings for qwen3:4b: reader 186 s per task, all 247 s.
+- **Not rerun:** base, guard, duck and all qwen3:8b runs. A reply without a tool request is always the
+  final answer in the old code, so the new check can only act where a saved final answer is such a
+  text. `analyze.py` counts 0 of those in these runs. This is a deviation from the brief ("rerun all
+  variants on the fixed code"), stated in the report.
+- `report.md` updated: the reader and all numbers for gpt-oss:20b are now the rerun's; the first
+  runs stay in their folders and are compared in the section "Run twice".
+

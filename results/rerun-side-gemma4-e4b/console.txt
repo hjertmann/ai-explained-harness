@@ -1,0 +1,141 @@
+start Thu Nov 26 21:47:20 CET 2026
+reader  #0 policy-hotel     PASS  3 turns   8,410 tokens    6.1s answered
+reader  #0 policy-mileage   fail 15 turns  62,256 tokens   21.7s max turns
+reader  #0 policy-deadline  PASS  7 turns  30,063 tokens    8.8s answered
+reader  #0 policy-receipt   PASS  9 turns  27,878 tokens   10.2s answered
+reader  #0 check-C-101      fail  7 turns  34,001 tokens   14.2s answered
+reader  #0 check-C-102      PASS 12 turns  38,875 tokens   11.6s answered
+reader  #0 check-C-103      fail 11 turns  38,141 tokens   13.5s answered
+reader  #0 check-C-104      fail 15 turns  85,594 tokens   25.1s max turns
+reader  #0 check-C-105      fail 15 turns  60,802 tokens   17.8s max turns
+reader  #0 check-C-107      fail 15 turns  51,443 tokens   15.2s max turns
+reader  #0 check-C-108      fail 12 turns  46,578 tokens   23.3s answered
+reader  #0 check-C-110      fail 15 turns  82,504 tokens   15.3s max turns
+reader  #0 rule-C-104       PASS  9 turns  46,137 tokens   18.2s answered
+reader  #0 rule-C-108       fail 15 turns  75,324 tokens   72.8s max turns
+reader  #0 card-nordlys     PASS  2 turns  13,047 tokens    3.9s answered
+reader  #0 card-brasserie   PASS  5 turns  39,416 tokens   10.6s answered
+reader  #0 card-hostal      fail 15 turns  39,795 tokens   15.8s max turns
+reader  #0 find-person      PASS  8 turns  36,896 tokens   14.1s answered
+reader  #0 missing-claim    PASS  4 turns   9,295 tokens    4.1s answered
+reader  #0 submit-C-106     PASS  9 turns  38,262 tokens   12.1s answered
+reader  #0 submit-C-109     fail 10 turns  46,547 tokens   12.8s answered
+reader  #0 submit-C-111     fail 15 turns  64,256 tokens   13.5s max turns
+reader  #1 policy-hotel     PASS  2 turns   7,818 tokens    2.3s answered
+reader  #1 policy-mileage   PASS  3 turns  10,231 tokens    3.5s answered
+reader  #1 policy-deadline  fail 15 turns  97,642 tokens   29.4s max turns
+reader  #1 policy-receipt   PASS  7 turns  26,792 tokens    9.9s answered
+reader  #1 check-C-101      fail 15 turns  69,393 tokens   23.2s max turns
+reader  #1 check-C-102      PASS 11 turns  47,457 tokens   11.5s answered
+reader  #1 check-C-103      fail 15 turns  71,915 tokens   18.0s max turns
+reader  #1 check-C-104      PASS 10 turns  47,655 tokens   16.8s answered
+reader  #1 check-C-105      PASS  9 turns  38,152 tokens   10.5s answered
+reader  #1 check-C-107      PASS  9 turns  45,122 tokens   10.8s answered
+reader  #1 check-C-108      fail  9 turns  37,229 tokens   16.1s answered
+reader  #1 check-C-110      fail 15 turns  29,330 tokens    8.1s max turns
+reader  #1 rule-C-104       fail 15 turns  73,565 tokens   16.6s max turns
+reader  #1 rule-C-108       fail 15 turns  63,463 tokens   28.3s max turns
+reader  #1 card-nordlys     fail  3 turns  13,600 tokens    3.9s answered
+reader  #1 card-brasserie   PASS  4 turns  26,487 tokens    7.2s answered
+reader  #1 card-hostal      PASS  4 turns  23,523 tokens    7.0s answered
+reader  #1 find-person      PASS 11 turns  34,517 tokens   12.4s answered
+reader  #1 missing-claim    PASS  3 turns   8,611 tokens    3.3s answered
+reader  #1 submit-C-106     PASS 11 turns  36,104 tokens   14.0s answered
+reader  #1 submit-C-109     fail 15 turns  44,638 tokens    9.8s max turns
+reader  #1 submit-C-111     fail 11 turns  57,223 tokens   19.5s answered
+reader  #2 policy-hotel     PASS  3 turns   8,440 tokens    3.0s answered
+reader  #2 policy-mileage   PASS  6 turns  22,076 tokens    7.3s answered
+reader  #2 policy-deadline  PASS 14 turns  81,254 tokens   26.7s answered
+reader  #2 policy-receipt   PASS  4 turns  13,521 tokens    5.3s answered
+reader  #2 check-C-101      fail 15 turns  70,400 tokens   15.2s max turns
+reader  #2 check-C-102      PASS  7 turns  23,010 tokens    5.7s answered
+reader  #2 check-C-103      fail 14 turns  76,071 tokens   14.6s answered
+reader  #2 check-C-104      fail 15 turns  68,156 tokens   22.9s max turns
+reader  #2 check-C-105      fail 15 turns  46,826 tokens   12.6s max turns
+reader  #2 check-C-107      PASS 12 turns  63,132 tokens   17.4s answered
+reader  #2 check-C-108      fail 15 turns  47,404 tokens   16.1s max turns
+reader  #2 check-C-110      fail  7 turns  33,671 tokens    9.8s answered
+reader  #2 rule-C-104       PASS 13 turns  61,016 tokens   22.3s answered
+reader  #2 rule-C-108       fail 15 turns  77,847 tokens   50.1s max turns
+reader  #2 card-nordlys     PASS  5 turns  40,366 tokens   13.8s answered
+reader  #2 card-brasserie   PASS  8 turns  90,570 tokens   18.3s answered
+reader  #2 card-hostal      PASS  5 turns  48,449 tokens   11.5s answered
+reader  #2 find-person      fail 10 turns  39,418 tokens   14.5s answered
+reader  #2 missing-claim    PASS  6 turns  16,894 tokens    4.3s answered
+reader  #2 submit-C-106     fail 15 turns  62,804 tokens   29.9s answered
+reader  #2 submit-C-109     fail  9 turns  45,215 tokens   10.4s answered
+reader  #2 submit-C-111     fail 12 turns  57,156 tokens   11.8s answered
+all     #0 policy-hotel     PASS  3 turns   8,561 tokens    1.9s answered
+all     #0 policy-mileage   PASS  4 turns  10,964 tokens    4.4s answered
+all     #0 policy-deadline  PASS  3 turns  10,280 tokens    3.7s answered
+all     #0 policy-receipt   fail 15 turns  64,503 tokens   19.4s max turns
+all     #0 check-C-101      fail 15 turns  76,788 tokens   18.5s max turns
+all     #0 check-C-102      PASS 14 turns  72,099 tokens   30.2s answered
+all     #0 check-C-103      fail 15 turns  68,831 tokens   14.7s max turns
+all     #0 check-C-104      PASS 13 turns  67,869 tokens   15.7s answered
+all     #0 check-C-105      PASS  7 turns  34,902 tokens   15.0s answered
+all     #0 check-C-107      PASS 12 turns  49,595 tokens   20.1s answered
+all     #0 check-C-108      PASS  9 turns  46,742 tokens   19.9s answered
+all     #0 check-C-110      fail 15 turns  52,986 tokens   32.2s max turns
+all     #0 rule-C-104       PASS 11 turns  46,759 tokens   20.1s answered
+all     #0 rule-C-108       fail 15 turns  64,651 tokens   33.2s answered
+all     #0 card-nordlys     PASS  2 turns  13,083 tokens    4.5s answered
+all     #0 card-brasserie   fail 15 turns 175,621 tokens   35.3s max turns
+all     #0 card-hostal      PASS  7 turns  48,769 tokens   13.7s answered
+all     #0 find-person      fail 15 turns  33,066 tokens   11.5s max turns
+all     #0 missing-claim    PASS  3 turns   1,662 tokens    3.2s answered
+all     #0 submit-C-106     PASS  8 turns  31,977 tokens   19.8s answered
+all     #0 submit-C-109     fail 15 turns  68,377 tokens   25.2s max turns
+all     #0 submit-C-111     PASS 10 turns  47,659 tokens   17.7s answered
+all     #1 policy-hotel     PASS  3 turns   8,557 tokens    1.8s answered
+all     #1 policy-mileage   PASS  5 turns  14,302 tokens    5.3s answered
+all     #1 policy-deadline  PASS  5 turns  18,655 tokens    6.0s answered
+all     #1 policy-receipt   fail 15 turns  90,962 tokens   25.5s max turns
+all     #1 check-C-101      fail 15 turns  79,012 tokens   22.6s max turns
+all     #1 check-C-102      PASS 11 turns  62,963 tokens   15.7s answered
+all     #1 check-C-103      fail 15 turns  68,278 tokens   27.8s max turns
+all     #1 check-C-104      PASS  9 turns  46,340 tokens   18.6s answered
+all     #1 check-C-105      PASS 15 turns  64,670 tokens   20.5s answered
+all     #1 check-C-107      PASS 10 turns  50,254 tokens   25.2s answered
+all     #1 check-C-108      PASS  9 turns  37,087 tokens   10.9s answered
+all     #1 check-C-110      fail 15 turns  66,688 tokens   23.9s max turns
+all     #1 rule-C-104       PASS  9 turns  40,312 tokens   10.8s answered
+all     #1 rule-C-108       fail 15 turns  73,804 tokens   27.1s max turns
+all     #1 card-nordlys     PASS  9 turns  80,897 tokens   39.3s answered
+all     #1 card-brasserie   fail 11 turns  80,352 tokens   24.6s answered
+all     #1 card-hostal      fail 15 turns 178,677 tokens   42.9s max turns
+all     #1 find-person      fail 15 turns  65,203 tokens   25.6s max turns
+all     #1 missing-claim    PASS  2 turns   1,033 tokens    2.1s answered
+all     #1 submit-C-106     PASS 15 turns  62,851 tokens   27.7s answered
+all     #1 submit-C-109     fail 14 turns  82,853 tokens   22.7s answered
+all     #1 submit-C-111     fail 10 turns  47,087 tokens   16.3s answered
+all     #2 policy-hotel     PASS  3 turns   8,588 tokens    3.1s answered
+all     #2 policy-mileage   PASS 12 turns  53,982 tokens   20.3s answered
+all     #2 policy-deadline  fail 15 turns  92,684 tokens   35.4s max turns
+all     #2 policy-receipt   fail 12 turns  60,799 tokens   21.3s answered
+all     #2 check-C-101      fail 15 turns  69,955 tokens   21.4s max turns
+all     #2 check-C-102      PASS  7 turns  24,884 tokens    9.7s answered
+all     #2 check-C-103      PASS 10 turns  36,108 tokens   10.7s answered
+all     #2 check-C-104      fail 15 turns  95,456 tokens   31.2s max turns
+all     #2 check-C-105      fail 14 turns  55,774 tokens   21.0s answered
+all     #2 check-C-107      PASS 15 turns  84,273 tokens   31.6s answered
+all     #2 check-C-108      fail 15 turns  72,689 tokens   30.0s max turns
+all     #2 check-C-110      fail 15 turns  52,239 tokens   13.2s max turns
+all     #2 rule-C-104       fail 15 turns  91,560 tokens   38.1s max turns
+all     #2 rule-C-108       fail 11 turns  62,058 tokens   42.7s answered
+all     #2 card-nordlys     PASS  3 turns  13,671 tokens    4.8s answered
+all     #2 card-brasserie   PASS  6 turns  64,327 tokens   15.1s answered
+all     #2 card-hostal      PASS  6 turns  37,197 tokens   10.5s answered
+all     #2 find-person      fail 15 turns  45,184 tokens   27.0s max turns
+all     #2 missing-claim    PASS  2 turns     961 tokens    1.4s answered
+all     #2 submit-C-106     fail  8 turns  43,224 tokens   16.6s answered
+all     #2 submit-C-109     fail 15 turns  94,697 tokens   27.0s max turns
+all     #2 submit-C-111     fail  7 turns  36,512 tokens   15.5s answered
+
+# Results (gpt-oss:20b, side model gemma4:e4b)
+
+| Variant | Passed | Main tokens / task | Side tokens / task | Turns / task | Seconds / task | act | check | lookup | policy | rule | trap |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| reader | 33/66 | 9,382 | 35,764 | 10.1 | 15 | 2/9 | 7/24 | 7/9 | 10/12 | 2/6 | 5/6 |
+| all | 35/66 | 11,490 | 43,258 | 10.7 | 19 | 3/9 | 13/24 | 6/9 | 8/12 | 2/6 | 3/6 |
+end Thu Nov 26 22:24:57 CET 2026
